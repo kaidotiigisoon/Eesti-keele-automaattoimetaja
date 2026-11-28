@@ -61,7 +61,7 @@ eesti-keele-automaattoimetaja/
 
 Repo enda osa on [MIT litsentsi](LICENSE) all. Seda võid vabalt kasutada, muuta ja jagada. Säilita autoriõiguse märge.
 
-MIT litsents ei kehti kausta `references/` failidele `01_` kuni `08_`. Need on EKI tekstid. Täpsemalt loe failist [LICENSE](LICENSE).
+MIT litsents ei kehti kausta `references/` failidele `01_` kuni `08_`. Need on EKI tekstid. Täpsemalt loe failist [NOTICE](NOTICE).
 
 ## Allikad ja autoriõigus
 

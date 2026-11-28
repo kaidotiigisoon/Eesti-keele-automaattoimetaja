@@ -19,22 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-EXCLUSION / ERAND
-
-The MIT License above does NOT apply to the files in the directory
-"eesti-keele-automaattoimetaja/references/", files 01_ to 08_
-(01_pohireeglid.md through 08_norming_vs_tegelik_kasutus.md).
-
-These files contain Estonian spelling rules from the Institute of the Estonian
-Language (Eesti Keele Instituut, EKI): "Eesti keele õigekirja põhireeglid" and
-"EKI teatmik. Eesti õigekeelsuskäsiraamat" (https://eki.ee/teatmik/).
-The copyright in these texts belongs to their authors and to EKI. The author
-of this repository does not grant any license to these texts.
-
-MIT litsents EI kehti kausta "eesti-keele-automaattoimetaja/references/"
-failidele 01_ kuni 08_. Need failid sisaldavad Eesti Keele Instituudi (EKI)
-õigekirjareegleid. Nende tekstide autoriõigus kuulub autoritele ja EKI-le.
-Repo autor ei anna nendele tekstidele litsentsi.
