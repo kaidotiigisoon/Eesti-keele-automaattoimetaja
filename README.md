@@ -57,9 +57,15 @@ eesti-keele-automaattoimetaja/
     └── 08_norming_vs_tegelik_kasutus.md – kirjeldavad kasutusmärkused
 ```
 
+## Litsents
+
+Repo enda osa on [MIT litsentsi](LICENSE) all. Seda võid vabalt kasutada, muuta ja jagada. Säilita autoriõiguse märge.
+
+MIT litsents ei kehti kausta `references/` failidele `01_` kuni `08_`. Need on EKI tekstid. Täpsemalt loe failist [LICENSE](LICENSE).
+
 ## Allikad ja autoriõigus
 
-Kaustas `references/` olevad reeglitekstid põhinevad Eesti Keele Instituudi (EKI) materjalidel:
+Kaustas `references/` olevad reeglitekstid (failid `01_`–`08_`) põhinevad Eesti Keele Instituudi (EKI) materjalidel:
 
 - „Eesti keele õigekirja põhireeglid“ – Eesti Keele Instituut;
 - EKI teatmik. Eesti õigekeelsuskäsiraamat. Eesti Keele Instituut 2022–. https://eki.ee/teatmik/
