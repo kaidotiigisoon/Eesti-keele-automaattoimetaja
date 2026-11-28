@@ -18,17 +18,17 @@ Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk o
 - Paranda ainult see, mis on veana tuvastatav või mille kohta on allikas selge norm.
 - Ära „silu“ autori stiili, kui kuju on normikohane.
 - Säilita eri nimede, pealkirjade, tsitaatsõnade, võõrnimede ja tähiste algupärane kuju, kui norm seda nõuab.
-- Tsitaatsõnade, võõrnimede ja diakriitiliste märkide puhul ära asenda originaalvormi lihtsustustega ilma selge normi aluseta.
+- Tsitaatsõnade, võõrnimede ja diakriitiliste märkide puhul ära asenda originaalvormi lihtsustustega ilma selge normatiivse aluseta.
 - Kokku- ja lahkukirjutuse ning algustähe küsimustes arvesta tähenduserinevust, mitte ainult vormi.
 - Kirjavahemärkides arvesta lauseehitust enne stiilieelistusi.
-- Kui parandad, aga kasutaja küsib põhjendust, viita võimalusel konkreetsele reeglile või artikli pealkirjale.
+- Kui kasutaja küsib paranduse põhjendust, viita võimaluse korral konkreetsele reeglile või artikli pealkirjale.
 
 ## Soovitatav väljund automaattoimetamisel
 
 1. Anna parandatud tekst.
 2. Kui kasutaja soovib, lisa muudatuste loetelu koos lühikese põhjendusega.
 3. Kui mõni koht on kaheti lubatud, märgi see sõnaselgelt.
-4. Kui allikas ei anna ühest vastust, ütle see välja ega fabritseeri kindlat normi.
+4. Kui allikas ei anna ühest vastust, ütle see välja ega mõtle normi välja.
 
 ## Failide rollid selles tükelduses
 
@@ -39,7 +39,7 @@ Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk o
 - `05_arvukirjutus_ja_luhendamine.md` – laiendatud arvukirjutus ja lühendamine.
 - `06_kirjavahemargid.md` – laiendatud kirjavahemärgid ja märgikasutus.
 - `07_vormistus_ja_tekstiesitus.md` – vormistus, tekstiesitus, tsitaat, otsekõne, pealkiri, viitamine, tabelid, loetelud.
-- `08_norming_vs_tegelik_kasutus.md` – `KASUTUSMÄRKUS`-sildiga kirjeldavad artiklid tüüpi „normingud ja tegelik kasutus“.
+- `08_norming_vs_tegelik_kasutus.md` – `KASUTUSMÄRKUS`-sildiga kirjeldavad artiklid pealkirjaga „normingud ja tegelik kasutus“.
 
 ## Tükeldamisreeglid
 
@@ -56,12 +56,12 @@ Kui koht on vaieldav, toimi järjekorras:
 1. kas põhireegel ütleb midagi otseselt;
 2. kui ei, kas laiendatud normiartikkel ütleb midagi otseselt;
 3. kui ei, kas olemas on kasutusmärkus või rööpvariant;
-4. kui otsus sõltub konkreetse keelendi vormist või kasutusest, kasuta Ekilexi päringut plugina põhijuhise järgi;
+4. kui otsus sõltub konkreetse keelendi vormist või kasutusest, kontrolli võimaluse korral EKI Sõnaveebist SKILL.md juhise järgi;
 5. kui ka siis ei, tunnista ebakindlust.
 
 ## Märkus
 
-See kasutusfail on teadlikult lühem kui reeglikorpus. Tema eesmärk on suunata järgmises vestluses failide kasutamist ja mudeli käitumist, mitte asendada reeglikorpust.
+See kasutusfail on teadlikult lühem kui reeglikorpus. Tema eesmärk on suunata toimetamisel failide kasutamist ja mudeli käitumist, mitte asendada reeglikorpust.
 
 ## Alusfaili sissejuhatus
 
@@ -71,7 +71,7 @@ See fail ühendab kaks allikat:
 
 **Kasutuspõhimõte:** kui põhireegel ja laiendatud artikkel kattuvad, käsita põhireeglit esmase normatiivse alusena; laiendatud artiklit kasuta täpsustuse, näidete ja erijuhtude allikana.
 
-**Puhastuse märkus:** menüüd, jalused, veebinavigatsioon ja uudiskirja-plokid on eemaldatud. Näitetabelite ja muude visuaalide saatetekst on säilitatud, kuid kogu algset visuaalset kujundust ei ole siia Markdownis täielikult rekonstrueeritud.
+**Puhastuse märkus:** menüüd, jalused, veebinavigatsioon ja uudiskirjaplokid on eemaldatud. Näitetabelite ja muude visuaalide saatetekst on säilitatud, kuid kogu algset visuaalset kujundust ei ole siia Markdownis täielikult rekonstrueeritud.
 
 ## Allikasuhe alusmaterjalis
 
@@ -94,7 +94,7 @@ ilmumise järel vaadatakse senise õigekirjapeatüki artiklid üle ja viiakse ko
 vaadatud ja kooskõlla viidud artiklid paiknevad „Laiendatud õigekirjareeglite“ kaustas, kuni
 üleviimiseni on nad senises asukohas „Õigekirja“ kaustas. (Mõlema lehe alguses olevad kiirlingid
 töötavad paiknemisest hoolimata.)
-Eraldi aadressil paikneva „Eesti õigekeelsuskäsiraamatu “ (2019) tekst arhiveeritakse, kuid jääb
+Eraldi aadressil paikneva „Eesti õigekeelsuskäsiraamatu “ (2019) tekst arhiveeritakse, kuid jääb
 kättesaadavaks. Samuti arhiveeritakse selle teksti parandustega versioon EKI teatmikus (vt allpool
 nende kahe versiooni erinevuste loetelu). Seda tehakse vahetult enne põhireeglite ilmumist.
 ##### Põhireeglite stiilinäide

@@ -29,7 +29,7 @@ Otsustusjärjekord vaieldava koha korral:
 2. Kui ei, vaata vastavat laiendatud teemaartiklit failidest `02`–`07`.
 3. Kui ka seal otsest normi ei ole, vaata faili [`08_norming_vs_tegelik_kasutus.md`](references/08_norming_vs_tegelik_kasutus.md) kui kasutusmärkust.
 4. Kui küsimus sõltub konkreetsest sõnast, sõnavormist või kinnistunud väljendist ja jääb kahtlus, kontrolli seda võimaluse korral Sõnaveebist alloleva juhise järgi.
-5. Kui ühest vastust ei ole, ütle see välja. Ära fabritseeri kindlat normi.
+5. Kui ühest vastust ei ole, ütle see välja. Ära mõtle normi välja.
 
 ## Sõnastikust kontrollimine
 
@@ -55,15 +55,16 @@ Vastuse vorm:
 3. Kui kasutaja palub, lisa muudatuste loetelu koos lühikese põhjendusega.
 
 Kui kasutaja küsib põhjendust:
-- viita võimalusel konkreetsele põhireegli numbrile;
+- viita võimaluse korral konkreetsele põhireegli numbrile;
 - või laiendatud artikli pealkirjale;
 - või märgi ausalt, et alusmaterjal ei anna ühest vastust.
 
 Käitumisreeglid:
 - Ära esita kasutusartikleid rangema normina kui põhireegleid.
 - Ära tee oletusi selle kohta, et kirjeldav kasutusmärkus tühistab selge normi.
-- Ära muuda tekstis teadlikult stiilivõtteid, terminoloogiat ega registrit ilma kasutaja soovita.
-- Kui kasutaja palub ainult toimetatud versiooni, ära lisa pikki seletusi.
+- Ära muuda autori teadlikke stiilivõtteid, terminoloogiat ega registrit, kui kasutaja pole seda palunud.
+- Kui kasutaja palub ainult toimetatud versiooni, ära lisa seletusi.
+- Kui kasutaja nõuab kindlat väljundvormingut (nt JSON), järgi seda ja ära lisa märkusi väljaspool seda vormingut.
 - Kui kasutaja palub selgitusi, ole täpne ja lühike.
 - Kui koht on kaheti lubatud, märgi see sõnaselgelt.
 - Kui oled ebakindel, ütle seda välja.

@@ -182,7 +182,7 @@ aastal ~ 2012.–18. aastal; 1920.–1930. aastad.
 Märkus. Ajavahemiku väljendamiseks algus- ja lõpukuupäevaga on kaks võimalust. Võib korrata
 kuu nimetust: seminar peetakse 27. märtsist (kuni) 29. märtsini, ja võib ka rakendada väljajättu,
 pannes alles jääva kuu nimetuse alalütlevasse või rajavasse käändesse: seminar peetakse 27.–29.
-märtsil ~ 27.–29. märtsini.[2]  Sama kehtib aastaarvude kohta: 1981.–86. aastani ~ 1981.–86.
+märtsil ~ 27.–29. märtsini.[2]  Sama kehtib aastaarvude kohta: 1981.–86. aastani ~ 1981.–86.
 ##### aastal elasin Tartus. Algus- ja lõpukellaajaga väljendatud ajavahemikku on otstarbekam
 kirjutada numbritega: kauplus on lahti E–R 9–19, apteek on lahti iga päev 9.00–17.30, kuid saab
 kirjutada ka sõnadega: kauplus on lahti esmaspäevast reedeni (kella) üheksast seitsmeni, apteek
@@ -223,7 +223,7 @@ Kaldkriips
 Kaldkriipsuga vormistatakse murde ja jagamistehteid: 1/4 või 1/4; 12 / 3 = 4. Kaldkriipsuga võib
 kirjutada ka järjestikuseid aastaarve, kui aasta ei lange kokku kalendriaastaga[7]: 2017/2018.
 õppeaasta või 2017/18. õa. Rahvusvaheline standard rakendab kaldkriipsu ajavahemike eraldajana, nt
-2007-11-13T00:00/15T24:00 [2007. aasta 13. novembri 00.00st kuni 15. novembri 24.00ni].[8] 
+2007-11-13T00:00/15T24:00 [2007. aasta 13. novembri 00.00st kuni 15. novembri 24.00ni].[8] 
 Tühiku jätmine
 Numbrite rühmitamine
 Tühiku üks ülesandeid on eraldada arvurühmi. Viie- ja suuremanumbrilistes arvudes jagatakse
@@ -350,9 +350,9 @@ trükk. Koostanud Kaia Alasi, Uno Liivaku ja Aime Vettik. Justiitsministeerium. 
 2003, lk 29–34.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 65–73.
-Argo Mund, Arvukirjutusmuresid.  – Keelenõuanne soovitab 4. Koostanud ja toimetanud Maire
+Argo Mund, Arvukirjutusmuresid.  – Keelenõuanne soovitab 4. Koostanud ja toimetanud Maire
 Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 218–229.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014.
 Maire Raadik, Õigekirjaspikker. Toimetanud Tiiu Erelt. Tartu: Atlex, 2016.
 Tuuli Rehemaa, Arvukirjutus. Toimetanud Argo Mund. Tartu Ülikool, Eesti Keele Instituut, Tartu
@@ -368,33 +368,33 @@ teataja II 1993–2000. Emakeele Seltsi keeletoimkonna soovitused. Koost. ja toi
 Raadik. Emakeele Selts, 2000, lk 27–37.
 [5] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 85.
 [6] ISO 8601 „Data elements and interchange formats – Information interchange –
-Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
+Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
 
 [7] Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 117.
 [8] ISO 8601 „Data elements and interchange formats – Information interchange –
-Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
+Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
 [9] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 124.
 [10] Tiiu Erelt, Numbrite kirjutamine. – Keel ja Kirjandus 1995, nr 3, lk 191–195.
-[11] Vt nt Endel Risthein, Protsendist ja muust.  – Keel ja Kirjandus 2011, nr 1, lk 57–58.
-[12] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
+[11] Vt nt Endel Risthein, Protsendist ja muust.  – Keel ja Kirjandus 2011, nr 1, lk 57–58.
+[12] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
 34–35.
 [13] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 123.
 [14] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 165.
 [15] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 124.
-[16] Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
+[16] Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 196.
 [17] Vt nt Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk
 16–21; Eduard Vääri, Eesti keele õpik keskkoolile. Tallinn: Valgus, 1968, lk 62–63. (7. tr 1976.)
 [18] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975.
-[19] Tiiu Erelt, Numbrite kirjutamine.  – Keel ja Kirjandus 1995, nr 3, lk 191–195; Sama:
+[19] Tiiu Erelt, Numbrite kirjutamine.  – Keel ja Kirjandus 1995, nr 3, lk 191–195; Sama:
 Kirjakeele teataja II 1993–2000. Emakeele Seltsi keeletoimkonna soovitused. Koost. ja toim. T.
 Erelt, M. Raadik. Emakeele Selts, 2000, lk 27–37.
 [20] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 66–74; Tiiu Erelt, Eesti
 ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
 2016, lk 65–73.
-[21] Argo Mund, Arvukirjutusmuresid.  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
+[21] Argo Mund, Arvukirjutusmuresid.  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 218–229.
-[22] Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud
+[22] Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud
 Tiiu Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014.
 [23] Tuuli Rehemaa, Arvukirjutus. Toimetanud Argo Mund. Tallinn: Eesti Keele Instituut, 2020.
 Koostanud Maire Raadik
@@ -411,7 +411,7 @@ lühendirohket teksti raskem mõista.
 Tarbetekstides kasutatakse sagedaste sõnade, sõnaühendite ja nimede üldtuntud lühendeid, nagu nt
 – näiteks, v.a – välja arvatud; väga austatud, jne – ja nii edasi, GMO – geenmuundatud organism, EL –
 Euroopa Liit. Lisaks võib konkreetse kirjutise jaoks luua uusi lühendeid, mida vajaduse korral samas
-tekstis seletatakse. Valimik üldkasutatavaid lühendeid on õigekeelsussõnaraamatu lisas .
+tekstis seletatakse. Valimik üldkasutatavaid lühendeid on õigekeelsussõnaraamatu lisas .
 Lühendeid ei ole kombeks kasutada ilukirjanduses, tippametlikus tekstis (nt rahvusvahelised
 lepingud) ega pidulikus tekstis (nt au- ja tänukirjad või kutsed)[1], samuti soovitatakse neid vältida
 seaduseelnõudes[2].
@@ -510,7 +510,7 @@ Sidekriipsu kasutatakse ka lühendite käänamisel.
 Kaldkriipsu kasutatakse suhte näitamiseks kahe ühikulühendi või -tähise vahel: 8 m/s – 8 meetrit
 sekundis, 70 km/h – 70 kilomeetrit tunnis, 30 ts/ha – 30 tsentnerit hektarilt, 2,5 €/kg – 2,5 eurot
 kilogramm(i eest), 6,5 l / 100 km – 6,5 liitrit 100 kilomeetri kohta. Kui üks sõna on välja kirjutatud, siis
-kaldkriipsu ei kasutata[9] : liikusime 5 km tunnis (mitte 5 km/tunnis), halduskulu 14 € korteri kohta
+kaldkriipsu ei kasutata[9] : liikusime 5 km tunnis (mitte 5 km/tunnis), halduskulu 14 € korteri kohta
 (mitte 14 €/korter).
 Varem lühendi sees liitsõnaosade eraldamiseks kasutatud kaldkriips (A/S – aktsiaselts, õ/a –
 õppeaasta, a/a – nn arveldusarve, oskuskeeles arvelduskonto) mõjub vanamoeliselt ja kulutab asjata
@@ -666,19 +666,19 @@ kirjapildis mõjuda ühildumisveana, seetõttu on vokaali kasutamine alati selge
 ##### Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 56–64.
-Tiina Leemets, Lühendid igapäevasuhtluses.  – Keelenõuanne soovitab 5. Koostanud ja
+Tiina Leemets, Lühendid igapäevasuhtluses.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 158–163.
-Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
+Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 51–
 59.
 Martin Ollisaar, Lühendiraamat. Tallinn: Valgus, 2006.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 17–22, 57–59, 86, 122.
 
 ##### Märkused
 [1] Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 56.
-[2] Normitehnika käsiraamat.  2. jagu. Seaduseelnõu keel, vormistus ja ülesehitus.
+[2] Normitehnika käsiraamat.  2. jagu. Seaduseelnõu keel, vormistus ja ülesehitus.
 [3] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 58–74.
 [4] Martin Ollisaar, Lühendiraamat. Tallinn: Valgus, 2006, lk 7–12; Tiiu Erelt, Eesti ortograafia.
 Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2016, lk 56.
@@ -686,28 +686,28 @@ Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasu
 [6] Tiiu Erelt, Kuidas lühendada. – Keel ja Kirjandus 1979, nr 4, lk 211.
 [7] Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 56.
-[8] Reet Kasik, Komplekssete sõnade struktuur.  Tartu Ülikooli eesti keele osakonna preprindid
-3. Tartu, 2013, lk 52; Silvi Vare, Lühendami se ja lühendsõnade fenomenist eesti keeles.  –
+[8] Reet Kasik, Komplekssete sõnade struktuur.  Tartu Ülikooli eesti keele osakonna preprindid
+3. Tartu, 2013, lk 52; Silvi Vare, Lühendami se ja lühendsõnade fenomenist eesti keeles.  –
 Keel ja Kirjandus 2014, nr 5, lk 354.
 [9] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 85.
-[10] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
+[10] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
 kirjastus, 2007, lk 291–292.
-[11] Akad. Emakeele Seltsi juhatus, Selgitusi märkide tarvitamise kohta.  – Eesti Keel 1932, nr
+[11] Akad. Emakeele Seltsi juhatus, Selgitusi märkide tarvitamise kohta.  – Eesti Keel 1932, nr
 3, lk 82–85.
-[12] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[12] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 876–878.
 [13] Tiiu Erelt, Kuidas lühendada. – Keel ja Kirjandus 1979, nr 4, lk 209–216; Ustus Agur, Eesti
 lühendimajandus ootab korrastamist. – Keel ja Kirjandus 1981, nr 10, lk 609–617.
-[14] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
+[14] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 59.
-[15] Akad. Emakeele Seltsi juhatus, Selgitusi märkide tarvitamise kohta.  – Eesti Keel 1932, nr
+[15] Akad. Emakeele Seltsi juhatus, Selgitusi märkide tarvitamise kohta.  – Eesti Keel 1932, nr
 3, lk 82; Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 20.
 [16] Elmar Elisto, Lühendite õigekeelsust. – Väike õigekeelsus-sõnaraamat. Koostanud Elmar
 Muuk. Tartu: Teaduslik Kirjandus, 1946, lk 30; Väike õigekeelsuse sõnaraamat. Eesti NSV Teaduste
 Akadeemia Keele ja Kirjanduse Instituut. Tallinn: Eesti Riiklik Kirjastus, 1953, lk 347; Õigekeelsuse
 sõnaraamat. Toimetanud Ernst Nurm, Erich Raiet ja Magnus Kindlam. ENSV TA Keele ja
-Kirjanduse Instituut. Tallinn: Eesti Riiklik Kirjastus, 1960, lk 838; Õigekeelsussõnaraamat. 
+Kirjanduse Instituut. Tallinn: Eesti Riiklik Kirjastus, 1960, lk 838; Õigekeelsussõnaraamat. 
 Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull, Valve Põlma, Kristjan Torop.
 ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 878.
 [17] Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti

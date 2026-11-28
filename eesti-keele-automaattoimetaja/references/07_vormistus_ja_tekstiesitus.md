@@ -90,11 +90,11 @@ tänapäeval harva. Rohkem kasutati sõredat kirja kirjutusmasina aegadel, kui s
 allakriipsutuse kõrval põhilisi teksti esiletõstu vahendeid.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 50.
-Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
+Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
 kielten keskus.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 331.
 
@@ -104,21 +104,21 @@ Kirjanduse Instituut, 1993, lk 331.
 Tartu: RK „Teaduslik Kirjandus“, 1948.
 [4] Võõrsõnade leksikon. Koostanud Richard Kleis, Johannes Silvet, Eduard Vääri. Tallinn: Eesti
 Riiklik Kirjastus, 1961.
-[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976.
 [6] Vt nt Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 156.
-[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
+[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
 35.
 [8] Emakeele Seltsi keeletoimkonna 23.–28.02.2012. aasta meilikoosoleku materjalid.
-[9] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
+[9] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 59.
-[10] Vt ka Maire Raadik, Mida uut on uues õigekeelsussõnaraamatus?  – Keelenõuanne
+[10] Vt ka Maire Raadik, Mida uut on uues õigekeelsussõnaraamatus?  – Keelenõuanne
 soovitab 5. Koostanud ja toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele
 Sihtasutus, 2015, lk 210.
 [11] Judith Butcher, Caroline Drake, Maureen Leach, Butcher’s Copy-editing. The Cambridge
-##### Handbook for Editors, Copy-editors and Proofreaders.  Fourth edition, fully revised and
+##### Handbook for Editors, Copy-editors and Proofreaders.  Fourth edition, fully revised and
 updated. Cambridge University Press, 2006, lk 138.
-[12] Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
+[12] Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
 kielten keskus.
 
 #### Tühikud
@@ -194,9 +194,9 @@ numbriga (nt käsitsi kirjutamisel);
 12) telefoni- ja faksinumbritesse, nt tel +372 612 9819, faks 442 0774, mob 5354 5556.
 Topelttühikud tuleb tekstist kõrvaldada.
 ##### Kirjandus
-Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
+Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 191–204.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 136–139.
 
 #### Tabel
@@ -265,7 +265,7 @@ vältida ka veerupealkirjade ümbersõnastamine.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 58–74.
 
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 121–131.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 24–27.
@@ -435,7 +435,7 @@ dokumendi või dokumenti).
 küsimuste loetelu vormistamist.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 48–49.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 112–120.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 70–71.
@@ -565,7 +565,7 @@ Lühendiga vt vormistatud viide jäetakse tavaliselt nimetavasse käändesse. Ku
 Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 86–94.
 ##### Maire Raadik, Väikesed tarbetekstid. Käsiraamat. Teine, täiendatud trükk. Toimetanud Tiiu
-Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 132–135.[1] 
+Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 132–135.[1] 
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 34–49.
 
@@ -704,10 +704,10 @@ ajalehesõnumites), siis sobib pärast koolonit jätkata väiketähega ja ilma j
 puhul võib siiski panna jutumärgid ja alustada kooloni järelt suure tähega.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 51–54.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasustus, 2004, lk 174–181.
 
-Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 213–220.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 33.
@@ -810,10 +810,10 @@ Emakeele Selts, 2011, lk 148–150.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 569–570.
-Maire Raadik, Kuidas vormistada otsekõnet?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada otsekõnet?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 221–225.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 246, 290.
@@ -823,7 +823,7 @@ Emakeele Selts, 2011, lk 149.
 [2] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 290.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 391.
 
@@ -958,10 +958,10 @@ kursiivi ehk ei rakendata topeltesiletõstu. Pealkirja käänamisel on tavaks m�
 õigekirja piiri ülakomaga[2]: meenutab George Gershwini „Rhapsody in Blue’d“; osales „America’s
 Next Top Model’i“ saates.
 ##### Kirjandus
-Argo Mund, Ettevaatust! Pealkiri!  – Keelenõuanne soovitab 3. Koostanud ja toimetanud Maire
+Argo Mund, Ettevaatust! Pealkiri!  – Keelenõuanne soovitab 3. Koostanud ja toimetanud Maire
 Raadik. Tallinn: Eesti Keele Sihtasutus, 2004, lk 105–109.
-Argo Mund, Kuidas kirjutada kaksikpealkirju.  EKI keelenõuanne 12.01.2018.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
+Argo Mund, Kuidas kirjutada kaksikpealkirju.  EKI keelenõuanne 12.01.2018.
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
 Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
 
 ##### Märkused
@@ -970,7 +970,7 @@ Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
 harjutusülesannetega ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 42;
 Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 156–159;
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael, Silvi
-Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 420.
 

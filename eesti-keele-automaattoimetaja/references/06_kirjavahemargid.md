@@ -132,8 +132,8 @@ piltmärki ehk algemotikoni (ingl smiley) on eesti keeles nimetatud naerunäoks.
 [4] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 85.
 [5] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 124.
 [6] Tiiu Erelt, Numbrite kirjutamine. – Keel ja Kirjandus 1995, nr 3, lk 191–195.
-[7] Endel Risthein, Protsendist ja muust.  – Keel ja Kirjandus 2011, nr 1, lk 57–58.
-[8] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
+[7] Endel Risthein, Protsendist ja muust.  – Keel ja Kirjandus 2011, nr 1, lk 57–58.
+[8] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
 31–37.
 [9] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 123.
 [10] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 165.
@@ -150,7 +150,7 @@ kirjastus, 2010.
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 24. mai 2022. Algusleht PDF-is: 94._
 
 Katkestusjooned [– – –] või [- – -] tähistavad tekstist välja jäetavaid lauseid või lõike, neid on
-nimetatud ka pika väljajätu märgiks[1] . Nt Esseistika on nagu katsejaam, mis kisub alateadvuse
+nimetatud ka pika väljajätu märgiks[1] . Nt Esseistika on nagu katsejaam, mis kisub alateadvuse
 hämarast varjust lagedale mingi tundmatu valdkonna algupärase idee. Selles seisneb ka esseistika
 võlu: temas on hoogu, lopsakust ja piisavalt avastuslikku jõudu. Žanrina on esseistika kõige lähemal
 metsikule mõtlemisele. Suurt osa inimesest on tänapäeval ikka veel üsna võimatu teaduslikult uurida ja
@@ -162,14 +162,14 @@ Eri autorid on läbi aegade pakkunud erinevaid pika väljajätu märke: Johannes
 2000 [– – –] ja [- – -][6].
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 415.
-Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 213–220.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 415.
 [2] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
@@ -177,7 +177,7 @@ lk 290.
 [3] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 51–52.
 
 [4] Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael, Silvi
-##### Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 415.
 [5] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 88.
@@ -219,12 +219,12 @@ mis aitasid vanal uskumuste kihil ellu jääda.
 Tavaliselt kasutatakse katkestuspunkte keeleteadustekstides.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 414–415.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 88.
-Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 213–220.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 33.
@@ -278,7 +278,7 @@ Sellest ei maksa siiski probleemi teha, sest paralleelaadresse on tegelikult vä
 seesuguste pikkade ja ebaotstarbekate aadresside arvu soovitatakse veelgi kärpida.[7]
 5) värsivahemärgina, kui värsid on kirjutatud järjestikuse tekstina, nt Murdes ahelad ja ketid, / mis
 meid kinni nöörisid, / vabaneme, marionetid, / muredest, mis stöörisid! (Juhan Viiding). Salmivahet
-märgivad kaks kõrvutist kaldkriipsu.[ 8]
+märgivad kaks kõrvutist kaldkriipsu.[ 8]
 ja/või-tarind
 Eri võimalusi märkiva kaldkriipsu tarvitamise erijuhtumeid on tarind ja/või. Seda kasutatakse
 niisugustes loeteludes, kus väide võib kehtida nii kõigi loetelu liikmete kohta korraga kui ka osa
@@ -341,7 +341,7 @@ Ametniku keelekäsiraamat. Õigusaktide ja muude dokumentide koostaja abiline. 2
 trükk. Koostanud Kaia Alasi, Uno Liivaku ja Aime Vettik. Justiitsministeerium. Tallinn: Juura,
 2003, lk 72. (Kaldkriipsu osa koostanud Krista Kerge.)
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 424.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -349,42 +349,42 @@ Keele Sihtasutus, 2016, lk 87.
 Kielitoimiston oikeinkirjoitusopas. 11. painos. Salli Kankaanpää (päätoimittaja), Elina Heikkilä,
 Riitta Korhonen, Sari Maamies, Aino Piehl. Kotimaisten kielten keskuksen julkaisuja 171.
 Helsinki: Kotimaisten kielten keskus, 2013, lk 245–246.
-Maire Raadik, Kaldkriips. Lugeja vastutusel.  – Õiguskeel 2016, 1.
+Maire Raadik, Kaldkriips. Lugeja vastutusel.  – Õiguskeel 2016, 1.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 424.
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari, Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 424.
 [3] Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 85.
 [4] Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 117.
-[5] Vabariigi Valitsuse 08.10.2015 määrus nr 103 „Aadressiandmete süsteem“ .
+[5] Vabariigi Valitsuse 08.10.2015 määrus nr 103 „Aadressiandmete süsteem“ .
 [6] Vt nt Maire Raadik, Väikesed tarbetekstid. Käsiraamat. Teine, täiendatud trükk. Toimetanud
 Tiiu Erelt. Tallinn: Eesti Keele Sihtasutus, 2014, lk 137–138.
 
-[7] Aadressiandmete käsiraamat.  Koostaja: Maa-ameti aadressiandmete osakond.
+[7] Aadressiandmete käsiraamat.  Koostaja: Maa-ameti aadressiandmete osakond.
 [8] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari, Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 424.
 [9] Ametniku keelekäsiraamat. Õigusaktide ja muude dokumentide koostaja abiline. 2.,
 täiendatud trükk. Justiitsministeerium. Tallinn: Juura, 2003, lk 72. (Kaldkriipsu osa koostanud
 Krista Kerge.)
-[10] Maire Raadik, Kuidas seda tõlgendada?  – Õiguskeel 2012. Tallinn: Juura, Õigusteabe AS,
+[10] Maire Raadik, Kuidas seda tõlgendada?  – Õiguskeel 2012. Tallinn: Juura, Õigusteabe AS,
 lk 77–91.
 [11] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari, Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 411.
 [12] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus,
 1968, lk 379–382.
-[13] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
+[13] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt, Henn Saari. Tallinn: Valgus, 1985, lk 59.
 [14] ISO 8601 „Data elements and interchange formats – Information interchange –
-Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
+Representation of dates and time“. Refereeritud https://en.wikipedia.org/wiki/ISO_8601 .
 
 #### Sulud
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 24. mai 2022. Algusleht PDF-is: 112._
@@ -395,7 +395,7 @@ kinnisuluks.
 Tavatekstis kasutatakse peamiselt ümarsulge ( ) ja nurksulge [ ], viimaseid on argikeeles nimetatud
 ka kandilisteks sulgudeks. Sõnaraamatutes kasutatakse lisaks looksulge { }, mida argikeeles on
 nimetatud ka loogelisteks sulgudeks, ning noolsulge < >. Sulgudena kasutatakse ka kald- ja
-püstkriipse, vastavalt kaldsulud / / ja tikksulud | |.[ 1] 
+püstkriipse, vastavalt kaldsulud / / ja tikksulud | |.[ 1] 
 Lahtisulu järele ega kinnisulu ette ei jäeta tühikut, st sulud kirjutatakse nende sees oleva sõna(osa)ga
 kokku.
 ##### Ümarsulud
@@ -455,40 +455,40 @@ ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 38–3
 Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 156–157.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 417–419.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 86.
-Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 86–87.
-Sirje Mäearu, Kaasa arvatud ja välja arvatud.  – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina
+Sirje Mäearu, Kaasa arvatud ja välja arvatud.  – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina
 Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja toimetanud Tiiu Erelt ja Maire
 Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 111–115.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 417–418.
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 419.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 102–103.
 [4] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 418.
 [5] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 418.
 
 [6] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 419.
 
@@ -559,26 +559,26 @@ ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 41–4
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 419–420.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Tallinn: Eesti Keele Sihtasutus, 2016, lk 85–
 86.
 Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 145–160.
-##### Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Eesti Keele
+##### Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Eesti Keele
 Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 70.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 92.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, 419–420.
-[2] Peeter Päll, Teiskeelsete nimede hääldamise juhiseid.  – Eesti õigekeelsussõnaraamat ÕS
+[2] Peeter Päll, Teiskeelsete nimede hääldamise juhiseid.  – Eesti õigekeelsussõnaraamat ÕS
 2018. Toimetanud Maire Raadik. Koostanud Tiiu Erelt, Tiina Leemets, Sirje Mäearu, Maire Raadik.
 Eesti Keele Instituut. Tallinn: EKSA, 2018.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, 420.
 [4] Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 159–160.
@@ -587,7 +587,7 @@ Kirjanduse Instituut, 1993, 420.
 harjutusülesannetega ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 42;
 Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 156–159;
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael, Silvi
-Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 420.
 
@@ -682,7 +682,7 @@ ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 37–3
 Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 148–150.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 415–417.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
@@ -693,29 +693,29 @@ EVS 8:2000. Infotehnoloogia reeglid eesti keele ja kultuuri keskkonnas. Tallinn:
 Standardikeskus.EVS 8:2008. Infotehnoloogia reeglid eesti keele ja kultuuri keskkonnas. Tallinn:
 Eesti Standardikeskus.
 ##### Maire Raadik, Kuidas vormistada tsitaati? Kuidas vormistada otsekõnet? Mis kujuga on
-jutumärgid?  – Keelenõuanne soovitab 5. Koostanud ja toimetanud Maire Raadik. Eesti Keele
+jutumärgid?  – Keelenõuanne soovitab 5. Koostanud ja toimetanud Maire Raadik. Eesti Keele
 
 Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 213–227.
-Maire Raadik, Mis kujuga on jutumärgid?  – Oma Keel 2014, nr 2, lk 49–50.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Mis kujuga on jutumärgid?  – Oma Keel 2014, nr 2, lk 49–50.
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 164–183.
 Ellen Uuspõld, Argo Mund, Õpetusi ja harjutusi algajale keeletoimetajale. 6., muudatustega
 trükk. Tartu Ülikooli eesti keele osakond. Tartu, 2015, lk 67.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 246, 289.
 ##### Märkused
-[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
-[2] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[2] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 879 jj.
 [3] Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk
 358.
 [4] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 415.
 [5] EVS 8:2000. Infotehnoloogia reeglid eesti keele ja kultuuri keskkonnas. Tallinn: Eesti
@@ -758,22 +758,22 @@ hüüumärgi kasutamine lühendamisel.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396–397.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 83.
-Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 81.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 281, 284, 289.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396.
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396.
 [3] Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 41;
@@ -781,7 +781,7 @@ Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: V
 289.
 [4] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 83.
 [5] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 385.
@@ -851,24 +851,24 @@ Emakeele Selts, 2011, lk 69.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396–397.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 83.
 ##### Karl August Hermann, Eesti keele Lause-õpetus. Eesti keele grammatika teine jagu. Jurjev,
 1896, lk 74.
-Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 80–81.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 285, 289.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396.
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 396.
 [3] Johannes Aavik, Kirjavahemärkide õpetus ühes lühikese lauseõpetusega,
@@ -881,7 +881,7 @@ Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: V
 289.
 [7] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 83.
 [8] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 385.
 [9] Karl August Hermann, Eesti keele Lause-õpetus. Eesti keele grammatika teine jagu. Jurjev,
@@ -894,7 +894,7 @@ Emakeele Selts, 2011, lk 69.
 [12] Keel ja õigus. Temaatiline valik õiguskeeles aastatel 2000–2004 ilmunud kirjutistest. Eesti
 Õiguskeele Keskus. Koostanud Aime Vettik ja Erki Silvet. Tallinn: Juura, 2005, lk 185.
 [13] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 397.
 
@@ -978,27 +978,27 @@ Kirjandus
 Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 155–156, 160–161, 162, 165.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 410–414.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 81–82.
-Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 84–86.
 Helju Vals, Mõte ja kriips. Manitsusi ja küsimusi. – Keel ja Kirjandus 1973, 11, lk 669–675.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 898–
 899.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 412.
 [2] Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 162.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 410.
 
@@ -1108,30 +1108,30 @@ jätta. Kolme või enama ühesuguse tähe vahel on vanemad allikad samuti jätnu
 vahepeal on kriips olnud nõutav[6].
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 420–424.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 78–81.
 Ester Kindlam, Sidekriips ja funktsioonis. – Keel ja Kirjandus 1958, nr 7, lk 412–421.
-Tiina Leemets, Kas siia käib sidekriips?  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
+Tiina Leemets, Kas siia käib sidekriips?  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 184–190.
-Tiina Leemets, Sidekriips liitsõnaosa asemel.  – Keelenõuanne soovitab 5. Koostanud ja
+Tiina Leemets, Sidekriips liitsõnaosa asemel.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 88–90.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 897–
 
 899.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 421.
 [2] Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 81; Õigekeelsussõnaraamat. Toimetanud Rein Kull ja Erich Raiet.
 ##### Koostanud Tiiu Erelt, Rein Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse
 Instituut. Tallinn: Valgus, 1976, lk 899.
-[3] Reet Kasik, Komplekssete sõnade struktuur.  Tartu: Tartu Ülikooli eesti keele osakonna
+[3] Reet Kasik, Komplekssete sõnade struktuur.  Tartu: Tartu Ülikooli eesti keele osakonna
 preprindid 3, 2013, lk 31.
 [4] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 81.
 [5] näiteks: Elmar Muuk, Lühike eesti keeleõpetus I. Hääliku- ja vormiõpetus. Teine,
@@ -1139,7 +1139,7 @@ preprindid 3, 2013, lk 31.
 õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 32; Elmar Muuk, Väike õigekeelsussõnaraamat. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1933, lk 24.
 [6] näiteks: Väike õigekeelsuse sõnaraamat. Eesti NSV Teaduste Akadeemia Keele ja Kirjanduse
 Instituut. Tallinn: Eesti Riiklik Kirjastus, 1953, lk 343-344; Johannes Valgma, Nikolai Remmel,
-Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968, lk 397; Õigekeelsussõnaraamat. 
+Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968, lk 397; Õigekeelsussõnaraamat. 
 Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull, Valve Põlma, Kristjan Torop.
 ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 897, 899.
 
@@ -1164,7 +1164,7 @@ Eestis vahest kõige sagedamini praktiseeritav puhastusrituaal; et vaade jõelt 
 midagi muud ja metsikumat kui vaade kaldalt jõe poole jne.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 407–409.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
@@ -1230,7 +1230,7 @@ kooloni kasutamist arvukirjutuses.
 Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 148–150, 161–162, 164–165.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 409–410.
@@ -1238,33 +1238,33 @@ Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud välj
 Keele Instituut, EKSA, 2020.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 77.
-Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 82–83.
-##### Maire Raadik, Kuidas vormistada tsitaati? Kuidas vormistada otsekõnet?  – Keelenõuanne
+##### Maire Raadik, Kuidas vormistada tsitaati? Kuidas vormistada otsekõnet?  – Keelenõuanne
 soovitab 5. Koostanud ja toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele
 Sihtasutus, 2015, lk 213–225.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 202–203, 233, 281, 287.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari, Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 409.
 [2] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 202.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 125.
 [4] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 409.
 [5] Ellen Uuspõld, Õpetusi ja harjutusi algajale keeletoimetajale. Tartu Ülikooli eesti keele
 õppetool. Tartu: 2002, lk 67.
-[6] Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+[6] Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 17.
-[7] Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+[7] Argo Mund, Vahemärginõuandeid.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 83.
 [8] Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond.
 Eesti keele õppetool. Tartu: Tartu Ülikool, 2000, lk 7.
@@ -1308,23 +1308,23 @@ lahtrites esitatud sõnad ja laused ei vaja lõpupunkti.[9] Neid põhimõtteid s
 punkti kasutamist lühendamisel, arvukirjutuses ja otsekõne vormistuses.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 393–396.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 75.
-Kirjakeele teataja II. 1993–2000.  Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja
+Kirjakeele teataja II. 1993–2000.  Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja
 toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Emakeele Selts, 2000, lk 38.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 280–295.
 ##### Märkused
-[1] Kirjakeele teataja II. 1993–2000.  Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja
+[1] Kirjakeele teataja II. 1993–2000.  Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja
 toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Emakeele Selts, 2000, lk 38. (Otsust selgitab Krista
 Kerge.)
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, lk 393.
 [3] Johannes Aavik, Kirjavahemärkide õpetus. Teine täiendatud trükk. Tartu: Istandik, 1927, lk
@@ -1589,11 +1589,11 @@ Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud välj
 Keele Instituut, EKSA, 2020.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 75–76.
-Argo Mund, Vahel on koma ka ja ees.  – Keelenõuanne soovitab 3. Koostanud ja toimetanud
+Argo Mund, Vahel on koma ka ja ees.  – Keelenõuanne soovitab 3. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2004, lk 153–158.
-Argo Mund, Maire Raadik, Komaga ja komata.  – Keelenõuanne soovitab 4. Koostanud ja
+Argo Mund, Maire Raadik, Komaga ja komata.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 147–163.
-##### Tuuli Rehemaa, Tule loe keelenõunuppu! 
+##### Tuuli Rehemaa, Tule loe keelenõunuppu! 
 Ellen Uuspõld, des– ja mata-vormide kaassõnastumine ja eesti komareeglid. – Keele kannul.
 Pühendusteos Mati Erelti 60. sünnipäevaks 12. märtsil 2001. Tartu Ülikooli eesti keele õppetooli
 toimetised 17. Tartu, 2001, lk 306–321.
@@ -1610,7 +1610,7 @@ Kirjanduse Instituut, lk 399.
 Emakeele Selts, 2011, lk 144.
 [3] Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 143.
-[4] Argo Mund, Maire Raadik, Komaga ja komata.  – Keelenõuanne soovitab 4. Koostanud ja
+[4] Argo Mund, Maire Raadik, Komaga ja komata.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 159.
 [5] Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk
 366.
@@ -1677,11 +1677,11 @@ Katkestusjooned
 Muid märke
 Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 391–392.
 [2] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 391.
 [3] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
@@ -1691,6 +1691,6 @@ lk 283.
 [5] Mati Erelt, Lause õigekeelsus. Juhatused ja harjutused. Kolmas, täiendatud trükk. Tallinn:
 Emakeele Selts, 2011, lk 156.
 [6] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 397.

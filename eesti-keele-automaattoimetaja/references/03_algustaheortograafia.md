@@ -38,11 +38,11 @@ Gustaf ja kuninganna Silvia, Tema Kuninglik Kõrgus Edinburghi hertsog prints Ph
 ##### Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 37.
-Tiina Leemets, Austus ei sõltu algustähest.  – Keelenõuanne soovitab 3. Koostanud ja
+Tiina Leemets, Austus ei sõltu algustähest.  – Keelenõuanne soovitab 3. Koostanud ja
 toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2004, lk 150–152.
-Maire Raadik, Kes on meie riigipea?  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
+Maire Raadik, Kes on meie riigipea?  – Keelenõuanne soovitab 4. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 230–231.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 16, 83–88.
 Koostanud Maire Raadik
 
@@ -67,7 +67,7 @@ aasta, valge hobuse aasta.
 ##### Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 37.
-##### Pühade ja tähtpäevade seadus. 
+##### Pühade ja tähtpäevade seadus. 
 Koostanud Maire Raadik
 
 #### Ajaloosündmused
@@ -129,29 +129,29 @@ Ajaloosündmuste püsikindlust markeeriv esisuurtäht on erialapruugist kunagi �
 kantud, kuid tänapäeva sündmusrohkes maailmas ei ole erialateadmisi eeldava malli rakendamine üldkeelele enam
 jõukohane.
 ##### Kirjandus
-Ajaloosündmuste algustäheortograafia.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
+Ajaloosündmuste algustäheortograafia.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
 Selgitanud Urve Pirso.
-Ajaloosündmuste nimetuste õigekiri.  Emakeele Seltsi keeletoimkonna otsus 16.11.2012.
+Ajaloosündmuste nimetuste õigekiri.  Emakeele Seltsi keeletoimkonna otsus 16.11.2012.
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 2. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1964, lk 145–146.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 367.
-Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
+Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
 228–234.
-Maire Raadik, Ajaloosündmuste algustäht. Tagasivaade.  – Keel ja Kirjandus 2016, nr 5, lk 373–
+Maire Raadik, Ajaloosündmuste algustäht. Tagasivaade.  – Keel ja Kirjandus 2016, nr 5, lk 373–
 377.
 
-Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935, nr
+Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935, nr
 5, lk 225–226.
-Henn Saari, Algustähe ja jutumärkide reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk
+Henn Saari, Algustähe ja jutumärkide reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk
 649–660.
 ##### Märkused
 [1] Arnold Kask, Eesti kirjakeele ajaloost. 2. osa. Tartu Riikliku Ülikooli eesti keele kateeder. Tartu:
 Tartu Riiklik Ülikool, 1970, lk 404.
-[2] Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935,
-nr 5, lk 225–226; Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel
+[2] Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935,
+nr 5, lk 225–226; Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel
 1937, nr 7–8, lk 229.
 [3] Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk
 323.
@@ -164,11 +164,11 @@ Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1
 ##### (Suure ja väikese algustähe osa koostanud Aino Kiindok.)
 [6] Õigekeelsussõnaraamat. Toimetanud Rein Kull, Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 884.
-[7] Ajaloosündmuste algustäheortograafia.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
+[7] Ajaloosündmuste algustäheortograafia.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
 Selgitanud Urve Pirso.
 [8] Avalik pöördumine Emakeele Seltsi poole seoses ajaloosündmuste õigekirjaga. Eesti
 Päevaleht 29. VIII 2012.
-[9] Ajaloosündmuste nimetuste õigekiri.  Emakeele Seltsi keeletoimkonna otsus 16.11.2012.
+[9] Ajaloosündmuste nimetuste õigekiri.  Emakeele Seltsi keeletoimkonna otsus 16.11.2012.
 Koostanud Maire Raadik
 
 #### Sõidukid
@@ -187,7 +187,7 @@ Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele
 Sihtasutus, 2016, lk 36–37.
 ##### Märkused
-[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 Koostanud Maire Raadik
@@ -252,19 +252,19 @@ on registreeritud kaubamärk; Cardioace on Vitabiotics Ltd. registreeritud kauba
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 36.
 
-Sirje Mäearu, Ravimid ja toimeained.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+Sirje Mäearu, Ravimid ja toimeained.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 69–76.
-Helika Mäekivi, Hoiatustähisega kaubamärginime käänamine . – Õiguskeel 2008, lk 140–147.
-Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Helika Mäekivi, Hoiatustähisega kaubamärginime käänamine . – Õiguskeel 2008, lk 140–147.
+Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 115– 121.
 ##### Märkused
-[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 [2] Samu põhimõtteid järgitakse soome keeles, vt Kotimaisten kielten keskus. Kielitoimiston
-##### ohjepankki. Tuotenimet. 
-[3] Sirje Mäearu, Ravimid ja toimeained.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
+##### ohjepankki. Tuotenimet. 
+[3] Sirje Mäearu, Ravimid ja toimeained.  – Keelenõuanne soovitab 5. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 71.
 Koostanud Maire Raadik
 
@@ -345,7 +345,7 @@ Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 2. vihik. Koostanud P
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1964, lk 155–157.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 34–35.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 171–173.
 Koostanud Maire Raadik
 
@@ -371,15 +371,15 @@ Kuldkaru ja Kuldne Palmioks, moeauhind Hõbenõel.
 jutumärkide kasutamisest.[1]
 Kirjandus
 
-Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 34.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 173–174.
 ##### Märkused
-[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 Koostanud Maire Raadik
@@ -463,14 +463,14 @@ nimetusi on tavaks kirjutada esisuurtähega: Esimene Moosese raamat, Koguja raam
 tegude raamat.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 375–377.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 32–33.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 164–174.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
 Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
 Õigekeelsussõnaraamat. Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 884.
@@ -501,16 +501,16 @@ Emakeele Seltsi aastaraamat.
 
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 369–370.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 32.
-Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 ##### Märkused
-[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
+[1] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II. 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
 Koostanud Maire Raadik
@@ -634,43 +634,43 @@ tähega: Lucas Cranach vanem, Alexandre Dumas noorem.
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 2. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1964, lk 138–141.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 364–383.
-Tiiu Erelt, Nimetäiendiga piltlikud väljendid (Damoklese mõõk ja Rootsi kardinad).  – Tiiu Erelt,
+Tiiu Erelt, Nimetäiendiga piltlikud väljendid (Damoklese mõõk ja Rootsi kardinad).  – Tiiu Erelt,
 Mati Erelt, Maire Raadik, Tiina Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja
 toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 147–149.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 30–31.
-##### Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
+##### Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
 Kirjandus 1958, nr 11, lk 689–695.
-##### Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
+##### Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
 27.06.2018. Selgitanud Peeter Päll.
-##### Ernst Nurm, Käändumatutest omadussõnadest.  (Jätkame mõttevahetust.) – Keel ja
+##### Ernst Nurm, Käändumatutest omadussõnadest.  (Jätkame mõttevahetust.) – Keel ja
 Kirjandus 1958, nr 8, lk 620–624.
-##### August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
+##### August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
 Kirjandus 1958, nr 4–5, lk 290–292.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 364–365.
-Ants Viires, Hädas suure ja väikese algustähega.  (Jätkame mõttevahetust.) – Keel ja Kirjandus
+Ants Viires, Hädas suure ja väikese algustähega.  (Jätkame mõttevahetust.) – Keel ja Kirjandus
 1958, nr 6, lk 356–360.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 382.
-[2] Tiiu Erelt, Vabariiklikus õigekeelsuskomisjonis.  [ÕSi morfoloogia; koha- ja isikunimede
+[2] Tiiu Erelt, Vabariiklikus õigekeelsuskomisjonis.  [ÕSi morfoloogia; koha- ja isikunimede
 täiendosa kirjutamine.] – Keel ja Kirjandus 1975, nr 1, lk 44.
 [3] Tiiu Erelt, Eesti keelekorraldus. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
 2002, lk 234–235.
 [4] Elmar Muuk, Väike õigekeelsus-sõnaraamat. 7. trükk. Tartu: Eesti Kirjanduse Selts, 1940, lk 12.
 
-[5] Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
+[5] Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
 Kirjandus 1958, nr 11, lk 690.
-[6] Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
+[6] Isiku- ja kohanimeliste täiendite ortograafiast.  (Mõttevahetuse kokkuvõtteks.) – Keel ja
 Kirjandus 1958, nr 11, lk 689–693.
 [7] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 381–382.
 [8] Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 2. vihik. Koostanud Paul Ariste, Arnold
@@ -705,14 +705,14 @@ Liidu vastane), või ühiskonnakorda, kirjutades väiketähega (nõukogude aeg, 
 kui nõukogulik aeg, nõukoguliku vastane).
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 378.
 
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 29–30.
 ##### Märkused
-[1] Eesti Keele Instituudi kohanimeandmebaas. https://www.eki.ee/knab/p_mm_et.htm .
+[1] Eesti Keele Instituudi kohanimeandmebaas. https://www.eki.ee/knab/p_mm_et.htm .
 [2] Õigekeelsussõnaraamat. Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 880–
 881.
@@ -777,7 +777,7 @@ Sellist suurtähte on tavaks rakendada õigusaktides, lepingutes, ametikirjades 
 tekstides ega ole tavaks rakendada ajalehtedes, ilu- ja tarbekirjandusteostes. Mis tahes allüksuste ja
 allasutuste nimetused kirjutatakse teksti laadist olenemata alati väiketähega.
 Märkus 1. Mitmesuguste asutuste registri- ehk ametlikke ehk täisnimetusi saab vajaduse korral
-kontrollida e-äriregistrist . Kaubandus- ja teenindusettevõtete puhul tuleb teha vahet
+kontrollida e-äriregistrist . Kaubandus- ja teenindusettevõtete puhul tuleb teha vahet
 ettevõtte käibenimetusel (mis on harilikult ettevõtte sildil) ja ettevõtet pidava juriidilise isiku
 registrinimetusel (mis on kirjas äriregistris): Elleni pagariäri (sildinimetus) ja Elleni Pagariäri OÜ
 
@@ -891,40 +891,40 @@ Mustamäe tee 102 Korteriühistu Mittetulundusühing (mitte: Mustamäe Tee).
 ##### Kirjandus
 Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk 323.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 364–383.
-Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
+Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
-Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
+Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
 228–229.
 ##### Ester Kindlam, Suurest algustähest liitsõnades. [Kas kirjutada Kaugõppe-Keskkool või
 Kaugõppe-keskkool?] – Keel ja Kirjandus 1960, nr 3, lk 179–180.
 
-Maire Raadik, Kas algustäht oleneb asutusest?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kas algustäht oleneb asutusest?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 64–68.
-Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935, nr
+Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935, nr
 5, lk 225.
 Henn Saari, Termin nimi onomastika ja sätestu ühismail. – Õiguskeel 1998, nr 2, lk 29–34; nr 3, lk
 4–17.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 366–370.
 ##### Märkused
-[1] Kohaliku omavalitsuse korralduse seadus. 
+[1] Kohaliku omavalitsuse korralduse seadus. 
 [2] Maire Raadik, Väikesed tarbetekstid. Käsiraamat. Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 15.
-[3] Maire Raadik, Kas algustäht oleneb asutusest?  – Keelenõuanne soovitab 5. Koostanud ja
+[3] Maire Raadik, Kas algustäht oleneb asutusest?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 68.
-[4] Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
+[4] Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
 228–229.
-[5] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
+[5] Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
-[6] Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
+[6] Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
 228–229.
-[7] Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935,
-nr 5, lk 225; Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937,
+[7] Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Kirjandus 1935,
+nr 5, lk 225; Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937,
 nr 7–8, lk 228–229.
 [8] Vt nt Eduard Vääri, Eesti keele õpik keskkoolile. 7. trükk. Tallinn: Valgus, 1976, lk 26–27.
 [9] Vt nt Õigekeelsussõnaraamat 1976. Tallinn: Valgus, lk 881.
@@ -980,7 +980,7 @@ kaitseministeeriumi peahoone Pentagon, Sõpruse sild (Tartus, Narvas), Inglisild
 gaasijuhe; Endla teatri Küün, Tallinna linnateatri Põrgulava ja Taevalava.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 373 jj.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1180,88 +1180,88 @@ moonutamata kujul ka kohanimelise täiendiga ühendeis.[20] Alles on jäetud vai
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 2. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1964, lk 143–145.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 370–375.
-Tiiu Erelt, Murdenimetuste kirjutamine.  – Keel ja Kirjandus 1975, nr 7, lk 429–431.
-Tiiu Erelt, Nimetäiendiga piltlikud väljendid (Damoklese mõõk ja Rootsi kardinad).  – Tiiu Erelt,
+Tiiu Erelt, Murdenimetuste kirjutamine.  – Keel ja Kirjandus 1975, nr 7, lk 429–431.
+Tiiu Erelt, Nimetäiendiga piltlikud väljendid (Damoklese mõõk ja Rootsi kardinad).  – Tiiu Erelt,
 Mati Erelt, Maire Raadik, Tiina Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja
 toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 147–149.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 24–27.
 Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 102.
-##### Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
+##### Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
 27.06.2018. Selgitanud Peeter Päll.
-Tiina Leemets, Millal kirjutada ilmakaari suure, millal väikese algustähega.  – Tiiu Erelt, Tiina
+Tiina Leemets, Millal kirjutada ilmakaari suure, millal väikese algustähega.  – Tiiu Erelt, Tiina
 Leemets, Sirje Mäearu, Maire Raadik, Keelenõuanne soovitab. Koostanud Sirje Mäearu.
 Toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 1996, lk 118–119.
-##### Ernst Nurm, Käändumatutest omadussõnadest.  (Jätkame mõttevahetust.) – Keel ja
+##### Ernst Nurm, Käändumatutest omadussõnadest.  (Jätkame mõttevahetust.) – Keel ja
 Kirjandus 1958, nr 10, lk 620–624.
-Ernst Nurm, Austagem kirjakeele traditsiooni.  – Keel ja Kirjandus 1968, nr 3, lk 178–183.
-##### Peeter Päll, Nn. käändumatu omadussõna õigekirjast.  („Kirjakeele korraldus nüüd ja
+Ernst Nurm, Austagem kirjakeele traditsiooni.  – Keel ja Kirjandus 1968, nr 3, lk 178–183.
+##### Peeter Päll, Nn. käändumatu omadussõna õigekirjast.  („Kirjakeele korraldus nüüd ja
 praegu“.) – Keel ja Kirjandus 1985, nr 5, lk 274–281.
-Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 115–121.
-Henn Saari, Algustähe ja jutumärkide reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk
+Henn Saari, Algustähe ja jutumärkide reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk
 649–660.
-##### August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
+##### August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
 Kirjandus 1958, nr 4–5, lk 290–292.
-Väike algtäht adjektiivselt tarvitatud erisnimedes.  [Lauri Kettuse kirjutis ja Emakeele Seltsi
+Väike algtäht adjektiivselt tarvitatud erisnimedes.  [Lauri Kettuse kirjutis ja Emakeele Seltsi
 juhatuse otsus.] – Eesti Keel 1923, nr 2, lk 43–46.
 Märkused
 
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 373.
-[2] Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
+[2] Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
 27.06.2018. Selgitanud Peeter Päll.
-[3] Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
+[3] Kujundlike (ümberütlevate) nimetuste algustäht.  Emakeele Seltsi keeletoimkonna otsus
 27.06.2018. Selgitanud Peeter Päll.
-[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 870–880.
-[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 882.
 [6] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 30.
-[7] Tiiu Erelt, Vabariiklikus õigekeelsuskomisjonis.  [ÕSi morfoloogia; koha- ja isikunimede
+[7] Tiiu Erelt, Vabariiklikus õigekeelsuskomisjonis.  [ÕSi morfoloogia; koha- ja isikunimede
 täiendosa kirjutamine.] – Keel ja Kirjandus 1975, nr 1, lk 44.
 [8] Tiiu Erelt, Eesti keelekorraldus. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
 2002, lk 235.
 [9] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 370–375.
 [10] Eesti keele õigekirjutuse-sõnaraamat. Eesti Kirjanduse Seltsi väljaanne. K.-Ü.
 „Rahvaülikooli” kirjastus, Tallinn, 1918.
 [11] Lauri Kettunen, Arvustavad märkused keeleuuendusnõuete puhul. Tallinn, [1919], lk 93.
-[12] Väike algtäht adjektiivselt tarvitatud erisnimedes.  [Lauri Kettuse kirjutis ja Emakeele
+[12] Väike algtäht adjektiivselt tarvitatud erisnimedes.  [Lauri Kettuse kirjutis ja Emakeele
 Seltsi juhatuse otsus.] – Eesti Keel 1923, nr 2, lk 43–46.
-[13] August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
-Kirjandus 1958, nr 4–5, lk 290–292; Isiku- ja kohanimeliste täiendite ortograafiast. 
+[13] August Vaga, Mittekäänduva omadussõna mõiste liialdatud rakendamisest.  – Keel ja
+Kirjandus 1958, nr 4–5, lk 290–292; Isiku- ja kohanimeliste täiendite ortograafiast. 
 (Mõttevahetuse kokkuvõtteks.) – Keel ja Kirjandus 1958, nr 11, lk 689–695; Mati Hint,
-Võõrpärisnimede ja nende tuletiste õigekirja vaieldavused. (I osa.)  – Keel ja Kirjandus 1968, nr
-1, lk 32–41. (Järg.)  – Keel ja Kirjandus 1968, nr 2, lk 88–90; Ernst Nurm, Austagem kirjakeele
-traditsiooni.  – Keel ja Kirjandus 1968, nr 3, lk 178–183; Henn Saari, Algustähe ja jutumärkide
-reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk 649–660; Peeter Päll, Nn. käändumatu
-omadussõna õigekirjast.  („Kirjakeele korraldus nüüd ja praegu“.) – Keel ja Kirjandus 1985, nr
+Võõrpärisnimede ja nende tuletiste õigekirja vaieldavused. (I osa.)  – Keel ja Kirjandus 1968, nr
+1, lk 32–41. (Järg.)  – Keel ja Kirjandus 1968, nr 2, lk 88–90; Ernst Nurm, Austagem kirjakeele
+traditsiooni.  – Keel ja Kirjandus 1968, nr 3, lk 178–183; Henn Saari, Algustähe ja jutumärkide
+reeglistamise alused.  – Keel ja Kirjandus 1974, nr 11, lk 649–660; Peeter Päll, Nn. käändumatu
+omadussõna õigekirjast.  („Kirjakeele korraldus nüüd ja praegu“.) – Keel ja Kirjandus 1985, nr
 5, lk 274–281.
-[14] Erich Raiet, Vabariikliku õigekeelsuse komisjoni otsused.  – Keel ja Kirjandus 1962, nr 1, lk
+[14] Erich Raiet, Vabariikliku õigekeelsuse komisjoni otsused.  – Keel ja Kirjandus 1962, nr 1, lk
 63.
-[15] Tiiu Erelt, Murdenimetuste kirjutamine.  – Keel ja Kirjandus 1975, nr 7, lk 429–431.
-[16] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[15] Tiiu Erelt, Murdenimetuste kirjutamine.  – Keel ja Kirjandus 1975, nr 7, lk 429–431.
+[16] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 880.
 [17] Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Tallinn: Eesti Keele Sihtasutus,
 1997, lk 64.
-[18] Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+[18] Maire Raadik, Kaupade nimetamine.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 
 Emakeele Selts, 2000, lk 115–121.
 [19] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 371–372.
 [20] Tiiu Erelt, Eesti keelekorraldus. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
@@ -1389,7 +1389,7 @@ Nimesid, ei eesti- ega võõrkeelseid, ei tule kirjutada kursiivkirjas.
 eristada.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 364–383.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1398,7 +1398,7 @@ Henn Saari, Algustähe ja jutumärkide reeglistamise alused. – Keel ja Kirjand
 649–660.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 363–376.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 879–
 887.
 
@@ -1411,16 +1411,16 @@ Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: V
 363–364; Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool.
 Filosoofiateaduskond. Eesti keele õppetool. Tartu: Tartu Ülikool, 2000, lk 18.
 [5] Samu põhimõtteid järgitakse soome keeles, vt Kotimaisten kielten keskus. Kielitoimiston
-##### ohjepankki. Tuotenimet. 
+##### ohjepankki. Tuotenimet. 
 [6] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 366.
 [7] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 377–378.
-[8] Maire Raadik, Kas suurtähel on tähtsust?  – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina
+[8] Maire Raadik, Kas suurtähel on tähtsust?  – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina
 Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja toimetanud Tiiu Erelt ja Maire
 Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 150–152.
 Koostanud Maire Raadik ja Peeter Päll

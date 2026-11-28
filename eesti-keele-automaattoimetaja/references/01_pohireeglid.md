@@ -304,7 +304,7 @@ Liittegusõnade osad kirjutatakse kõigis vormides kokku, nt alahindama, alahind
 
 **Sõnaseletus.** Liittegusõnad on mingi sõna või sõnatüve ja tegusõna püsiühendid, mida ei saa lahutada osade ümberpaigutamise ega muude sõnade vaheleasetamise teel, nt hädamaanduma, kooskõlastama, umbusaldama.
 
-### REEGEL 31. Kesksõnalise järelosaga omadussõnad kokkukirjutamise reegel
+### REEGEL 31. Kesksõnalise järelosaga omadussõnade kokkukirjutamise reegel
 
 Kui kesksõnalise järelosaga ühend talitleb omaette tähendusega omadussõnana, moodustab ta liitsõna ehk kirjutatakse kokku, nt paljutõotav (algus), ennastsalgav (töö), teretulnud (külaline).
 

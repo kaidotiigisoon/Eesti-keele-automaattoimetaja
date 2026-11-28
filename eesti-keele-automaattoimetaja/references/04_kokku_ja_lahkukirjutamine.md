@@ -35,7 +35,7 @@ tükkhaaval, ummisjalu, vaenujalal(e), vaeseomaks, vahetevahel, vahetpidamata, v
 vastutahtsi, ääretasa, ühtalati, ühtelugu, ükspuha, üleeile, ülepäeviti, ülesmäge, üleüldse, ümberringi.
 Märkus. Liitmäärsõnu, mille järelosaks on tegusõna da-tegevusnimi, võib kirjutada nii
 sidekriipsuga kui ka sidekriipsuta: võib-olla ja võibolla (vt Emakeele Seltsi keeletoimkonna otsus
-), nii-öelda ja niiöelda (vt da-tegevusnimelise järelosaga liitmäärsõnad).
+), nii-öelda ja niiöelda (vt da-tegevusnimelise järelosaga liitmäärsõnad).
 ##### Kindel kokkukirjutamine
 Kindlateks kokkukirjutisteks, s.o liitmäär- või liitsidesõnadeks on juhtumid, kus
 1) kaks sõna koos väljendavad ilmset erisisu, mis erineb märgatavalt samade sõnade lahku
@@ -57,7 +57,7 @@ pikkamööda eeskujul meeltmööda, jõudumööda, kontimööda; justkui eeskuju
 kuid neid võib tavaliste sõnaühendite analoogial kirjutada ka lahku: vastu seina eeskujul ka vastu
 tuult, vastu voolu jne; teed mööda eeskujul meelt mööda, jõudu mööda, konti mööda; just nagu
 eeskujul just kui, just nimelt. Kaheti võib kirjutada ka minu poolest ~ minupoolest, minu pärast ~
-minupärast, kas või ~ kasvõi (vt täpsemalt Emakeele Seltsi keeletoimkonna otsus ).
+minupärast, kas või ~ kasvõi (vt täpsemalt Emakeele Seltsi keeletoimkonna otsus ).
 Võimalikuks, kuid mitte kohustuslikuks tuleb pidada vahetegemisi, nagu nii palju, kui palju ja niipalju
 ’niivõrd’, kuipalju ’kuivõrd’, selja taga (otseses tähenduses) ja seljataga ’möödas (ruumiliselt või
 ajaliselt); tagaselja’, nii pea ja niipea (kui), nii kaua ja niikaua ’seni’, nii kauaks ja niikauaks ’seniks’, seni
@@ -77,7 +77,7 @@ sestpeale, sestsaadik
 mis, mille, millegi
 misjaoks, misjuures, misjärel, misläbi, mismoodi, mispeale, mispidi, mispoolest, mispuhul,
 mispärast, mistarvis, mistõttu, misüle; mistahes ~ mis tahes (vt täpsemalt Emakeele Seltsi
-keeletoimkonna otsus )
+keeletoimkonna otsus )
 mille poolest, mille pärast (vt ka pärast)
 millegipoolest ~ millegi poolest, millegipärast ~ millegi pärast
 üks, ühe, üht(e), ühes, üksi, üksinda
@@ -102,8 +102,8 @@ omaette, omajagu, omakohta, omakorda, omamoodi, omapead, omapäi, omasoodu, omat
 omateada, omavahel, omavahele
 kui, kuigi, kuidagi
 kuivõrd; muudkui, otsekui, niikuinii; justkui ~ just kui (vt täpsemalt Emakeele Seltsi
-keeletoimkonna otsus ), kuipalju ~ kui palju, kuitahes ~ kui tahes (vt täpsemalt Emakeele Seltsi
-keeletoimkonna otsus )
+keeletoimkonna otsus ), kuipalju ~ kui palju, kuitahes ~ kui tahes (vt täpsemalt Emakeele Seltsi
+keeletoimkonna otsus )
 kuigipalju, kuigivõrd
 kuidagimoodi, kuidagipidi, kuidagiviisi (vt ka moodi, pidi, viisi)
 kuhu, kuhugi, kus, kust
@@ -324,30 +324,30 @@ Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Kolmas, täiend
 Eesti Keele Sihtasutus, 2007, lk 119–124.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 51–55.
-##### Muutumatute sõnade kokku- ja lahkukirjutamine . Selgitab Rein Kull. – Kirjakeele teataja
+##### Muutumatute sõnade kokku- ja lahkukirjutamine . Selgitab Rein Kull. – Kirjakeele teataja
 1979–1983. Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus,
 1985, lk 45–51.
-Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
+Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus 11.06.2012.
 Selgitanud Külli Habicht.
 Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 30–31.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 395–396.
 ##### Õigekeelsuse sõnaraamat. Toimetanud Ernst Nurm, Erich Raiet ja Magnus Kindlam. ENSV TA
 Keele ja Kirjanduse Instituut. Tallinn: Eesti Riiklik Kirjastus, 1960, lk 851–852.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 896–
 897.
 ##### Märkused
-[1] Muutumatute sõnade kokku- ja lahkukirjutamine.  Selgitab Rein Kull. – Kirjakeele teataja
+[1] Muutumatute sõnade kokku- ja lahkukirjutamine.  Selgitab Rein Kull. – Kirjakeele teataja
 1979–1983. Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus,
 1985, lk 45–51.
-[2] Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus
+[2] Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus
 11.06.2012. Selgitanud Külli Habicht.
-[3] Muutumatute sõnade kokku- ja lahkukirjutamine.  Selgitab Rein Kull. – Kirjakeele teataja
+[3] Muutumatute sõnade kokku- ja lahkukirjutamine.  Selgitab Rein Kull. – Kirjakeele teataja
 1979–1983. Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus,
 
 1985, lk 48–49.
-[4] Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus
+[4] Määrsõnade kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna otsus
 11.06.2012. Selgitanud Külli Habicht.
 
 #### Tegusõnade kokku- ja lahkukirjutamine
@@ -486,7 +486,7 @@ algus, põhjapanev uuendus, väheminev kaup, ennastsalgav töö, teretulnud kül
 Tegusõnade kokku-lahkukirjutuse reeglistik põhineb Emakeele Seltsi keeletoimkonna 21. novembri 1979. aasta
 otsusel ning Emakeele Seltsi keeletoimkonna 11. juuni 2012. aasta otsusel[1].
 Praegune tegusõnade kokku-lahkukirjutuse reeglistik pärineb 1979. aastast, kui vabariiklik õigekeelsuskomisjon ehk
-VÕK tegi selle kohta oma otsuse.[ 2]  Seni olid kehtinud 1976. aasta õigekeelsussõnaraamatu õigekirjalisa
+VÕK tegi selle kohta oma otsuse.[ 2]  Seni olid kehtinud 1976. aasta õigekeelsussõnaraamatu õigekirjalisa
 juhtnöörid, mille põhijooned[3] ulatuvad tagasi 1920.–1930. aastatesse.
 VÕKi otsus, mis vastandus ÕS 1976 reeglitele, hõlmas kahesuguseid muudatusi: ühed täpsustasid mõisteid ja
 termineid, teised andsid senisesse normingusse lõtkuruumi. Mõistestiku puhul 1) määrati kindlaks, et ühendverbe
@@ -519,32 +519,32 @@ otsuse ümber puhkenud tormi varjus teoks tegi, ei pannud keeletarvitaja seda õ
 ##### Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 49–51.
-Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk 4–
+Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk 4–
 17.
-Maire Raadik, Tegusõnade kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Tegusõnade kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 9–56.
-Maire Raadik, mitte-sõna kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, mitte-sõna kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 57–63.
 Huno Rätsep, Eesti keele lihtlausete tüübid. Emakeele Seltsi toimetised nr 12. Tallinn: Valgus,
 1978.
-Verbide kokku- ja lahkukirjutamine.  Selgitab Huno Rätsep. – Kirjakeele teataja 1979–1983.
+Verbide kokku- ja lahkukirjutamine.  Selgitab Huno Rätsep. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 39–
 44.
-Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna
+Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi keeletoimkonna
 otsus 11.06.2012.
 ##### Märkused
-[1] Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi
+[1] Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi
 keeletoimkonna otsus 11.06.2012.
-[2] Verbide kokku- ja lahkukirjutamine.  Selgitab Huno Rätsep. – Kirjakeele teataja 1979–1983.
+[2] Verbide kokku- ja lahkukirjutamine.  Selgitab Huno Rätsep. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 39–
 44. Ainult reeglistik: Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire
 Raadik. Tallinn: Eesti Keele Sihtasutus, 2016, lk 49–51.
 
-[3] Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk 4–
+[3] Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk 4–
 17.
-[4] Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi
+[4] Ühend- ja väljendverbituletiste kokku- ja lahkukirjutamisest.  Emakeele Seltsi
 keeletoimkonna otsus 11.06.2012.
-[5] Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk
+[5] Elmar Muuk, Verbide ja verbaalnoomenite kokkukirjutamisest.  – Eesti Keel 1938, nr 1, lk
 13–14.
 
 #### Arvsõnade kokku- ja lahkukirjutamine
@@ -600,7 +600,7 @@ siiski olnud küsimus, kuidas toimida juhul, kui põhiarvu asemel on järg- või
 omadussõna.
 1918 ilmunud „Eesti keele õigekirjutuse-sõnaraamatust“ liitarvsõnu veel ei leia, kuid aasta hiljem ehk 1919 avaldas
 Tartu ülikooli eesti keele lektor ja hilisem professor Jaan Jõgever grammatikavihu, milles on eesti arvsõnade kokkulahkukirjutus antud täiesti tänapäevaste põhimõtete järgi: „Kokku kirjutada tuleb üks . . . kuni üheksa järgneva
-kümne ehk sajaga, muidu lahus, näit. kakskümmend, nelisada, viis tuhat, kakskümmend viis tuhat jne.“[1] 
+kümne ehk sajaga, muidu lahus, näit. kakskümmend, nelisada, viis tuhat, kakskümmend viis tuhat jne.“[1] 
 Jõgever ei too küll näiteid, kuid nimetab siiski, et liitjärgarvude kokkukirjutamise kohta maksab seesama, mis on
 öeldud liitpõhiarvude kokkukirjutamise kohta.
 1927 avaldas Elmar Muuk käsiraamatu „Eesti keeleõpetus I. Hääliku- ja vormiõpetus“ ning siitpeale jääb arvsõnade
@@ -613,14 +613,14 @@ reegli: „Liitarvude arv-osadest kirjutatakse kokku ainult sõnad 1–9 juurdek
 jne. Kõigil muudel puhkudel kirjutatakse arv-osad üksteisest lahku: neli miljonit viis tuhat kuus (= 4.005.006), kuue
 
 tuhandes (= 6000.), kakskümmend seitse miljonit kuussada viis tuhat kolmsada nelikümmend neli (= 27.605.344),
-tuhande üheksasaja seitsmeteistkümnendal aastal (= 1917. a.) jne.“[2] 
-Johannes Valgma ja Nikolai Remmeli käsiraamat[3]  ning 1976. aasta õigekeelsussõnaraamatu õigekirjalisa[4] 
+tuhande üheksasaja seitsmeteistkümnendal aastal (= 1917. a.) jne.“[2] 
+Johannes Valgma ja Nikolai Remmeli käsiraamat[3]  ning 1976. aasta õigekeelsussõnaraamatu õigekirjalisa[4] 
 kinnitasid varasemate allikate eeskujul, et põhiarvude kokku-lahkukirjutuse reegel käib ka järgarvude (ja
 murdarvude) kohta. Eduard Vääri keskkooliõpikus on lahkukirjutatavate ühendite hulgas olemas nii üheksa
 tuhandes (vrd Muugi näited seitsme tuhandes, kuue tuhandes) kui ka arvu kolme miljones seesütlev kolme
-miljonendas.[5] 
+miljonendas.[5] 
 Tiiu Erelti „Eesti ortograafia“ teine trükk tegi 1997. aastal senise tava suhtes kannapöörde, õpetades: kaks tuhat, aga
-kahetuhandes, kahetuhandik, kahetuhande(li)ne.[6]  Tõsi, kui seada põhi-, järg-, murdarv ja arvust tuletatud ne–
+kahetuhandes, kahetuhandik, kahetuhande(li)ne.[6]  Tõsi, kui seada põhi-, järg-, murdarv ja arvust tuletatud ne–
 või line-lõpuline omadussõna sel moel kõrvuti (mida varasemad käsitlused polnud teinud), näib üks võimalus
 kirjutada need ühtviisi kokku kui tuletised (s-, ik– ja ne-/line-tuletis), mis ongi olnud Tiiu Erelti põhjendus. Eriti
 loomulik on kirjutada kokku murdarve (nt kahetuhandik, kolm kahetuhandikku, kolme kahetuhandiku) ning ne– või
@@ -628,7 +628,7 @@ line-liitelisi omadussõnu (kahetuhandene, kahetuhandeline), vähem järgarve.
 Üsna samasugune probleem on õigupoolest arvsõnadega pool ja veerand, kui neile liitub ne-lõpuline arvsõna. neliide kallutab kirjutama kokku (poolekuuene, veerandkahene nagu poolesajane või ka poolekilone, veerandliitrine),
 kuid arvsõnade üldreegel võimaldaks ka lahkukirjutust (pool kuus – poole kuuene, veerand kaks – veerand kahene).
 Emakeele Seltsi keeletoimkond arutas asja 2016. aastal ja otsustas toetada eesti keele instituudi keelekorraldajate
-ettepanekut[7] , mille kohaselt laienevad põhiarvsõnade kirjutamise põhimõtted ka järg- ja murdarvsõnadele
+ettepanekut[7] , mille kohaselt laienevad põhiarvsõnade kirjutamise põhimõtted ka järg- ja murdarvsõnadele
 ning arvsõnast saadud ne– ja line-omadussõnadele: viis tuhat – viie tuhandes, viis miljonit – viie miljondik, viis
 miljardit – viie miljardi(li)ne, pool kuus – poole kuuene, veerand kaks – veerand kahene. Rööpvõimalus on kirjutada
 tuletisena kokku: viietuhandes, viiemiljondik, viiemiljardi(li)ne, poolekuuene, veerandkahene.
@@ -654,20 +654,20 @@ Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadi
 Keele Sihtasutus, 2016, lk 47–48.
 ##### Elmar Muuk, Eesti keeleõpetus I. Hääliku- ja vormiõpetus. Akadeemilise Emakeele Seltsi
 toimetised XII. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1927, lk 95–98.
-Maire Raadik, Arvsõnade kokku-lahkukirjutuse seiku . – Õiguskeel 2015, nr 4.
+Maire Raadik, Arvsõnade kokku-lahkukirjutuse seiku . – Õiguskeel 2015, nr 4.
 ##### Märkused
 [1] Jaan Jõgever, Eesti keele grammatika. I. aasta. Tartu: Odamees, 1919, lk 48.
 [2] Elmar Muuk, Eesti keeleõpetus I. Hääliku- ja vormiõpetus. Akadeemilise Emakeele Seltsi
 toimetised XII. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1927, lk 95–98.
 [3] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 392.
-[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 893–894.
 [5] Eduard Vääri, Eesti keele õpik keskkoolile. Tallinn: Valgus, 1968, lk 179.
 [6] Tiiu Erelt, Eesti ortograafia. Teine, täiendatud trükk. Tallinn: Eesti Keele Sihtasutus, 1997, lk
 48.
-[7] Maire Raadik, Arvsõnade kokku-lahkukirjutuse seiku . – Õiguskeel 2015, nr 4.
+[7] Maire Raadik, Arvsõnade kokku-lahkukirjutuse seiku . – Õiguskeel 2015, nr 4.
 
 #### Käänd- või määrsõna + omadussõna
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 25. mai 2022. Algusleht PDF-is: 242._
@@ -748,19 +748,19 @@ Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud välj
 Keele Instituut, EKSA, 2020.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 46–47.
-##### Sirje Mäearu, Mitmest omadussõnast koosnevate üksuste kirjutamine ja käänamine.  – Oma
+##### Sirje Mäearu, Mitmest omadussõnast koosnevate üksuste kirjutamine ja käänamine.  – Oma
 Keel 2016, nr 1, lk 62–69.
-Maire Raadik, mitte-sõna kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, mitte-sõna kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 57–63.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 391–392.
 ##### Õigekeelsuse sõnaraamat. Toimetanud Ernst Nurm, Erich Raiet ja Magnus Kindlam. ENSV TA
 Keele ja Kirjanduse Instituut. Tallinn: Eesti Riiklik Kirjastus, 1960, lk 848–849.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 893–
 894.
 ##### Märkused
-[1] Sirje Mäearu, Mitmest omadussõnast koosnevate üksuste kirjutamine ja käänamine.  –
+[1] Sirje Mäearu, Mitmest omadussõnast koosnevate üksuste kirjutamine ja käänamine.  –
 Oma Keel 2016, nr 1, lk 63–64.
 [2] Tiiu Erelt, Eesti ortograafia. Teine, täiendatud trükk. Tallinn: Eesti Keele Sihtasutus, 1997, lk
 47.
@@ -817,7 +817,7 @@ Valguta Mustjärv, Virtsu Vanasadam.
 ##### Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele
 Sihtasutus, 2016, lk 44–45.
-Peeter Päll, Eesti kohanimede õigekirjast.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Peeter Päll, Eesti kohanimede õigekirjast.  – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Emakeele
 Selts, 2000, lk 52–53.
 
@@ -901,13 +901,13 @@ Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 49–54.
 üksusenimetuste kokku-lahkukirjutus.]
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 391–392.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 891–
 892.
 ##### Märkused
 [1] Tiiu Erelt, Eesti keelekorraldus. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
 2002, lk 225.
-[2] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
+[2] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
 kirjastus, 2007, lk 232.
 [3] Uno Mereste, Oskuskeel ja seaduste keeleline rüü. Artikleid ja lühiuurimusi. Tallinn: Eesti
 Keele Sihtasutus, 2000, lk 265–271.
@@ -1016,31 +1016,31 @@ surma küsimus, impordi ja ekspordi maht, või kui näidatakse koostisosi, nt pr
 sulam.
 ##### Eeltoodud juhtudest tuleb lahus hoida sellised sõnaühendid, nagu vase- ja tinasulamid (st
 vasesulamid ja tinasulamid), singi- ja seenepirukad (st singipirukad ja seenepirukad), laeva- ja
-lennuühendus (st laevaühendus ja lennuühendus), kus on juttu kahest eri mõistest.[4] 
+lennuühendus (st laevaühendus ja lennuühendus), kus on juttu kahest eri mõistest.[4] 
 Kirjandus
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 40–43.
 Rein Kull, Kokku- ja lahkukirjutamise probleemjuhtumeid. – Õiguskeel 1998, nr 2, lk 38–44; nr 4,
 lk 15–18.
-Sirje Mäearu, s-lõpuliste nimisõnade liitumisest.  – Oma Keel 2016, nr 2, lk 70–81.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Sirje Mäearu, s-lõpuliste nimisõnade liitumisest.  – Oma Keel 2016, nr 2, lk 70–81.
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 49–54. [Ameti- ja
 üksusenimetuste kokku-lahkukirjutus.]
-Maire Raadik, Tegusõnade kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Tegusõnade kokku- ja lahkukirjutus.  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 42–45.
 ##### [Omastavas nimisõna ja mine-tuletise kokku-lahkukirjutus.]
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 385–389.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 887–
 891.
 ##### Märkused
 [1] Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn:
 Eesti Keele Instituut, EKSA, 2020.
-[2] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
+[2] Tiiu Erelt, Terminiõpetus.  Toimetanud Maire Raadik. Tartu Ülikool. Tartu: Tartu Ülikooli
 kirjastus, 2007, lk 264–266.
-[3] Sirje Mäearu, s-lõpuliste nimisõnade liitumisest.  – Oma Keel 2016, nr 2, lk 70–81.
-[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[3] Sirje Mäearu, s-lõpuliste nimisõnade liitumisest.  – Oma Keel 2016, nr 2, lk 70–81.
+[4] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 890–891.
 
@@ -1101,10 +1101,10 @@ Muutumatute sõnade kokku- ja lahkukirjutamine
 Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 39–55.
-Rein Kull, Kindlad ja ebakindlad liitsõnad. – Keel ja Kirjandus 1963, nr 11, lk 656–663 ; nr 12, lk
-720–732 .
+Rein Kull, Kindlad ja ebakindlad liitsõnad. – Keel ja Kirjandus 1963, nr 11, lk 656–663 ; nr 12, lk
+720–732 .
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 383–398.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 887–
 899.
