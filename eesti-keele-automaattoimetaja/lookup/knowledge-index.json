@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "name": "00_kasutus_ja_prioriteet.md",
+      "path": "references/00_kasutus_ja_prioriteet.md"
+    },
+    {
+      "name": "01_pohireeglid.md",
+      "path": "references/01_pohireeglid.md"
+    },
+    {
+      "name": "02_taheortograafia_ja_voornimed.md",
+      "path": "references/02_taheortograafia_ja_voornimed.md"
+    },
+    {
+      "name": "03_algustaheortograafia.md",
+      "path": "references/03_algustaheortograafia.md"
+    },
+    {
+      "name": "04_kokku_ja_lahkukirjutamine.md",
+      "path": "references/04_kokku_ja_lahkukirjutamine.md"
+    },
+    {
+      "name": "05_arvukirjutus_ja_luhendamine.md",
+      "path": "references/05_arvukirjutus_ja_luhendamine.md"
+    },
+    {
+      "name": "06_kirjavahemargid.md",
+      "path": "references/06_kirjavahemargid.md"
+    },
+    {
+      "name": "07_vormistus_ja_tekstiesitus.md",
+      "path": "references/07_vormistus_ja_tekstiesitus.md"
+    },
+    {
+      "name": "08_norming_vs_tegelik_kasutus.md",
+      "path": "references/08_norming_vs_tegelik_kasutus.md"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}

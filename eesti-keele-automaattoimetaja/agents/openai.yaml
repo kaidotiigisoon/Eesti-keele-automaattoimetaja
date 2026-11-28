@@ -1,0 +1,14 @@
+interface:
+  display_name: Eesti keele automaattoimetaja
+  short_description: Eesti teksti õigekirja ja kirjavahemärkide kontroll
+  default_prompt: Kasuta $eesti-keele-automaattoimetaja oskust, et mu eestikeelne
+    tekst üle vaadata.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
