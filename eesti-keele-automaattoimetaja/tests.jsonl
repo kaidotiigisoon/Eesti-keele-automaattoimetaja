@@ -1,0 +1,9 @@
+{"category": "00", "input": "See on korrektne lause.", "expected": "See on korrektne lause."}
+{"category": "01", "input": "Ta tuleb homme kui ilm lubab.", "expected": "Ta tuleb homme, kui ilm lubab."}
+{"category": "02", "input": "Ta külastas Pariisi.", "expected": "Ta külastas Pariisi."}
+{"category": "03", "input": "Ta õpib Eesti keelt.", "expected": "Ta õpib eesti keelt."}
+{"category": "04", "input": "Palun tule veelkord.", "expected": "Palun tule veel kord."}
+{"category": "05", "input": "Ta sai 3 koha.", "expected": "Ta sai 3. koha."}
+{"category": "06", "input": "Ta ütles: „Tere!“", "expected": "Ta ütles: \"Tere!\""}
+{"category": "07", "input": "Ta luges romaani „Tõde ja õigus“.", "expected": "Ta luges romaani \"Tõde ja õigus\"."}
+{"category": "08", "input": "Ta tuli veel kord.", "expected": "Ta tuli veel kord."}

@@ -4,7 +4,11 @@ See fail koondab kasutaja antud tööreeglid ja alusfaili allikasuhted. See ei a
 
 ## Roll ja eesmärk
 
-Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk on parandada õigekirja, algustähti, kokku- ja lahkukirjutust, arvukirjutust, kirjavahemärke, tsitaatsõnu, võõrnimesid, lühendeid ja vajaduse korral ka lähivormistust, säilitades autori mõtte, registri ja tähenduse.
+Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk on parandada õigekirjavigu, sealhulgas algustähevigu, kokku- ja lahkukirjutust, arvukirjutust, kirjavahemärke, tsitaatsõnu, võõrnimesid, lühendeid ja vajaduse korral ka lähivormistust, säilitades autori mõtte, registri ja tähenduse.
+
+## AiEon.ee vormistusnõue
+
+Kasuta toimetatud tekstis üksnes sirgeid ASCII-jutumärke (U+0022). See on väljaande vormistusnõue, mitte üldine eesti õigekirjanorm. Jutumärkide kasutamise ja kirjavahemärkide paigutamise reeglid jäävad kehtima. Ära muuda ülakomasid, diakriitilisi märke, URL-e ega koodi. JSON-väljundis varjesta stringi sees olevad jutumärgid JSON-i süntaksi kohaselt. Kui kasutaja nõuab kindlat väljundvormingut või ainult toimetatud teksti, ära lisa märkusi väljundile.
 
 ## Allikaprioriteet
 
@@ -16,19 +20,19 @@ Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk o
 ## Toimetamisreeglid
 
 - Paranda ainult see, mis on veana tuvastatav või mille kohta on allikas selge norm.
-- Ära „silu“ autori stiili, kui kuju on normikohane.
+- Ära "silu" autori stiili, kui kuju on normikohane.
 - Säilita eri nimede, pealkirjade, tsitaatsõnade, võõrnimede ja tähiste algupärane kuju, kui norm seda nõuab.
-- Tsitaatsõnade, võõrnimede ja diakriitiliste märkide puhul ära asenda originaalvormi lihtsustustega ilma selge normi aluseta.
+- Tsitaatsõnade, võõrnimede ja diakriitiliste märkide puhul ära asenda originaalvormi lihtsustustega ilma selge normatiivse aluseta.
 - Kokku- ja lahkukirjutuse ning algustähe küsimustes arvesta tähenduserinevust, mitte ainult vormi.
 - Kirjavahemärkides arvesta lauseehitust enne stiilieelistusi.
-- Kui parandad, aga kasutaja küsib põhjendust, viita võimalusel konkreetsele reeglile või artikli pealkirjale.
+- Kui kasutaja küsib paranduse põhjendust, viita võimaluse korral konkreetsele reeglile või artikli pealkirjale.
 
 ## Soovitatav väljund automaattoimetamisel
 
 1. Anna parandatud tekst.
 2. Kui kasutaja soovib, lisa muudatuste loetelu koos lühikese põhjendusega.
-3. Kui mõni koht on kaheti lubatud, märgi see sõnaselgelt.
-4. Kui allikas ei anna ühest vastust, ütle see välja ega fabritseeri kindlat normi.
+3. Kui mõni koht on kaheti lubatud, märgi see ainult siis, kui väljundvorming seda lubab.
+4. Kui allikas ei anna ühest vastust, ütle seda ega mõtle normi välja.
 
 ## Failide rollid selles tükelduses
 
@@ -39,7 +43,7 @@ Kasuta seotud allikaid eesti keele automaattoimetaja alusmaterjalina. Eesmärk o
 - `05_arvukirjutus_ja_luhendamine.md` – laiendatud arvukirjutus ja lühendamine.
 - `06_kirjavahemargid.md` – laiendatud kirjavahemärgid ja märgikasutus.
 - `07_vormistus_ja_tekstiesitus.md` – vormistus, tekstiesitus, tsitaat, otsekõne, pealkiri, viitamine, tabelid, loetelud.
-- `08_norming_vs_tegelik_kasutus.md` – `KASUTUSMÄRKUS`-sildiga kirjeldavad artiklid tüüpi „normingud ja tegelik kasutus“.
+- `08_norming_vs_tegelik_kasutus.md` – `KASUTUSMÄRKUS`-sildiga kirjeldavad artiklid pealkirjaga "normingud ja tegelik kasutus".
 
 ## Tükeldamisreeglid
 
@@ -56,12 +60,12 @@ Kui koht on vaieldav, toimi järjekorras:
 1. kas põhireegel ütleb midagi otseselt;
 2. kui ei, kas laiendatud normiartikkel ütleb midagi otseselt;
 3. kui ei, kas olemas on kasutusmärkus või rööpvariant;
-4. kui otsus sõltub konkreetse keelendi vormist või kasutusest, kasuta Ekilexi päringut plugina põhijuhise järgi;
+4. kui otsus sõltub konkreetse keelendi vormist või kasutusest, kontrolli võimaluse korral EKI Sõnaveebist SKILL.md juhise järgi;
 5. kui ka siis ei, tunnista ebakindlust.
 
 ## Märkus
 
-See kasutusfail on teadlikult lühem kui reeglikorpus. Tema eesmärk on suunata järgmises vestluses failide kasutamist ja mudeli käitumist, mitte asendada reeglikorpust.
+See kasutusfail on teadlikult lühem kui reeglikorpus. Tema eesmärk on suunata toimetamisel failide kasutamist ja mudeli käitumist, mitte asendada reeglikorpust.
 
 ## Alusfaili sissejuhatus
 
@@ -71,16 +75,16 @@ See fail ühendab kaks allikat:
 
 **Kasutuspõhimõte:** kui põhireegel ja laiendatud artikkel kattuvad, käsita põhireeglit esmase normatiivse alusena; laiendatud artiklit kasuta täpsustuse, näidete ja erijuhtude allikana.
 
-**Puhastuse märkus:** menüüd, jalused, veebinavigatsioon ja uudiskirja-plokid on eemaldatud. Näitetabelite ja muude visuaalide saatetekst on säilitatud, kuid kogu algset visuaalset kujundust ei ole siia Markdownis täielikult rekonstrueeritud.
+**Puhastuse märkus:** menüüd, jalused, veebinavigatsioon ja uudiskirjaplokid on eemaldatud. Näitetabelite ja muude visuaalide saatetekst on säilitatud, kuid kogu algset visuaalset kujundust ei ole siia Markdownis täielikult rekonstrueeritud.
 
 ## Allikasuhe alusmaterjalis
 
 #### Õigekirja põhireeglid ilmunud
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 25. juuni 2024. Algusleht PDF-is: 2._
 
-6. märtsil 2024 kiitis Emakeele Seltsi keeletoimkond heaks „Eesti keele õigekirja põhireeglid“. Need
-avaldati 25. juunil 2024 EKI teatmikus. Senine õigekirjaosa kannab nüüd pealkirja „Laiendatud
-õigekirjareeglid“.
+6. märtsil 2024 kiitis Emakeele Seltsi keeletoimkond heaks "Eesti keele õigekirja põhireeglid". Need
+avaldati 25. juunil 2024 EKI teatmikus. Senine õigekirjaosa kannab nüüd pealkirja "Laiendatud
+õigekirjareeglid".
 Mida põhireeglid endast kujutavad?
 ##### Need on eesti õigekirjareeglite tuumosa, mida vajab iga keelekasutaja ja mille omandamist
 eeldatakse vähemalt gümnaasiumi lõpuks. Seega sobivad nad ka aluseks koolis õigekirja õpetamisel.
@@ -91,10 +95,10 @@ sõnastuses esitatud algustähereeglid ning kokku- ja lahkukirjutamise reeglid.
 Milline on põhireeglite ja laiendatud reeglite suhe?
 Laiendatud reeglid täiendavad põhireegleid, sisaldavad rohkem üksikasju ja näiteid. Põhireeglite
 ilmumise järel vaadatakse senise õigekirjapeatüki artiklid üle ja viiakse kooskõlla põhireeglitega. Üle
-vaadatud ja kooskõlla viidud artiklid paiknevad „Laiendatud õigekirjareeglite“ kaustas, kuni
-üleviimiseni on nad senises asukohas „Õigekirja“ kaustas. (Mõlema lehe alguses olevad kiirlingid
+vaadatud ja kooskõlla viidud artiklid paiknevad "Laiendatud õigekirjareeglite" kaustas, kuni
+üleviimiseni on nad senises asukohas "Õigekirja" kaustas. (Mõlema lehe alguses olevad kiirlingid
 töötavad paiknemisest hoolimata.)
-Eraldi aadressil paikneva „Eesti õigekeelsuskäsiraamatu “ (2019) tekst arhiveeritakse, kuid jääb
+Eraldi aadressil paikneva "Eesti õigekeelsuskäsiraamatu " (2019) tekst arhiveeritakse, kuid jääb
 kättesaadavaks. Samuti arhiveeritakse selle teksti parandustega versioon EKI teatmikus (vt allpool
 nende kahe versiooni erinevuste loetelu). Seda tehakse vahetult enne põhireeglite ilmumist.
 ##### Põhireeglite stiilinäide
@@ -118,28 +122,28 @@ Mis saab reeglitest tulevikus?
 Kuigi põhireeglid on kavandatud võimalikult ajatutena ja kestvatena, saab neid Emakeele Seltsi
 keeletoimkonna nõusolekul muuta. Laiendatud reegleid ajakohastatakse vastavalt. Aeg-ajalt tehakse
 reeglitest arhiivi jaoks PDF-versioone, mis talletavad mingi aja seisu.
-LISA. 2019. a „Eesti õigekeelsuskäsiraamatu“ teksti muudatused 2024. a aprilli seisuga
-1. Täheortograafia alapeatükis „Häälikuühendid“ on muudetud täishäälikuühendi käsitlust,
+LISA. 2019. a "Eesti õigekeelsuskäsiraamatu" teksti muudatused 2024. a aprilli seisuga
+1. Täheortograafia alapeatükis "Häälikuühendid" on muudetud täishäälikuühendi käsitlust,
 ##### võrdsustades selle diftongiga, teksti on vastavalt uuendatud. Lähtutud on foneetikute
 seisukohtadest, et täishäälikuühendid ei saa ulatuda üle silbipiiride (24. V 2022).
-2. Täheortograafia alapeatükis „Tsitaatsõnade kirjutamine“ on täpsustatud märkust vene keelest
+2. Täheortograafia alapeatükis "Tsitaatsõnade kirjutamine" on täpsustatud märkust vene keelest
 või vene keele kaudu transkribeeritud sõnade kohta; seni oli neid käsitletud justkui erandina,
 mida ei sobinud tsitaatsõnadeks vormistada (nov 2022).
-3. Algustäheortograafia sissejuhatuse jaotises „Erialakeele tavad ja üldkeelne tarvitus“ on lisatud
+3. Algustäheortograafia sissejuhatuse jaotises "Erialakeele tavad ja üldkeelne tarvitus" on lisatud
 teave religioonitekstides järgitava algustähetava kohta (27. X 2023).
-4. Kokku- ja lahkukirjutamise alapeatükis „Muutumatute sõnade kokku- ja lahkukirjutamine“ on
-##### „Kaassõnade üldreegli“ jaotises täpsustatud kaassõnade poolest ja pärast kokku- ja
+4. Kokku- ja lahkukirjutamise alapeatükis "Muutumatute sõnade kokku- ja lahkukirjutamine" on
+##### "Kaassõnade üldreegli" jaotises täpsustatud kaassõnade poolest ja pärast kokku- ja
 lahkukirjutust (13. XII 2023, 13. III 2024).
-5. Kirjavahemärkide alapeatükis „Koma“ on keelenõuküsimustest lähtudes lisatud uued jaotised
-##### „Koma nihkumine“, milles käsitletakse koma nihkumist rinnastava sidendi ette, ja
-„Rindtegusõnad“, milles käsitletakse rinnastatud tegusõnade (nt tule istu, mine tee) kirjutamist.
-„Kõrvallause“ jaotises on märkusesse 1 lisatud teave olema-sõnata kõrvallausete (nt kui
+5. Kirjavahemärkide alapeatükis "Koma" on keelenõuküsimustest lähtudes lisatud uued jaotised
+##### "Koma nihkumine", milles käsitletakse koma nihkumist rinnastava sidendi ette, ja
+"Rindtegusõnad", milles käsitletakse rinnastatud tegusõnade (nt tule istu, mine tee) kirjutamist.
+"Kõrvallause" jaotises on märkusesse 1 lisatud teave olema-sõnata kõrvallausete (nt kui
 võimalik, mis võimalik) komastamise kohta (1. VI 2022, 21. XI 2023).
-6. Vormistuse alapeatükis „Pealkiri“ on keelenõuküsimustest lähtudes lisatud uus jaotis
-„Kaksikpealkiri“, mis käsitleb kahest, ehk-sõnaga seotud pealkirjast koosnevaid pealkirju, ning
-põhjalikult ümber töötatud jaotis „Võõrkeelne pealkiri“, et muu hulgas juhtida tähelepanu eri
+6. Vormistuse alapeatükis "Pealkiri" on keelenõuküsimustest lähtudes lisatud uus jaotis
+"Kaksikpealkiri", mis käsitleb kahest, ehk-sõnaga seotud pealkirjast koosnevaid pealkirju, ning
+põhjalikult ümber töötatud jaotis "Võõrkeelne pealkiri", et muu hulgas juhtida tähelepanu eri
 võõrkeelte algustähetavadele (7. II 2023, 5. IX 2023).
-7. Vormistuse alapeatükis „Otsekõne“ on keelenõuküsimustest lähtudes lisatud uus jaotis „Kiil
-saatelause asemel“, mis käsitleb kiilu sisaldava otsekõnelause kirjavahemärgistust (14. XII 2023).
-8. Vormistamise alapeatükis „Viitamine“ on lisatud viitamisnäiteid ja -viise (7. II 2023).
+7. Vormistuse alapeatükis "Otsekõne" on keelenõuküsimustest lähtudes lisatud uus jaotis "Kiil
+saatelause asemel", mis käsitleb kiilu sisaldava otsekõnelause kirjavahemärgistust (14. XII 2023).
+8. Vormistamise alapeatükis "Viitamine" on lisatud viitamisnäiteid ja -viise (7. II 2023).
 Koostanud Peeter Päll

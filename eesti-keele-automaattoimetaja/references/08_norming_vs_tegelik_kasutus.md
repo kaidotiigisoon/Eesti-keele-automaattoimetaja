@@ -1,4 +1,4 @@
-# Normingud vs tegelik kasutus
+# Normingud ja tegelik kasutus
 
 `KASUTUSMÄRKUS`: selles failis olevad artiklid on kirjeldavad ja arutlevad. Neid ei tohi käsitada automaatselt uue normina, kui sama teema kohta on põhireeglites või laiendatud normiartiklis selge juhis.
 
@@ -17,7 +17,7 @@ viie(li)ne. Tegelikus tarvituses näeb selle kõrval ka kokkukirjutust, nt tulev
 viiekümne viiene ja viiekümneviiene, kahekümne viiene ja kahekümneviiene, peamiselt liitsõnana
 esineb kahekümneviieline.
 Seesuguses reeglitest lahknevas kokkukirjutuses võib näha muude ne– ja line-tuletiste eeskuju
-(kahekümneviie(li)ne, võrdle kaheeurone, viiekrooniline). Tiiu Erelti „Eesti ortograafia‟ 2. trükk (1997)
+(kahekümneviie(li)ne, võrdle kaheeurone, viiekrooniline). Tiiu Erelti "Eesti ortograafia" 2. trükk (1997)
 möönis sõnadest tuhat, miljon, miljard saadud järg- ja murdarvude ning omadussõnade
 kokkukirjutamist tuletiste eeskujul, nt kaks tuhat, aga kahetuhandes, kahetuhandik,
 kahetuhande(li)ne. Nagu näha, võib tuletiste eeskuju haarata ka muid arvsõnarühmi.
@@ -70,8 +70,8 @@ sidekriipsuta, nt järkjärguline.
 ##### aeg-ajalt, järk-järgult
 Tegelikus kasutuses ka aegajalt ja aeg ajalt, järkjärgult ja järk järgult.
 Selgitus. Tava, et nimetava ja alaltütleva käände ühendeid kirjutatakse sidekriipsuga, on võrdlemisi
-ammune, nt 1925 ilmunud „Eesti õigekeelsuse-sõnaraamatu“ I köites on määrsõnad aasta-aastalt,
-aeg-ajalt, järk-järgult. 1993 ilmunud „Eesti keele grammatika“ tõdemusel on sidekriips
+ammune, nt 1925 ilmunud "Eesti õigekeelsuse-sõnaraamatu" I köites on määrsõnad aasta-aastalt,
+aeg-ajalt, järk-järgult. 1993 ilmunud "Eesti keele grammatika" tõdemusel on sidekriips
 tüvekordusega määrsõnades valdav, ehkki funktsioonitu, eriti võrreldes ne– ja line-tuletiste kriipsuta
 kokkukirjutusega.
 Tegelikus kasutuses on reeglikohane sidekriipsuga kirjutus väga selges ülekaalus, vaid kaht suure
@@ -144,13 +144,13 @@ kirjutuse võimalust.
 ##### Kirjandus
 Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993.
-##### Muutumatute sõnade kokku- ja lahkukirjutamine . Selgitab Rein Kull. – Kirjakeele teataja
+##### Muutumatute sõnade kokku- ja lahkukirjutamine . Selgitab Rein Kull. – Kirjakeele teataja
 1979–1983. Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus,
 1985, lk 45–51.
-Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976.
 Koostanud Maire Raadik
 
@@ -222,7 +222,7 @@ Akadeemilise Draamateatri asemel Riiklik Draamateater). Alates 1976. a ÕSi õig
 nimetusi, mis on saadud täisnimetuse lühendamise teel, soovitatud kirjutada üldjuhul väiketähega
 (nt Tallinna draamateater või Kingissepa-nimeline draamateater või akadeemiline draamateater, vrd
 eespool toodud täisnimetus). Erandiks jäid nn ametlikud lühinimetused, mis võimaldasid ladusamat
-väljendust, võrreldes „pikkusega uhkeldavate“ täisnimetustega (nt Välismaaga Sõpruse ja
+väljendust, võrreldes "pikkusega uhkeldavate" täisnimetustega (nt Välismaaga Sõpruse ja
 Kultuurisidemete Arendamise Eesti Ühingu asemel Eesti Sõprusühing). Emakeele Seltsi
 keeletoimkonna 1994. a valminud soovituses algustäheortograafia ja jutumärkide kohta ei ole
 pikkade asutusenimetuste lühendamist ega ka asutuste ametlikke lühinimetusi enam eraldi
@@ -239,16 +239,16 @@ väiketähe roll seda laadi nimetustes on eristada lühinimetust täielikust. Pr
 järgita.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 364–383.
 Tiiu Erelt, Vabariiklikus õigekeelsuskomisjonis. – Keel ja Kirjandus 1975, nr 1, lk 44.
-Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
+Tiiu Erelt, Algustäheortograafiast ja jutumärkidest.  – Kirjakeele teataja II 1993–2000.
 Emakeele Seltsi keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik.
 Tallinn: Emakeele Selts, 2000, lk 14–19.
-Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
+Arnold Kask, Eesti Kirjanduse Seltsi Keeletoimkonna otsuseid.  – Eesti Keel 1937, nr 7–8, lk
 228–229.
-Maire Raadik, Suur täht ei suurenda, väike täht ei vähenda.  – Õpetajate Leht 12. III 2021.
+Maire Raadik, Suur täht ei suurenda, väike täht ei vähenda.  – Õpetajate Leht 12. III 2021.
 Koostanud Maire Raadik
 
 ## KASUTUSMÄRKUS — Täheortograafia: normingud ja tegelik kasutus
@@ -286,6 +286,6 @@ käänamisel, nt performance’id.
 Emakeele Seltsi keeletoimkonnale tehti 2022. a juunis ettepanek algatada vastav arutelu. 2022. a
 novembris otsustas Emakeele Seltsi keeletoimkond, et kirjaeristusest tsitaatsõnade puhul ei loobuta,
 kuid otsustas fikseerida nimetatud sõnade rööpvormid normikohastena gaala, ploff, polügon,
-karatee, tsunaami. Otsus  on ilmunud keeletoimkonna kodulehel .
+karatee, tsunaami. Otsus  on ilmunud keeletoimkonna kodulehel .
 ##### Vt ka
 üksiksõnade kirjakuju täiendused

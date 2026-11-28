@@ -23,14 +23,14 @@ Tsitaatsõnade hulka ei kuulu eesti liitega võõrnimetuletised, mida on tavaks 
 waleslane, powerpointilik.
 ##### Reegli ajalugu
 Pole päris selge, millal hakati eesti keeles tsitaatsõnu kursiiviga eristama. 1936. aastal ilmunud Johannes Aaviku
-„Eesti õigekeelsuse õpik ja grammatika“ määratleb tsitaatsõna mõiste: võõrsõnad, mida tarvitatakse eesti keeles
+"Eesti õigekeelsuse õpik ja grammatika" määratleb tsitaatsõna mõiste: võõrsõnad, mida tarvitatakse eesti keeles
 juhuslikult ja mida kirjutatakse võõrkeelses kirjaviisis, nt Landeswehr, esprit, chargé d’affaires, piazza,
 
 mezzosoprano, whisky, ning annab ühtlasi soovituse esiletõstuks: tsitaatsõnade paremaks eraldamiseks võib
 tarvitada muust tekstist erinevat kirjakuju, antiikvatekstis kursiivi, fraktuurtekstis antiivat.[2] Selleaegsed
-õigekeelsussõnaraamatud ja võõrsõnastikud tsitaatsõnade puhul kursiivi veel ei kasuta, 1932–1937 ilmunud „Eesti
-entsüklopeedias“ on kursiivis eeskätt ladinakeelsed liiginimetused, terminid ja nimede võõrkeelsed vasted. Esimene
-ÕS, kus tsitaatsõnad antakse juba kavakindlalt kursiivkirjas, on 1948. aastal ilmunud „Suure õigekeelsussõnaraamatu“ esimene vihik[3], sama pruuki järgib ka 1961. aastal ilmunud võõrsõnade leksikon[4]. Termin
+õigekeelsussõnaraamatud ja võõrsõnastikud tsitaatsõnade puhul kursiivi veel ei kasuta, 1932–1937 ilmunud "Eesti
+entsüklopeedias" on kursiivis eeskätt ladinakeelsed liiginimetused, terminid ja nimede võõrkeelsed vasted. Esimene
+ÕS, kus tsitaatsõnad antakse juba kavakindlalt kursiivkirjas, on 1948. aastal ilmunud "Suure õigekeelsussõnaraamatu" esimene vihik[3], sama pruuki järgib ka 1961. aastal ilmunud võõrsõnade leksikon[4]. Termin
 tsitaatsõna jõuab ÕSi märksõnastikku esimest korda 1976. aastal.[5]
 Tsitaatsõna eristamise vahendina on peale kursiivkirja nimetatud ka jutumärke.[6] 2016. aastal arutas ÕSi koostajate
 palvel küsimust Emakeele Seltsi keeletoimkond ning sõnastas selge soovituse: tsitaatsõnade eristamiseks sobib
@@ -49,15 +49,15 @@ eristamiseks ka inglise keel[11], kuid mitte soome keel. Mõnel erialal on küll
 vasteid kursiivkirjas[12], kuid eesti keelele omast kõigi tsitaatsõnade kursiivitamist soome keeles ei tunta.
 Peale selle võib kursiivi kasutada ka muude tsitaatide esiletõstuks: Kohti jagati põhimõttel kes ees,
 see mees; Teises lauses asendada sõna kaaskiri sõnaga seletuskiri.
-Kursiivi saab asendada jutumärkidega: Sõnad „kokk“, „kool“ ja „köök“ on alamsaksa laenud; Kohti
-jagati põhimõttel „kes ees, see mees“; Teises lauses asendada sõna „kaaskiri“ sõnaga „seletuskiri“.
+Kursiivi saab asendada jutumärkidega: Sõnad "kokk", "kool" ja "köök" on alamsaksa laenud; Kohti
+jagati põhimõttel "kes ees, see mees"; Teises lauses asendada sõna "kaaskiri" sõnaga "seletuskiri".
 See pole siiski tavaks keeleteaduslikes tekstides ega tsitaatsõnade kirjutamisel.
 Käsitsikirjas märgib kursiivkirja laineline joon teksti all.
 ##### Tarbetu kursiivitamine
 Otstarbekas on kasutada korraga ainult üht esiletõstu: kui on jutumärgid, pole vaja kursiivi (ja kui on
 kursiiv, ei ole vaja jutumärke). Seetõttu ei vaja eesti keeles kursiivi võõrkeelsed pealkirjad, mis on
-kirjutatud jutumärkides: Meenutab George Gershwini „Rhapsody in Blue’d“ (mitte: „Rhapsody in
-Blue’d“); Osales „America’s Next Top Model’i“ saates. (Ilma jutumärkideta kursiivkiri ei ole eesti tekstis
+kirjutatud jutumärkides: Meenutab George Gershwini "Rhapsody in Blue’d" (mitte: "Rhapsody in
+Blue’d"); Osales "America’s Next Top Model’i" saates. (Ilma jutumärkideta kursiivkiri ei ole eesti tekstis
 pealkirjade eristamisel tavaks, seda kasutavad siiski entsüklopeediad.) Sama moodi ei panda eesti
 keeles kursiivi võõrkeelseid nimesid-nimetusi, mida kirjutatakse läbiva suure algustähega – nende
 esiletõstuks ongi algustäht: On lõpetanud Estonian Business Schooli ning töötanud Swedbankis ja
@@ -90,35 +90,35 @@ tänapäeval harva. Rohkem kasutati sõredat kirja kirjutusmasina aegadel, kui s
 allakriipsutuse kõrval põhilisi teksti esiletõstu vahendeid.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 50.
-Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
+Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
 kielten keskus.
 ##### Märkused
 [1] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 331.
 
 [2] Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk
 388.
 [3] Suur õigekeelsus-sõnaraamat. Eesti NSV Teaduste Akadeemia Keele ja Kirjanduse Instituut.
-Tartu: RK „Teaduslik Kirjandus“, 1948.
+Tartu: RK "Teaduslik Kirjandus", 1948.
 [4] Võõrsõnade leksikon. Koostanud Richard Kleis, Johannes Silvet, Eduard Vääri. Tallinn: Eesti
 Riiklik Kirjastus, 1961.
-[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[5] Õigekeelsussõnaraamat.  Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976.
 [6] Vt nt Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 156.
-[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
+[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas.  – Oma Keel 2017, nr 1, lk
 35.
 [8] Emakeele Seltsi keeletoimkonna 23.–28.02.2012. aasta meilikoosoleku materjalid.
-[9] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
+[9] Lühendite õigekeelsus.  Selgitab Tiiu Erelt. – Kirjakeele teataja 1979–1983.
 Õigekeelsuskomisjoni otsused. Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk 59.
-[10] Vt ka Maire Raadik, Mida uut on uues õigekeelsussõnaraamatus?  – Keelenõuanne
+[10] Vt ka Maire Raadik, Mida uut on uues õigekeelsussõnaraamatus?  – Keelenõuanne
 soovitab 5. Koostanud ja toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele
 Sihtasutus, 2015, lk 210.
 [11] Judith Butcher, Caroline Drake, Maureen Leach, Butcher’s Copy-editing. The Cambridge
-##### Handbook for Editors, Copy-editors and Proofreaders.  Fourth edition, fully revised and
+##### Handbook for Editors, Copy-editors and Proofreaders.  Fourth edition, fully revised and
 updated. Cambridge University Press, 2006, lk 138.
-[12] Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
+[12] Tekstin korostuskeinot (esim. kursiivi, lihavointi).  Kielitoimiston ohjepankki. Kotimaisten
 kielten keskus.
 
 #### Tühikud
@@ -194,9 +194,9 @@ numbriga (nt käsitsi kirjutamisel);
 12) telefoni- ja faksinumbritesse, nt tel +372 612 9819, faks 442 0774, mob 5354 5556.
 Topelttühikud tuleb tekstist kõrvaldada.
 ##### Kirjandus
-Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
+Helika Mäekivi, Maire Raadik, See tühine tühik.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 191–204.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 136–139.
 
 #### Tabel
@@ -241,7 +241,7 @@ põhivara eurodes (= põhivara €)
 Liitsõnas ei asendata täiend- ega põhisõna sümboliga. Nt
 koostis mahuprotsentides (mitte: mahu-%)
 Kui murrulises tuletatud ühikus esineb mõni ühik lühendamata kujul, ei kasutata kaldkriipsu. Nt
-„liitrites põõsa kohta“ on
+"liitrites põõsa kohta" on
 l põõsa kohta (mitte: l/põõsas)
 Lahtrite sisu joondamine
 Lahtrite sisu joondamisel tuleb jälgida, et numbrid, mis tähistavad ühesuguse mõõtühikuga arve,
@@ -265,7 +265,7 @@ vältida ka veerupealkirjade ümbersõnastamine.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 58–74.
 
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 121–131.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 24–27.
@@ -338,7 +338,7 @@ kokkuvõtusõna pole, võib kooloni panna või ka panemata jätta (vt näide 4b)
 lõppeda ka komaga (vt näide 4c). Kui loetelu jaotisteks on laused, võib sissejuhatav lause lõppeda
 punktiga (isegi siis, kui lauses on kokkuvõtusõna, vt näide 2a) või kooloniga (hoolimata sellest, et
 järgneb suurtäht, vt näide 2b).
-##### Sidesõna „või“ kasutamine
+##### Sidesõna "või" kasutamine
 Sidesõna või kasutatakse juhul, kui korraga kehtib ainult üks loetelus nimetatud tingimus (vt näide
 5a). Teine võimalus on sõnastada saatelause nii, et sellest oleks selge loetletud asjaolude
 alternatiivsus (vt näide 5b).
@@ -435,7 +435,7 @@ dokumendi või dokumenti).
 küsimuste loetelu vormistamist.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 48–49.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  Teine, täiendatud trükk. Toimetanud Tiiu
 Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 112–120.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 70–71.
@@ -484,7 +484,7 @@ seletuskiri; http://web.riigikogu.ee/ems/saros-bin/mgetdoc?itemid=01310010.
 õigusteaduskonna eraõiguse instituudis. Tartu Ülikool, 2008.
 Kui samale allikale viidatakse tekstis mitu korda, kasutatakse hilisemal viitamisel lühivarianti, mis
 koosneb autori nimest, raamatu või artikli pealkirjast ja lehekülje numbri(te)st. Kui viited on samal
-leheküljel järjestikku, piirdutakse järgmises viites (või järgmistes viidetes) sõnaga „Sealsamas” ja
+leheküljel järjestikku, piirdutakse järgmises viites (või järgmistes viidetes) sõnaga "Sealsamas" ja
 lehekülje numbri(te)ga.
 1 T. Annus, Riigiõigus. Õpik kõrgkoolidele. 2. tr. Tallinn: Juura, 2006, lk 137.
 15T. Annus, Riigiõigus, lk 103–112.
@@ -565,7 +565,7 @@ Lühendiga vt vormistatud viide jäetakse tavaliselt nimetavasse käändesse. Ku
 Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 86–94.
 ##### Maire Raadik, Väikesed tarbetekstid. Käsiraamat. Teine, täiendatud trükk. Toimetanud Tiiu
-Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 132–135.[1] 
+Erelt. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2014, lk 132–135.[1]
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 34–49.
 
@@ -575,12 +575,12 @@ _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 23. mai 2022. Algu
 Tsitaat on sõnasõnaline väljavõte tekstist. Tsitaadiks võib olla sõna, väljend, lause (näited b, c, e) või
 selle osa (näide a), mitu lauset (näide d), lõik või isegi mitu lõiku. Tsitaat pannakse harilikult
 jutumärkidesse. Nt
-a) Need majad püstitati neil päevil, kui „inimesed oskasid ehitada“. b) Terentiuselt pärineb mõte „Olen inimene
-ja arvan, et miski inimlik pole mulle võõras“. c) „Kui anda kukele loominguvabadus, kireb ta ikka vanamoodi
-edasi,“ on öelnud vene kirjanik Dovlatov. d) Euroopa Liidu põhiõiguste harta artiklis 24 seisab: „Lapsed võivad
+a) Need majad püstitati neil päevil, kui "inimesed oskasid ehitada". b) Terentiuselt pärineb mõte "Olen inimene
+ja arvan, et miski inimlik pole mulle võõras". c) "Kui anda kukele loominguvabadus, kireb ta ikka vanamoodi
+edasi," on öelnud vene kirjanik Dovlatov. d) Euroopa Liidu põhiõiguste harta artiklis 24 seisab: "Lapsed võivad
 vabalt väljendada oma seisukohti. Neid seisukohti võetakse arvesse lapsega seotud küsimustes vastavalt tema
-vanusele ja küpsusele.“ e) „me oleme kõigega nõus / sest kätte on jõudnud oktoober / ja saladus peitub
-veenõus / OKEISID TÄIS ON JU TOOBER“ (Contra)
+vanusele ja küpsusele." e) "me oleme kõigega nõus / sest kätte on jõudnud oktoober / ja saladus peitub
+veenõus / OKEISID TÄIS ON JU TOOBER" (Contra)
 Parandused ja kommentaarid
 Tsitaadis tuleb säilitada autori kirjaviis. See tähendab, et tsiteerides ei tohi muuta sõnastust,
 õigekirja, kirjavahemärke ega eristuskirju (kursiivkiri, poolpaks kiri, sõrendus). Kui ei ole võimalik neid
@@ -606,16 +606,16 @@ a) Öeldes, et inimesed on võrdsed, peame silmas, et nad on võrdsed inimväär
 mida pole kellelgi õigust alandada. [– – –] Inimestel on valikuvabadus ja nad vastutavad selle eest, mida teevad
 – head või kurja – ja see võimalus vabalt valida, mitte aga moodus, kuidas nad seda vabadust kasutavad, teeb
 nad võrdseks inimväärikuses. b) Inimestel on valikuvabadus .. ja see võimalus vabalt valida .. teeb nad
-võrdseks inimväärikuses. c) Neljas palve kõlab Matteuse järgi „Meie igapäevast leiba anna meile tänapäev“,
-Luuka järgi „ .. anna meile päevast päeva“.
+võrdseks inimväärikuses. c) Neljas palve kõlab Matteuse järgi "Meie igapäevast leiba anna meile tänapäev",
+Luuka järgi " .. anna meile päevast päeva".
 ##### Jutumärgid ja kursiiv
 Tsitaadid tuleb tekstis esile tõsta. Harilikult pannakse nad jutumärkidesse, kuid jutumärkide asemel
 võib kasutada ka eristuskirja (nt kursiivi). Otstarbekas on kasutada korraga ainult üht esiletõstu: kui
 on jutumärgid, pole vaja kursiivi (ja kui on kursiiv, ei ole vaja jutumärke). Võõrkeelsed tsitaadid käivad
 sama moodi jutumärkidesse nagu eestikeelsed ning jutumärkides olevat võõrkeelset tsitaati ei panda
 enam kursiivkirja (st ei rakendata topelteristust), nt
-Kui proovite sellist plaati taasesitada, ilmub ekraanile teade „No disc“ („Plaat puudub“) või „Please check the
-regional code of the disc“ („Palun kontrollige plaadi regioonikoodi“).
+Kui proovite sellist plaati taasesitada, ilmub ekraanile teade "No disc" ("Plaat puudub") või "Please check the
+regional code of the disc" ("Palun kontrollige plaadi regioonikoodi").
 On kaks rühma tsitaate, mida on tavaks kirjutada kursiivkirjas. Need on esiteks kirjeldatavad
 keelendid keeleteaduslikus tekstis (näide a) ja teiseks tsitaatsõnad ehk ladina, inglise, saksa või mõne
 muu keele sõnad, mida kasutatakse eesti tekstis algupärasel kujul (näide b). Kui kogu tekst on
@@ -630,38 +630,38 @@ või kirjutanud, pannakse tsitaatidena jutumärkidesse (näide a). Eesti keeles 
 enamasti ülearused (näide b). Tasub arvestada sedagi, et eesti keeles väljendavad jutumärgid muu
 hulgas irooniat, mistõttu võivad valesti pandud märgid teksti mõtte pea peale pöörata.
 
-a) Litvinenko oli öelnud, et on „üsna kindel“, kes tappis Politkovskaja. Hotellis Millennium viibis veel üks mees,
-keda Litvinenko nimetas „Vladimiriks“. Riigiduuma liige Gudkov ütles, et ülejooksikud, kes teavad märksa
-eluohtlikumaid saladusi, on välismaal „elus ja terved“.
+a) Litvinenko oli öelnud, et on "üsna kindel", kes tappis Politkovskaja. Hotellis Millennium viibis veel üks mees,
+keda Litvinenko nimetas "Vladimiriks". Riigiduuma liige Gudkov ütles, et ülejooksikud, kes teavad märksa
+eluohtlikumaid saladusi, on välismaal "elus ja terved".
 b) Litvinenko oli öelnud, et on üsna kindel, kes tappis Politkovskaja. Hotellis Millennium viibis veel üks mees,
 keda Litvinenko nimetas Vladimiriks. Riigiduuma liige Gudkov ütles, et ülejooksikud, kes teavad märksa
 eluohtlikumaid saladusi, on välismaal elus ja terved.
 Tsitaadijutumärgid on tarbetud ka juhul, kui tsiteerija seob tsiteeritava lause (näide a) oma lausesse
 nagu kaudkõne (näide b), nii et tsitaat mõjub pigem refereeringuna. Tsiteeritava lausekatke ümber on
 jutumärgid loomulikumad (näide c), kuid ka mitte tingimata tarvilikud.
-a) Ingrid Bergman on öelnud: „Õnn on hea tervis ja halb mälu.“ b) Ingrid Bergman on öelnud, et õnn on hea
-tervis ja halb mälu. c) Ingrid Bergmani sõnul seisneb õnn selles, kui sul on „hea tervis ja halb mälu“.
+a) Ingrid Bergman on öelnud: "Õnn on hea tervis ja halb mälu." b) Ingrid Bergman on öelnud, et õnn on hea
+tervis ja halb mälu. c) Ingrid Bergmani sõnul seisneb õnn selles, kui sul on "hea tervis ja halb mälu".
 ##### Algustäht
 Lausekujulised tsitaadid kirjutatakse harilikult suure algustähega (näide a). Lause tunnuseid on
 öeldis: kui jutumärkides olev osa sisaldab öeldist, sobib seesugust tsitaati alustada suure tähega
 nagu lauset. Rahvalikud ütlused mõjuvad sageli rohkem väljendi kui lausena, mistõttu võib neid
 kirjutada nii suure kui ka väikese tähega (näide b). Tsiteeritavad lausekatked, sõnad ja väljendid
 käivad väikese algustähega (näide c).
-a) Galilei ütelnud „Ta liigub siiski“ siis, kui keegi ei kuulnud. Küsimusele „Mitu järve on Eestis?“ ei osanud keegi
-vastata. Olen tüdinud tema juttudest „Kui ma tegin seda“ või „Kui ma olin seal“. Külalise soovile „Jätku leiba!“
-vastas pererahvas „Tarvis“ või „Jätku tarvis“.
-b) Kohti jagati põhimõttel „kes ees, see mees“. ~ Kohti jagati põhimõttel „Kes ees, see mees“. Parlamendis levib
-tööstiil „eesmärk pühitseb abinõu“. ~ Parlamendis levib tööstiil „Eesmärk pühitseb abinõu“.
-c) Coudenhove-Kalergi sõnul ehitatakse riiki seadustest ja paragrahvidest, mis „toovad korda kaosesse ja
-loogikat pimedasse eluvõitlusse“. § 33 lg 4 teises lauses asendada sõna „kaaskiri“ sõnaga „seletuskiri“.
+a) Galilei ütelnud "Ta liigub siiski" siis, kui keegi ei kuulnud. Küsimusele "Mitu järve on Eestis?" ei osanud keegi
+vastata. Olen tüdinud tema juttudest "Kui ma tegin seda" või "Kui ma olin seal". Külalise soovile "Jätku leiba!"
+vastas pererahvas "Tarvis" või "Jätku tarvis".
+b) Kohti jagati põhimõttel "kes ees, see mees". ~ Kohti jagati põhimõttel "Kes ees, see mees". Parlamendis levib
+tööstiil "eesmärk pühitseb abinõu". ~ Parlamendis levib tööstiil "Eesmärk pühitseb abinõu".
+c) Coudenhove-Kalergi sõnul ehitatakse riiki seadustest ja paragrahvidest, mis "toovad korda kaosesse ja
+loogikat pimedasse eluvõitlusse". § 33 lg 4 teises lauses asendada sõna "kaaskiri" sõnaga "seletuskiri".
 Silditekste (kõige laiemas mõttes) sobib tsiteerimisel kirjutada lause alguse suurtähega olenemata
 sellest, kas tekstiks on lause, väljend või sõna ja olenemata ka sellest, kas silt on reaalne või
 virtuaalne (nupp, link, käsk, menüüjaotis vms). Sel moel alluvad silditekstid pealkirjamallile, olemata
 ise tegelikult pealkirjad (sest nende taga ei ole teost). Nt
-Mõnel väraval on silt „Kuri koer“, mõnel „Siin valvan mina“. Ümbrikul oli tempel „Tasuta“. Pudelil oli kiri „Enne
-tarvitamist loksutada“. Narva tunnuslauseks sai „Hea energia linn“. Klahv „Home“ viib kursori tagasi rea
-algusesse, klahv „End“ rea lõppu. Valige menüü „Viited“ jaotisest „Allmärkused“ käsk „Lisa allmärkus“. Kui
-olete toote välja valinud, klõpsake nuppu „Lisa ostukorvi“.
+Mõnel väraval on silt "Kuri koer", mõnel "Siin valvan mina". Ümbrikul oli tempel "Tasuta". Pudelil oli kiri "Enne
+tarvitamist loksutada". Narva tunnuslauseks sai "Hea energia linn". Klahv "Home" viib kursori tagasi rea
+algusesse, klahv "End" rea lõppu. Valige menüü "Viited" jaotisest "Allmärkused" käsk "Lisa allmärkus". Kui
+olete toote välja valinud, klõpsake nuppu "Lisa ostukorvi".
 ##### Tsitaat ja otsekõne
 On tava teha vahet otsekõne vormistusel ja tsitaadi, täpsemini tsiteeritavate sõnade ja väljendite
 vormistusel. Otsekõne eraldatakse saatelausest kooloniga (kui saatelause on otsekõne ees) või
@@ -675,16 +675,16 @@ kõnelemisega kaasnevale tegevusele) viitav öeldisverb, nagu ütleb (ütles, on
 kirjutab, mõtleb vms (näide b) või kui tsiteeritav lause on tekstis omaette (näide c). Tsitaadina
 vormistus sobib seal, kus öeldisverbi asendab sellest tuletatud nimisõna, nt ütlus, väide, küsimus,
 hüüe, mõte (näide a), või kus tsiteeritav lause on saatelause sees (näide d).
-a) Kirjutise motoks on Marju Lauristini mõte „Inimese esmane vajadus on olla informeeritud“. b) „Inimese
-esmane vajadus on olla informeeritud,“ ütleb Marju Lauristin. „Inimese esmane vajadus,“ ütleb Marju Lauristin,
-„on olla informeeritud.“ Lõpetuseks tsiteerin Marju Lauristini, kes on öelnud: „Inimese esmane vajadus on olla
-informeeritud.“ c) „Inimese esmane vajadus on olla informeeritud.“ (Marju Lauristin) d) Noogutanud
-tervituseks paarile siilile .. ja kostnud tähtsalt „Hommikust, hommikust!“ mõnedele teistele ning lahkelt „Ahah,
-vaata aga vaata“ kõige pisematele, lehvitas ta neile kõigile veel korraks käpaga üle õla, ja läinud ta oligi.
+a) Kirjutise motoks on Marju Lauristini mõte "Inimese esmane vajadus on olla informeeritud". b) "Inimese
+esmane vajadus on olla informeeritud," ütleb Marju Lauristin. "Inimese esmane vajadus," ütleb Marju Lauristin,
+"on olla informeeritud." Lõpetuseks tsiteerin Marju Lauristini, kes on öelnud: "Inimese esmane vajadus on olla
+informeeritud." c) "Inimese esmane vajadus on olla informeeritud." (Marju Lauristin) d) Noogutanud
+tervituseks paarile siilile .. ja kostnud tähtsalt "Hommikust, hommikust!" mõnedele teistele ning lahkelt "Ahah,
+vaata aga vaata" kõige pisematele, lehvitas ta neile kõigile veel korraks käpaga üle õla, ja läinud ta oligi.
 Mõnikord pole siiski erilist vahet, kas vormistada otsekõne (näide a) või tsitaadina (näide b).
-a) Kord mõlgutas ta nukralt: „Miks?“, kord jälle: „Mispärast?“, vahel sekka ka: „Täiesti arusaamatu, mispärast
-miks?“ ja mõnikord ei teadnud ta enam ise kah päris täpselt, mis see õieti oli, millest ta parajasti mõtles. b)
-Kord mõlgutas ta nukralt „Miks?“, kord jälle „Mispärast?“, vahel sekka ka „Täiesti arusaamatu, mispärast miks?“
+a) Kord mõlgutas ta nukralt: "Miks?", kord jälle: "Mispärast?", vahel sekka ka: "Täiesti arusaamatu, mispärast
+miks?" ja mõnikord ei teadnud ta enam ise kah päris täpselt, mis see õieti oli, millest ta parajasti mõtles. b)
+Kord mõlgutas ta nukralt "Miks?", kord jälle "Mispärast?", vahel sekka ka "Täiesti arusaamatu, mispärast miks?"
 ja mõnikord ei teadnud ta enam ise kah päris täpselt, mis see õieti oli, millest ta parajasti mõtles.
 ##### Tsitaat moto või pealkirjana
 Motoks olev tsitaat pannakse harilikult teise kirja (väiksem kiri, kursiivkiri vms), harvemini
@@ -693,21 +693,21 @@ asendatakse eristuskiri jutumärkidega. Motoks oleva tsitaadi lõppu pannakse pu
 sulgudes (see sobib eriti juhul, kui viide on tsitaadiga samal real, näide b). Kui nimetavas käändes
 autorinimele järgneb teose pealkiri, võib nende vahele panna ka koma (näide a).
 a) Mõnikord on viha õiglane, aga hiljem on siiski kahju, sest õiglusega ei ole võimalik viha tagajärgi enam
-kuidagi kokku lappida. Nii et ka õiglasel vihal pole tavaliselt mõtet. Mart Kivastik ~ Mart Kivastik „Kurb raamat“
-~ Mart Kivastik, „Kurb raamat“ ~ Mart Kivastiku „Kurb raamat“
+kuidagi kokku lappida. Nii et ka õiglasel vihal pole tavaliselt mõtet. Mart Kivastik ~ Mart Kivastik "Kurb raamat"
+~ Mart Kivastik, "Kurb raamat" ~ Mart Kivastiku "Kurb raamat"
 b) Ärge koguge endile varandusi maa peale, kus koi ja rooste rikuvad ja vargad sisse murravad ja varastavad.
 (Matteuse evangeelium 6, 19 ~ Mt 6, 19)
 Pealkirjaks oleva tsitaatlause võib panna jutumärkidesse, siis on selge, et see on just tsitaat. Kui
-pealkirjas esitatakse autori mõte (mitte täpne tsitaat), nt „Hillary Clinton: ettevõtted ei loo töökohti“
-või „Vang kaebab: toidujagaja ei meeldi, riisipudrul on moos“ (see on üsna tavaline pealkirjamall
+pealkirjas esitatakse autori mõte (mitte täpne tsitaat), nt "Hillary Clinton: ettevõtted ei loo töökohti"
+või "Vang kaebab: toidujagaja ei meeldi, riisipudrul on moos" (see on üsna tavaline pealkirjamall
 ajalehesõnumites), siis sobib pärast koolonit jätkata väiketähega ja ilma jutumärkideta. Täpse tsitaadi
 puhul võib siiski panna jutumärgid ja alustada kooloni järelt suure tähega.
 ##### Kirjandus
 Lembit Abo, Käsikiri ja korrektuur. Teine, ümbertöötatud trükk. Tallinn: Valgus, 1975, lk 51–54.
-Maire Raadik, Lugu „ärakaotatud“ jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
+Maire Raadik, Lugu "ärakaotatud" jutumärkidest.  – Keelenõuanne soovitab 4. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasustus, 2004, lk 174–181.
 
-Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada tsitaati?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 213–220.
 Ellen Uuspõld, Üliõpilastööde vormistamise juhend. Tartu Ülikool. Filosoofiateaduskond. Eesti
 keele õppetool. Tartu: Tartu Ülikool, 2000, lk 33.
@@ -731,17 +731,17 @@ otsekõne on saatelause järel (näide a), ja koma, kui otsekõne on saatelause 
 otsekõneks on küsi- või hüüdlause, käib selle lõppu alati küsi- või hüüumärk (näide c). Saatelause
 võib olla ka otsekõnelause vahel (näide d).
 
-a) Alice mõtles omaette: „Ma ei mõista, kuidas ta saab üldse kunagi lõpetada, kui ta ei alusta.“ b)
-„Sa näed mind seal,“ ütles Kass ja kadus. c) „Kes teeb nüüd isiklikke märkusi?“ küsis Kübarsepp
-võidukalt. d) „Alusta algusest,“ ütles Kuningas kaalukalt, „ja jätka, kuni jõuad lõpuni. Siis pea
-kinni.“ „Mis imelik tunne,“ hüüdis Alice, „ma lähen vist kokku nagu pikksilm!“
+a) Alice mõtles omaette: "Ma ei mõista, kuidas ta saab üldse kunagi lõpetada, kui ta ei alusta." b)
+"Sa näed mind seal," ütles Kass ja kadus. c) "Kes teeb nüüd isiklikke märkusi?" küsis Kübarsepp
+võidukalt. d) "Alusta algusest," ütles Kuningas kaalukalt, "ja jätka, kuni jõuad lõpuni. Siis pea
+kinni." "Mis imelik tunne," hüüdis Alice, "ma lähen vist kokku nagu pikksilm!"
 Otsekõne koos saatelausega võib olla osa suuremast lausest. Koma, mida peale otsekõne tingib
 kõrvallause või sidesõna, pannakse otsekõne kinnijutumärgi järele (näide a), ainult otsekõnest
 tingitud koma käib kinnijutumärgi ette (näide b).
-a) Notsu lükkas tõrukausi Tiigri ette ja ütles: „Eks võtke siis, olge hea“, ise aga nihkus hästi Puhhi
-ligi ja sai sellest nagu hoopis julgemaks. .. Alice pidi just ütlema: „Seekord läheb küll õnneks!“, kui
+a) Notsu lükkas tõrukausi Tiigri ette ja ütles: "Eks võtke siis, olge hea", ise aga nihkus hästi Puhhi
+ligi ja sai sellest nagu hoopis julgemaks. .. Alice pidi just ütlema: "Seekord läheb küll õnneks!", kui
 rada tegi korraga äkilise pöörde ja raputas ennast .. b) See tegi asja keeruliseks, kuid Jänes
-sosistas Puhhile käpa varjust: „Jätke see minu mureks,“ ning astus Kängu juurde.
+sosistas Puhhile käpa varjust: "Jätke see minu mureks," ning astus Kängu juurde.
 ##### Otsekõnega lõppeva lause lõpumärk
 Kui otsekõne on lause lõpus, lõpeb lause otsekõne kinnijutumärgiga, millele eelneb otsekõnelause
 punkt, küsi- või hüüumärk (vt näide a). Kui otsekõne koos saatelausega on ise suuremas lauses
@@ -750,57 +750,57 @@ lõpupunkti[1], Valgma-Remmeli grammatika jt varasemad allikad sellist nõuet ei
 saatelause on ise küsi- või hüüdlause, pannakse otsekõne kinnijutumärgi järele veel küsi- või
 hüüumärk (näide b).
 a) Kui rongkäik Alice’i kohale jõudis, seisatasid kõik ja silmitsesid teda, ja Kuningaemand küsis
-rangelt: „Kes see on?“ „Mu nimi on Alice, kui majesteet lahkelt lubavad,“ ütles Alice üliviisakalt,
-kuid lisas endamisi: „Oh, nad on ju ainult pakk mängukaarte. Ma ei tarvitse neid karta.“ b) Mis te
-sellega öelda tahtsite: „Kui ma tõepoolest olen Kuninganna“? Kas sa ütlesid: „Oh kui kahju!“?
+rangelt: "Kes see on?" "Mu nimi on Alice, kui majesteet lahkelt lubavad," ütles Alice üliviisakalt,
+kuid lisas endamisi: "Oh, nad on ju ainult pakk mängukaarte. Ma ei tarvitse neid karta." b) Mis te
+sellega öelda tahtsite: "Kui ma tõepoolest olen Kuninganna"? Kas sa ütlesid: "Oh kui kahju!"?
 ##### Punkti kustumine
 Otsekõnelause lõpupunkt jäetakse ära, kui otsekõne kinnijutumärgi järele tuleb koma, mida tingib
 kõrvallause või sidesõna (näide a) või ka näiteks raamiv otsekõne (näide b). Punkt kustub, kui
 saatelause on küsi- või hüüdlause (näide c), seevastu küsi- ega hüüumärk ei kustu kunagi (näide d).
-a) Notsu lükkas tõrukausi Tiigri ette ja ütles: „Eks võtke siis, olge hea“, ise aga nihkus hästi Puhhi
-ligi ja sai sellest nagu hoopis julgemaks. b) „Aga keegi peab seal ometi olema, sest ta ju ütles:
-„Pole siin kedagi“,“ oli Puhh segaduses. c) Mis te sellega öelda tahtsite: „Kui ma tõepoolest olen
-Kuninganna“? d) Kas sa ütlesid: „Oh kui kahju!“? Tüdruk oli veendunud, et too vastab nüüd
-kindlasti: „Otse vastupidi!“, ja täpselt niimoodi juhtuski.
+a) Notsu lükkas tõrukausi Tiigri ette ja ütles: "Eks võtke siis, olge hea", ise aga nihkus hästi Puhhi
+ligi ja sai sellest nagu hoopis julgemaks. b) "Aga keegi peab seal ometi olema, sest ta ju ütles:
+"Pole siin kedagi"," oli Puhh segaduses. c) Mis te sellega öelda tahtsite: "Kui ma tõepoolest olen
+Kuninganna"? d) Kas sa ütlesid: "Oh kui kahju!"? Tüdruk oli veendunud, et too vastab nüüd
+kindlasti: "Otse vastupidi!", ja täpselt niimoodi juhtuski.
 ##### Koolon otsekõne ja saatelause vahel
 Kui otsekõne on saatelause järel, käib saatelause ja otsekõne vahele koolon (näide a). Koolonit ei
 panda, kui otsekõne on saatelause sees, selline otsekõne vormistatakse õigupoolest nagu tsiteeritav
 keelend[3] (näide b).
 
-a) Alice alustas juba: „Ükskord maitsesin ... “, kuid sai veel sõnasabast kinni ja ütles: „Ei, mitte
-kunagi.“ b) Hommik igatahes oli otsekui tellitud selleks, et Puhhi poole kepsata, seal „Nojah, hästi,
-eks ma siis teata Notsule kah“ öelda ja otsejoones Notsu juurde lipata, et seal kinnitada: „Puhh
-arvab küll niimoodi, aga targem oleks vist enne Öökulliga rääkida.“
+a) Alice alustas juba: "Ükskord maitsesin ... ", kuid sai veel sõnasabast kinni ja ütles: "Ei, mitte
+kunagi." b) Hommik igatahes oli otsekui tellitud selleks, et Puhhi poole kepsata, seal "Nojah, hästi,
+eks ma siis teata Notsule kah" öelda ja otsejoones Notsu juurde lipata, et seal kinnitada: "Puhh
+arvab küll niimoodi, aga targem oleks vist enne Öökulliga rääkida."
 Otsekõne ja kaudkõne
 Otsekõne käib jutumärkidesse, kaudkõne ei käi. Otsekõne saatelause võib olla nii otsekõne järel
 (näited a, b) kui ka ees (vt eelmise jaotise näiteid), kaudkõne algab alati saatelausega (näited c, d).
 Kaudse küsilause lõppu ei käi küsimärki (näide c).
-a) „Sa näed mind seal,“ ütles Kass ja kadus. b) „Kes teeb nüüd isiklikke märkusi?“ küsis Kübarsepp
+a) "Sa näed mind seal," ütles Kass ja kadus. b) "Kes teeb nüüd isiklikke märkusi?" küsis Kübarsepp
 võidukalt. c) Kass ütles, et Alice näeb teda seal, ja kadus. d) Kübarsepp küsis võidukalt, kes teeb
 nüüd isiklikke märkusi.
 ##### Ajalehesõnumites kohtab pruuki, kus otsekõne, millele järgneb saatelause, on jäetud
 jutumärgistamata (näide a). Sobivam on panna otsekõne jutumärkidesse (kui tsiteeritakse täpselt,
 näide b) või teha kaudkõne (kui ei tsiteerita täpselt, näide c).
 a) Remonditud teelõik avatakse kõige varem kuu aja pärast, ütles maanteeameti pressiesindaja.
-b) „Remonditud teelõik avatakse kõige varem kuu aja pärast,“ ütles maanteeameti pressiesindaja.
+b) "Remonditud teelõik avatakse kõige varem kuu aja pärast," ütles maanteeameti pressiesindaja.
 c) Maanteeameti pressiesindaja ütles, et remonditud teelõik avatakse kuu aja pärast. ~
 Maanteeameti pressiesindaja sõnul avatakse remonditud teelõik kuu aja pärast.
 ##### Kiil saatelause asemel
 Otsekõne vahel võib saatelause asemel olla kiil, mis eraldatakse otsekõnest mõttekriipsudega.
-Koma kasutus oleneb sellest, kas otsekõnelauses endas on koma (nt „Mulle meeldib kohvi juua, aga
-ka tee ei ole halb“) või ei ole (nt „Sa oled mu vana tuttav?“). Viimasel juhul mõttekriipsude ette ega
+Koma kasutus oleneb sellest, kas otsekõnelauses endas on koma (nt "Mulle meeldib kohvi juua, aga
+ka tee ei ole halb") või ei ole (nt "Sa oled mu vana tuttav?"). Viimasel juhul mõttekriipsude ette ega
 järele koma ei panda (a). Kui otsekõnelauses on koma, paikneb see kiilule eelneva otsekõne
 jutumärkide sees (b). Kiilu järel on alati ainult mõttekriips, koma sinna enam ei panda.
-a) „Sa oled“ – Manfred jääb ammuli sui seisma – „mu vana tuttav?“ „Tundub, et see on
-vägivallaähvardus“ – Melville ulatas kirja talle – „sinu vastu.“ „Aga“ – ja nüüd hakkas ta mõistma
-või arvas, et oskab mõistatada, kuhu naine tüürib – „me pole seni tõendeid leidnud.“ „Siin ühinesid
-kaks neist jõgedest toredaks järveks, aga siin“ – õpetaja tõstis joonlaua tahvlil miniatuursete
-sammaste juurde – „oli meil lai, aga madal juga.“
-b) „Mulle meeldib kohvi juua,“ – ta naeratas – „aga ka tee ei ole halb.“ „Me läheme hoopis poodi,“ –
-##### ta tõstis võidukalt üles poekoti – „et osta kõik, mis vaja.“
+a) "Sa oled" – Manfred jääb ammuli sui seisma – "mu vana tuttav?" "Tundub, et see on
+vägivallaähvardus" – Melville ulatas kirja talle – "sinu vastu." "Aga" – ja nüüd hakkas ta mõistma
+või arvas, et oskab mõistatada, kuhu naine tüürib – "me pole seni tõendeid leidnud." "Siin ühinesid
+kaks neist jõgedest toredaks järveks, aga siin" – õpetaja tõstis joonlaua tahvlil miniatuursete
+sammaste juurde – "oli meil lai, aga madal juga."
+b) "Mulle meeldib kohvi juua," – ta naeratas – "aga ka tee ei ole halb." "Me läheme hoopis poodi," –
+##### ta tõstis võidukalt üles poekoti – "et osta kõik, mis vaja."
 Koma jäetakse ära ka juhul, kui lause pärast kiilu enam ei jätku.
-„Sul tuleb see siia sisse panna“ – ta näitab näpuga kõige suuremale kastile enda ees. „Täna tuleb
-palav päev“ – otsekui oleks ta sellele järeldusele jõudnud kõigi akende vaatlemisest.
+"Sul tuleb see siia sisse panna" – ta näitab näpuga kõige suuremale kastile enda ees. "Täna tuleb
+palav päev" – otsekui oleks ta sellele järeldusele jõudnud kõigi akende vaatlemisest.
 Vaata ka
 
 ##### Tsitaat ja otsekõne
@@ -810,10 +810,10 @@ Emakeele Selts, 2011, lk 148–150.
 Mati Erelt, Tiiu Erelt, Kristiina Ross, Eesti keele käsiraamat. Uuendatud väljaanne. Tallinn: Eesti
 Keele Instituut, EKSA, 2020.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 569–570.
-Maire Raadik, Kuidas vormistada otsekõnet?  – Keelenõuanne soovitab 5. Koostanud ja
+Maire Raadik, Kuidas vormistada otsekõnet?  – Keelenõuanne soovitab 5. Koostanud ja
 toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2015, lk 221–225.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 246, 290.
@@ -823,7 +823,7 @@ Emakeele Selts, 2011, lk 149.
 [2] Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. Tallinn: Valgus, 1968,
 lk 290.
 [3] Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+##### Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 391.
 
@@ -833,135 +833,135 @@ _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 23. mai 2022. Algu
 Pealkirjad on kõige üldisemalt võttes teostel. Tekstis pannakse pealkirjad jutumärkidesse ja
 pealkirja esimene sõna kirjutatakse suure algustähega. On pealkirju, mida saabki tekstis kirjutada
 ainult jutumärkides (need on pealkirjad, mis ei sisalda endas teose liiki näitavat sõna, nt lugesin
-„Kevadet“ ~ jutustust „Kevade“), ja on pealkirju, mida saab rööpselt kirjutada ka ilma jutumärkideta ja
-väiketähega (need pealkirjad sisaldavad ise teose liiki näitavat sõna, nt ostsin „Inglise-eesti
-sõnaraamatu“ ~ inglise-eesti sõnaraamatu).
+"Kevadet" ~ jutustust "Kevade"), ja on pealkirju, mida saab rööpselt kirjutada ka ilma jutumärkideta ja
+väiketähega (need pealkirjad sisaldavad ise teose liiki näitavat sõna, nt ostsin "Inglise-eesti
+sõnaraamatu" ~ inglise-eesti sõnaraamatu).
 Kui pealkiri seisab eraldi real (nt raamatu kaanel või tiitellehel, artikli peal), jäetakse jutumärgid
 panemata. Pealkirjadest tuleb lahus hoida tavalised üldnimed, nt vaata tabelist, lähtuge tööjuhendist
-(mitte: vaata „Tabelist“, lähtuge „Tööjuhendist“).
+(mitte: vaata "Tabelist", lähtuge "Tööjuhendist").
 ##### Pealkiri on
-1) raamatutel, näidenditel, luuletustel, artiklitel, ettekannetel: romaanid „Piiririik“, „Rehepapp
-ehk November“, jutustus „Minu päevad Liinaga“, näidend „Külmetava kunstniku portree“, luuletus
-„Mu süda usub“, artikkel „Läänemere idaranniku reaktsioon lainekliima muutustele“, „Eesti
-entsüklopeedia“, „Saksa-eesti tehnikasõnaraamat“ (teisiti öeldes: saksa-eesti tehnikasõnaraamat);
+1) raamatutel, näidenditel, luuletustel, artiklitel, ettekannetel: romaanid "Piiririik", "Rehepapp
+ehk November", jutustus "Minu päevad Liinaga", näidend "Külmetava kunstniku portree", luuletus
+"Mu süda usub", artikkel "Läänemere idaranniku reaktsioon lainekliima muutustele", "Eesti
+entsüklopeedia", "Saksa-eesti tehnikasõnaraamat" (teisiti öeldes: saksa-eesti tehnikasõnaraamat);
 2) dokumentidel. Kui dokumendi pealkiri on lühike ja sisaldab sõna, mis viitab dokumendi liigile
 (seadus, määrus, otsus, käskkiri jne), kirjutatakse ta ilma jutumärkideta ja väikese tähega, nt
 karistusseadustik, isikut tõendavate dokumentide seadus, Eesti maaelu arengukava 2014–2020. Soovi
-korral võib siiski kirjutada ka jutumärkides ja esisuurtähega, nt „Karistusseadustik“, „Isikut
-tõendavate dokumentide seadus“ (ei sobi kirjutada esisuurtähega ja ilma jutumärkideta), „Eesti
+korral võib siiski kirjutada ka jutumärkides ja esisuurtähega, nt "Karistusseadustik", "Isikut
+tõendavate dokumentide seadus" (ei sobi kirjutada esisuurtähega ja ilma jutumärkideta), "Eesti
 
-maaelu arengukava 2014–2020“. Kui pealkiri on pikk või selles ei ole sõna, mis osutab dokumendi
-liigile, pannakse jutumärgid, nt Vabariigi Valitsuse 13.02.2014. a määrus nr 20 „Eesti kodaniku passi
-vormi, tehnilise kirjelduse ja passi kantavate andmete loetelu“;
-3) peatükkidel, punktidel: 2. peatüki „Maksunõuded ja -kohustused“ 3. jagu „Kolmanda isiku
-vastutus võõra maksukohustuse eest“, punkt 5 „Ohutusnõuded“;
-4) filmidel, saadetel: mängufilm „Seenelkäik“, dokumentaalfilm „Vaeste kirjanike maja“, joonisfilm
-„Lepatriinude jõulud“, reklaamklipp „Kustuta valgus“, saade „Rahvusvaheline muusikapäev.
-Muusikapreemiad 2016“;
-5) muusika- ja koreograafiateostel: ballett „Kratt“, rahvatantsud „Targa rehealune“ ja „Oige ja
-vasemba“, ooper „Reigi õpetaja“, muusikal „Hüljatud“, sümfoonia nr 9 „Sinfonia semplice“ („Lihtne
-sümfoonia“), laul „Seitsme tuule poole“;
-6) kujutava ja tarbekunsti teostel: maal „Jüri võitlus lohega“, graafiline leht „Põrgu“, karikatuur
-„Sitta kah“, skulptuur „Suudlevad tudengid“, vaip „Teerist“;
-7) fotodel, joonistel, diagrammidel, graafikutel, tabelitel: foto „Karge hommik“, diagramm
-„Majutatud sise- ja välisturistid 2004–2014“, tabel „Tarbijahinnaindeksi muutus kaubarühmade
-kaupa“. Tabeli juures paikneb pealkiri tabeli peal, kuid foto, joonise, diagrammi või graafiku pealkiri
+maaelu arengukava 2014–2020". Kui pealkiri on pikk või selles ei ole sõna, mis osutab dokumendi
+liigile, pannakse jutumärgid, nt Vabariigi Valitsuse 13.02.2014. a määrus nr 20 "Eesti kodaniku passi
+vormi, tehnilise kirjelduse ja passi kantavate andmete loetelu";
+3) peatükkidel, punktidel: 2. peatüki "Maksunõuded ja -kohustused" 3. jagu "Kolmanda isiku
+vastutus võõra maksukohustuse eest", punkt 5 "Ohutusnõuded";
+4) filmidel, saadetel: mängufilm "Seenelkäik", dokumentaalfilm "Vaeste kirjanike maja", joonisfilm
+"Lepatriinude jõulud", reklaamklipp "Kustuta valgus", saade "Rahvusvaheline muusikapäev.
+Muusikapreemiad 2016";
+5) muusika- ja koreograafiateostel: ballett "Kratt", rahvatantsud "Targa rehealune" ja "Oige ja
+vasemba", ooper "Reigi õpetaja", muusikal "Hüljatud", sümfoonia nr 9 "Sinfonia semplice" ("Lihtne
+sümfoonia"), laul "Seitsme tuule poole";
+6) kujutava ja tarbekunsti teostel: maal "Jüri võitlus lohega", graafiline leht "Põrgu", karikatuur
+"Sitta kah", skulptuur "Suudlevad tudengid", vaip "Teerist";
+7) fotodel, joonistel, diagrammidel, graafikutel, tabelitel: foto "Karge hommik", diagramm
+"Majutatud sise- ja välisturistid 2004–2014", tabel "Tarbijahinnaindeksi muutus kaubarühmade
+kaupa". Tabeli juures paikneb pealkiri tabeli peal, kuid foto, joonise, diagrammi või graafiku pealkiri
 paigutatakse selle alla, ses mõttes on viimastel allkiri;
-8) failidel: fail „Lähetuskulude aruanne“ (teisiti öeldes: lähetuskulude aruande fail);
-9) sarjadel, rubriikidel: raamatusarjad „Maailm ja mõnda“, „Seiklusjutte maalt ja merelt“, artiklisari
-„Muutuv keel“, kontserdisari „Müstilised kõlad“, filmisari „Kariibi mere piraadid“, telesarjad
-„Kättemaksukontor“, „Troonide mäng“, saatesarjad „Vikerhommik“, „Päevakaja“, „Aktuaalne
-kaamera“, „Seitsmesed uudised“, „Ringvaade“, rubriigid „Maailm täna“, „Küsimused ja vastused“
+8) failidel: fail "Lähetuskulude aruanne" (teisiti öeldes: lähetuskulude aruande fail);
+9) sarjadel, rubriikidel: raamatusarjad "Maailm ja mõnda", "Seiklusjutte maalt ja merelt", artiklisari
+"Muutuv keel", kontserdisari "Müstilised kõlad", filmisari "Kariibi mere piraadid", telesarjad
+"Kättemaksukontor", "Troonide mäng", saatesarjad "Vikerhommik", "Päevakaja", "Aktuaalne
+kaamera", "Seitsmesed uudised", "Ringvaade", rubriigid "Maailm täna", "Küsimused ja vastused"
 (teisiti öeldes: küsimuste ja vastuste rubriik);
-10) mängudel: lauamäng „Reis ümber maailma“, laulumängud „Me lähme rukist lõikama“ ja „Kes
-aias?“. Mõnel juhul saab kirjutada rööpselt tootenime reegli järgi, nt lauamäng „Alias“ ~ Alias või
-„Aliase“ ~ Aliase lauamäng, arvutimäng „Angry Birds“ ~ Angry Birds või „Angry Birdsi“ ~ Angry Birdsi
+10) mängudel: lauamäng "Reis ümber maailma", laulumängud "Me lähme rukist lõikama" ja "Kes
+aias?". Mõnel juhul saab kirjutada rööpselt tootenime reegli järgi, nt lauamäng "Alias" ~ Alias või
+"Aliase" ~ Aliase lauamäng, arvutimäng "Angry Birds" ~ Angry Birds või "Angry Birdsi" ~ Angry Birdsi
 arvutimäng. Osal mängudel on kirjeldavad nimetused, mida sobib kirjutada väiketähega, nt
 rahvastepall, pandilunastamine.
 ##### Lisaks võib pealkiri olla
 1) üritustel. Üritustel on enamasti nimetused, mida kirjutatakse väiketähega, nt maijooks,
 haridusjuhtide aastakonverents. Selle kõrval võib üritustel olla ka nimesid, mida kirjutatakse suure
 tähega, nt Pimedate Ööde filmifestival, infomess Teeviit ~ Teeviida infomess, ja pealkirju, mida
-kirjutatakse jutumärkides, nt näitus „Mood ja külm sõda“, seminar „Mida Juhan loob, seda Juku
-kopeerib“, talgupäev „Teeme ära“, haridusprogramm „Noored kooli“ (vrd sihtasutus Noored Kooli, mida
+kirjutatakse jutumärkides, nt näitus "Mood ja külm sõda", seminar "Mida Juhan loob, seda Juku
+kopeerib", talgupäev "Teeme ära", haridusprogramm "Noored kooli" (vrd sihtasutus Noored Kooli, mida
 tuleb kirjutada asutusenime reegli järgi);
 2) autasudel, aunimetustel, stipendiumidel. Neil on enamasti nimetused, mida kirjutatakse
 väiketähega, nt elupäästja II klassi medal, kodanikupäeva aumärk, aasta õpetaja aunimetus, noore
 õpetlase stipendium. Osal on nimed, mida kirjutatakse suure tähega, nt Vabadusrist, Maarjamaa Risti
-teenetemärk, tõlkijastipendium Traducta, ja mõnel ka pealkiri, nt stipendium „Ela ja sära“,
+teenetemärk, tõlkijastipendium Traducta, ja mõnel ka pealkiri, nt stipendium "Ela ja sära",
 
-endisaegsed medalid „Uppujate päästmise eest“ ja „Eeskujuliku töö eest“ (teisiti öeldes: uppujate
+endisaegsed medalid "Uppujate päästmise eest" ja "Eeskujuliku töö eest" (teisiti öeldes: uppujate
 päästmise medal, eeskujuliku töö medal);
 3) taimesortidel. Taimede sordinimed kirjutatakse erialatekstides ülakomade vahele, nt ’Valge
 klaarõun’, ’Liivi kuldrenett’, mitteerialases tarvituses (ilu- ja ajakirjanduses) asendatakse ülakomad
-jutumärkidega ehk kirjutatakse nagu pealkirja, nt „Valge klaarõun“, „Liivi kuldrenett“.
+jutumärkidega ehk kirjutatakse nagu pealkirja, nt "Valge klaarõun", "Liivi kuldrenett".
 ##### Pealkirja ei ole
 1) ajalehtedel, ajakirjadel. Neil on nimed, mida kirjutatakse ilma jutumärkideta ja iga sõna (v.a
 sidesõna) suure tähega: Postimees, Virumaa Teataja, Targu Talita, Keel ja Kirjandus;
 2) toodetel. Harilikult on toodetel nimed, nt šokolaad Anneke ~ Annekese šokolaad, viin Viru Valge ~
 Viru Valge viin, Kodukandi leib, Moskva täissuitsuvorst, juust Atleet, auto Honda CR-V, tugitool Trompet.
-Selle kõrval võib ette tulla ka üksikuid pealkirjalaadseid nimetusi, nt kokteil „Põlvist nõrgaks“,
-kompvekikarp „Tuhat tänu“. Neid võib siiski kirjutada ka tootenimede üldreegli järgi suure tähega:
+Selle kõrval võib ette tulla ka üksikuid pealkirjalaadseid nimetusi, nt kokteil "Põlvist nõrgaks",
+kompvekikarp "Tuhat tänu". Neid võib siiski kirjutada ka tootenimede üldreegli järgi suure tähega:
 kokteil Põlvist Nõrgaks, kompvekikarp Tuhat Tänu.
 ##### Pealkirja käänamine
 Kui pealkirja asend tekstis seda nõuab, tuleb pealkirja käänata, nt Ergutuspreemia anti Urmas
-Lennukile „Kadunud kingapoe“ eest (mitte: Ergutuspreemia anti .. „Kadunud kingapood“ eest). Kui
+Lennukile "Kadunud kingapoe" eest (mitte: Ergutuspreemia anti .. "Kadunud kingapood" eest). Kui
 pealkirjas on rinnastava sidesõna ja, ning, või vm abil ühendatud nimetavas käändes käändsõnad,
-tuleb käänata kõiki sellise rindühendi liikmeid, nt Lugesin Andrus Kiviräha „Kakat ja kevadet“ (mitte:
-Lugesin .. „Kaka ja kevadet“).
+tuleb käänata kõiki sellise rindühendi liikmeid, nt Lugesin Andrus Kiviräha "Kakat ja kevadet" (mitte:
+Lugesin .. "Kaka ja kevadet").
 Kui pealkiri on lausekujuline või lõpeb muuga kui nimetavas käändes käändsõnaga, tuleb pealkirja
 ette panna selle liiki näitav sõna (eeslisand) ja käänata seda, nt Kas mäletate draamateatri lavastust
-„Ära ole pärdik“? (mitte: Kas mäletate draamateatri „Ära ole pärdikut“?); Nädalavahetus kulges
-saadete „Keskpäevatund“ ja „Olukorrast riigis“ rütmis (mitte: Nädalavahetus kulges „Keskpäevatunni“
-ja „Olukorrast riigis“ rütmis).
+"Ära ole pärdik"? (mitte: Kas mäletate draamateatri "Ära ole pärdikut"?); Nädalavahetus kulges
+saadete "Keskpäevatund" ja "Olukorrast riigis" rütmis (mitte: Nädalavahetus kulges "Keskpäevatunni"
+ja "Olukorrast riigis" rütmis).
 ##### Punkt pealkirjas
 Pealkirja lõppu ei panda punkti. Lõpupunkt jääb ära ka siis, kui pealkiri koosneb mitmest lausest:
-punkt pannakse lausete vahele, kuid mitte viimase lause lõppu. Nt ettekanne „Setode päritolust.
-Senised seisukohad ja edasised probleemid“. Sama kehtib mis tahes muu teksti kohta, mis paikneb
+punkt pannakse lausete vahele, kuid mitte viimase lause lõppu. Nt ettekanne "Setode päritolust.
+Senised seisukohad ja edasised probleemid". Sama kehtib mis tahes muu teksti kohta, mis paikneb
 üksi või eraldi real. Punkt eraldab lauseid eeskätt jooksvas tekstis.
 ##### Kaksikpealkiri
 Kaksikpealkirjad koosnevad kahest pealkirjast, mida ühendab sõna ehk.
 ##### Selliseid pealkirju on kombeks kirjutada jutumärke kordamata, nt Andrus Kiviräha romaan
-„Rehepapp ehk November“ (mitte „Rehepapp“ ehk „November“), Juhan Smuuli näidend „Polkovniku
-lesk ehk Arstid ei tea midagi“. Suur algustäht ehk-sõna järel osutab, et autor on käsitanud pealkirja
+"Rehepapp ehk November" (mitte "Rehepapp" ehk "November"), Juhan Smuuli näidend "Polkovniku
+lesk ehk Arstid ei tea midagi". Suur algustäht ehk-sõna järel osutab, et autor on käsitanud pealkirja
 
 nimelt kaksikpealkirjana, mitte lihtsalt kahe rinnastatud fraasina. Viimasel juhul on ehk-sõna järel
-väike algustäht, nt „Nõuandeid jõulutähe ehk kauni piimalille kasvatamiseks kodus“.
+väike algustäht, nt "Nõuandeid jõulutähe ehk kauni piimalille kasvatamiseks kodus".
 Kui teos on avaldatud alguses ühe, seejärel teise pealkirja all, tuleb kumbki pealkiri vormistada eraldi
-jutumärkides, nt Karl Ristikivi Tallinna triloogiasse kuuluv romaan „Õige mehe koda“ ehk „Võõras
-majas“ – esimene on teose praegune pealkiri, teine 1940. a ilmunud esmatrüki oma.
+jutumärkides, nt Karl Ristikivi Tallinna triloogiasse kuuluv romaan "Õige mehe koda" ehk "Võõras
+majas" – esimene on teose praegune pealkiri, teine 1940. a ilmunud esmatrüki oma.
 ##### Võõrkeelne pealkiri
-Eesti tekstis käivad võõrkeelsed pealkirjad jutumärkides ja püstkirjas[1], nt romaan „The Three-Body
-Problem“, uudis „Adele breaks NZ record with new album“, telesari „Das letzte Wort“, laul „Et si tu
-n’existais pas“, medal „Mente et manu“. Nii oma- kui ka võõrkeelsed pealkirjad jäävad ka siis
-jutumärkidesse, kui nad on vormistatud sulgudes, nt Dino Buzzati „Tatarlaste kõrb“ („Il deserto dei
-Tartari“), Charles de Montesquieu „De l’esprit des lois“ („Seaduste vaimust“). Ilma jutumärkideta
+Eesti tekstis käivad võõrkeelsed pealkirjad jutumärkides ja püstkirjas[1], nt romaan "The Three-Body
+Problem", uudis "Adele breaks NZ record with new album", telesari "Das letzte Wort", laul "Et si tu
+n’existais pas", medal "Mente et manu". Nii oma- kui ka võõrkeelsed pealkirjad jäävad ka siis
+jutumärkidesse, kui nad on vormistatud sulgudes, nt Dino Buzzati "Tatarlaste kõrb" ("Il deserto dei
+Tartari"), Charles de Montesquieu "De l’esprit des lois" ("Seaduste vaimust"). Ilma jutumärkideta
 kursiivkiri ei ole eesti tekstis pealkirjade eristamisel tavaks, seda kasutavad siiski
 entsüklopeediad.
 Tähele tuleb panna eri keelte algustähetavasid. Saksa keeles kirjutatakse suure tähega kõik
-nimisõnad ning see vormistus tuleb saksakeelsetel pealkirjadel säilitada ka eesti tekstis, nt „Im
-Westen nichts Neues“, „Zeit zu leben und Zeit zu sterben“. Inglise keeles on pealkirjade vormistamisel
+nimisõnad ning see vormistus tuleb saksakeelsetel pealkirjadel säilitada ka eesti tekstis, nt "Im
+Westen nichts Neues", "Zeit zu leben und Zeit zu sterben". Inglise keeles on pealkirjade vormistamisel
 kaks põhimalli: sentence case, kus suure tähega kirjutatakse üksnes pealkirja esimene sõna, ja title
 case, kus suure tähega on kõik sõnad, välja arvatud artiklid, side- ja eessõnad. Briti tavas kasutatakse
-kirjutiste pealkirjades esisuurtähte (nt „Language change and digital media: A review of conceptions
-and evidence“), teoste pealkirjades nii esisuurtähte kui ka läbivat suurtähte („Tense and aspect in the
-languages of Europe“ ~ „Tense and Aspect in the Languages of Europe“). USA tavas võidakse nii
+kirjutiste pealkirjades esisuurtähte (nt "Language change and digital media: A review of conceptions
+and evidence"), teoste pealkirjades nii esisuurtähte kui ka läbivat suurtähte ("Tense and aspect in the
+languages of Europe" ~ "Tense and Aspect in the Languages of Europe"). USA tavas võidakse nii
 kirjutiste kui ka teoste pealkirju kirjutada läbiva suurtähega. Eesti tekstis võib ingliskeelsetes
 pealkirjades säilitada inglise algustähetava (nt järgivad Keel ja Kirjandus ning Emakeele Seltsi
 aastaraamat Briti tava, kirjutades artiklipealkirjad esisuurtähega, teosepealkirjad läbiva suurtähega)
-ja võib ka vormistada pealkirjad ühtlaselt kas eesti tava järgi esisuurtähega (nt „The three-body
-problem“, „The worst person in the world“, „Walking on air“) või eriti USA inglise keelele omase läbiva
-suurtähega („The Three-Body Problem“, „The Worst Person in the World“, „Walking on Air“).
+ja võib ka vormistada pealkirjad ühtlaselt kas eesti tava järgi esisuurtähega (nt "The three-body
+problem", "The worst person in the world", "Walking on air") või eriti USA inglise keelele omase läbiva
+suurtähega ("The Three-Body Problem", "The Worst Person in the World", "Walking on Air").
 Võõrkeelsed sõnad ja väljendid tõstetakse eesti tekstis harilikult esile kursiivkirjaga. Pealkirjas
 asendavad kursiivi jutumärgid, seetõttu ei pandagi jutumärkides olevat võõrkeelset pealkirja enam
 kursiivi ehk ei rakendata topeltesiletõstu. Pealkirja käänamisel on tavaks märkida võõr- ja eesti
-õigekirja piiri ülakomaga[2]: meenutab George Gershwini „Rhapsody in Blue’d“; osales „America’s
-Next Top Model’i“ saates.
+õigekirja piiri ülakomaga[2]: meenutab George Gershwini "Rhapsody in Blue’d"; osales "America’s
+Next Top Model’i" saates.
 ##### Kirjandus
-Argo Mund, Ettevaatust! Pealkiri!  – Keelenõuanne soovitab 3. Koostanud ja toimetanud Maire
+Argo Mund, Ettevaatust! Pealkiri!  – Keelenõuanne soovitab 3. Koostanud ja toimetanud Maire
 Raadik. Tallinn: Eesti Keele Sihtasutus, 2004, lk 105–109.
-Argo Mund, Kuidas kirjutada kaksikpealkirju.  EKI keelenõuanne 12.01.2018.
-Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
+Argo Mund, Kuidas kirjutada kaksikpealkirju.  EKI keelenõuanne 12.01.2018.
+Maire Raadik, Väikesed tarbetekstid. Käsiraamat.  2., täiendatud trükk. Eesti Keele Instituut.
 Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
 
 ##### Märkused
@@ -970,7 +970,7 @@ Tallinn: Eesti Keele Sihtasutus, 2014, lk 41–44.
 harjutusülesannetega ja nende võtmega. Koolidele ja iseõppimiseks. Tartu: Istandik, 1923, lk 42;
 Ester Kindlam, Meie igapäevane keel. Tema hoolet ja seadet. Tallinn: Valgus, 1976, lk 156–159;
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael, Silvi
-Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
+Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri.  Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 420.
 

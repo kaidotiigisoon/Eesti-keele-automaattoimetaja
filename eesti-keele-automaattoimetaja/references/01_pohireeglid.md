@@ -8,7 +8,9 @@ Põhireeglitest jäävad välja spetsiifilisemad juhised ja näpunäited, mida v
 
 Põhireeglid lähtuvad kehtivast õigekirjatavast, reeglite esitust ja sõnastust on üksikjuhtudel täpsustatud ja lihtsustatud.
 
-„Eesti keele õigekirja põhireeglid“ sobivad aluseks, millest lähtuda koolis õigekirja õpetamisel.
+"Eesti keele õigekirja põhireeglid" sobivad aluseks, millest lähtuda koolis õigekirja õpetamisel.
+
+**Vormistusmärkus:** jutumärkide kuju on kohandatud AiEon.ee vormistusnõudele. Reeglite sisu ja numeratsioon on säilitatud, välja arvatud dokumenteeritud keeleparandused.
 
 ## Üldreeglid
 
@@ -232,11 +234,11 @@ Tava kohaselt kirjutatakse kohanimedes ja mõnes muus nimega objektide rühmas o
 
 **Märkus 3.** Nimele tüüpilist suurt algustähte on kasutatud ka ülimussuurtähena ehk austuse märkimiseks, nt Tema Majesteet, Tema Pühadus. Sellise algustähe kasutamise juhtumeid ei reeglistata.
 
-**Sõnaseletus.** Nimi on keelend, mille peamised tunnused on järgmised: 1) nimi on kinnistatud objektile nime panekuga; 2) nime eesmärk on eristada üht objekti teiste samasuguste hulgast; 3) nimi on tinglik silt, mille keeleline sisu ei tarvitse tuleneda tema aluseks olevate sõnade tähendusest (enamasti nimi „ei tähenda seda, mida tähendab“); 4) nimega võivad kaasneda eriõigused (seaduse kaitse).
+**Sõnaseletus.** Nimi on keelend, mille peamised tunnused on järgmised: 1) nimi on kinnistatud objektile nime panekuga; 2) nime eesmärk on eristada üht objekti teiste samasuguste hulgast; 3) nimi on tinglik silt, mille keeleline sisu ei tarvitse tuleneda tema aluseks olevate sõnade tähendusest (enamasti nimi "ei tähenda seda, mida tähendab"); 4) nimega võivad kaasneda eriõigused (seaduse kaitse).
 
 ### REEGEL 24. Pealkirjareegel
 
-Pealkiri kirjutatakse jutumärkides ja esimene sõna suure algustähega, nt romaan „Tõde ja õigus“, joonisfilm „Lepatriinude jõulud“, saatesari „Aktuaalne kaamera“, laul „Seitsme tuule poole“, nupp „Lisa ostukorvi“.
+Pealkiri kirjutatakse jutumärkides ja esimene sõna suure algustähega, nt romaan "Tõde ja õigus", joonisfilm "Lepatriinude jõulud", saatesari "Aktuaalne kaamera", laul "Seitsme tuule poole", nupp "Lisa ostukorvi".
 
 **Sõnaseletus.** Pealkiri on sõna, fraas või lause, millega viidatakse kindlale objektile. Kui nimetus võib korraga viidata mitmele analoogilisele objektile, siis pealkirja ülesanne on sarnaselt nimega viidata ühele kindlale objektile.
 
@@ -304,7 +306,7 @@ Liittegusõnade osad kirjutatakse kõigis vormides kokku, nt alahindama, alahind
 
 **Sõnaseletus.** Liittegusõnad on mingi sõna või sõnatüve ja tegusõna püsiühendid, mida ei saa lahutada osade ümberpaigutamise ega muude sõnade vaheleasetamise teel, nt hädamaanduma, kooskõlastama, umbusaldama.
 
-### REEGEL 31. Kesksõnalise järelosaga omadussõnad kokkukirjutamise reegel
+### REEGEL 31. Kesksõnalise järelosaga omadussõnade kokkukirjutamise reegel
 
 Kui kesksõnalise järelosaga ühend talitleb omaette tähendusega omadussõnana, moodustab ta liitsõna ehk kirjutatakse kokku, nt paljutõotav (algus), ennastsalgav (töö), teretulnud (külaline).
 
@@ -366,9 +368,9 @@ Kirjavahemärkide reeglid on jaotatud kaheks: lause ja sõna kirjavahemärkide r
 
 #### REEGEL 37. Punkti reegel
 
-Punkt pannakse väitlause ja kaudse küsilause lõppu, nt Metsa tagant tõusis täiskuu. Mari ütles: „Mul on igav.“ Jüri küsis, kuhu ma reisida tahan.
+Punkt pannakse väitlause ja kaudse küsilause lõppu, nt Metsa tagant tõusis täiskuu. Mari ütles: "Mul on igav." Jüri küsis, kuhu ma reisida tahan.
 
-**Märkus.** Otsekõne punkt asendub komaga, kui lause pärast otsekõnet jätkub, nt „Mul on igav,“ ütles Mari. Tiina ütles: „Varsti läheb viimane buss,“ ja hakkas mantlit selga panema.
+**Märkus.** Otsekõne punkt asendub komaga, kui lause pärast otsekõnet jätkub, nt "Mul on igav," ütles Mari. Tiina ütles: "Varsti läheb viimane buss," ja hakkas mantlit selga panema.
 
 **Sõnaseletus 1.** Väitlause on jutustav lause.
 
@@ -376,9 +378,9 @@ Punkt pannakse väitlause ja kaudse küsilause lõppu, nt Metsa tagant tõusis t
 
 #### REEGEL 38. Punkti ärajätmise reegel
 
-Punkt jäetakse ära lause sees oleva tsitaadi lõpust jutumärgi eest, nt Konverentsi motoks oli Ain Kaalepi ütlus „Sõnal on musttuhat palet“, ja lause lõppu pandud mõttepunktide kõrvalt, nt Ei, seda ma ei tahtnud ütelda, aga ...
+Punkt jäetakse ära lause sees oleva tsitaadi lõpust jutumärgi eest, nt Konverentsi motoks oli Ain Kaalepi ütlus "Sõnal on musttuhat palet", ja lause lõppu pandud mõttepunktide kõrvalt, nt Ei, seda ma ei tahtnud ütelda, aga ...
 
-**Märkus 1.** Kui ühe otsekõnelause sees on teine otsekõne, jäetakse ära emma-kumma otsekõnelause punkt, nt Lapsed seletasid: „Õpetaja ütles: „Ega hinne pole sokk, mida saab parandada.““ ~ Lapsed seletasid: „Õpetaja ütles: „Ega hinne pole sokk, mida saab parandada“.“ Hüüu- ega küsimärki ära ei jäeta, nt „Kas sa ikka ütlesid: „Tõuse üles, söö vanakuri ära!“?“
+**Märkus 1.** Kui ühe otsekõnelause sees on teine otsekõne, jäetakse ära emma-kumma otsekõnelause punkt, nt Lapsed seletasid: "Õpetaja ütles: "Ega hinne pole sokk, mida saab parandada."" ~ Lapsed seletasid: "Õpetaja ütles: "Ega hinne pole sokk, mida saab parandada"." Hüüu- ega küsimärki ära ei jäeta, nt "Kas sa ikka ütlesid: "Tõuse üles, söö vanakuri ära!"?"
 
 **Märkus 2.** Punkti ei jäeta ära, kui lause lõpus on e-posti või veebilehe aadress, nt Saatke kiri aadressil eki@eki.ee. Otsige üles leht sonaveeb.ee.
 
@@ -386,7 +388,7 @@ Punkt jäetakse ära lause sees oleva tsitaadi lõpust jutumärgi eest, nt Konve
 
 #### REEGEL 39. Küsimärgi reegel
 
-Küsimärk pannakse küsilause lõppu, nt Mis kell on? Kas sa tead, kui palju see kõik maksma läheb? „Kes seal on?“ küsis isa.
+Küsimärk pannakse küsilause lõppu, nt Mis kell on? Kas sa tead, kui palju see kõik maksma läheb? "Kes seal on?" küsis isa.
 
 **Märkus.** Kaudse küsilause kohta vt reegel 37 (punkti reegel).
 
@@ -432,7 +434,7 @@ Kõrvallause eraldatakse pealausest komaga, nt Teen seda, mida minult oodatakse.
 
 **Märkus 2.** Kõrvallause koma säilib ka selliste sidesõnade puhul, mille ette tavaliselt koma ei panda, nagu ja, ning, ega, ehk, või, nii kui ka, nt Märkasin, et leib on otsas, ja läksin poodi.
 
-**Märkus 3.** Kõrvallause koma reegli järgi eraldatakse ka otsekõne, mille järel või vahel paikneb saatelause, nt „Mul on igav,“ ütles tüdruk. „Oota,“ hüüdis poiss, „ma tulen ka!“
+**Märkus 3.** Kõrvallause koma reegli järgi eraldatakse ka otsekõne, mille järel või vahel paikneb saatelause, nt "Mul on igav," ütles tüdruk. "Oota," hüüdis poiss, "ma tulen ka!"
 
 **Sõnaseletus 1.** Pealause on liitlause osalause, mida täpsustab kõrvallause ning mis saab esineda iseseisva lausena, nt osa Ma ei tea lauses Ma ei tea, kas ma täna viitsin.
 
@@ -492,19 +494,19 @@ Samaväärsete määruste vahele pannakse koma, nt reedel, 3. märtsil (reede = 
 
 #### REEGEL 51. Otsekõne jutumärkide reegel
 
-Otsekõne pannakse jutumärkidesse, nt Ema noogutas: „Oleme kokku leppinud.“ „Ah soo,“ imestas Jüri viisakalt, „ja kuidas siis välja tuli?“
+Otsekõne pannakse jutumärkidesse, nt Ema noogutas: "Oleme kokku leppinud." "Ah soo," imestas Jüri viisakalt, "ja kuidas siis välja tuli?"
 
-**Märkus 1.** Jutumärkidesse pannakse ka tsitaadid, nt Konverentsi motoks oli Ain Kaalepi ütlus „Sõnal on musttuhat palet“. Tsitaatide puhul võib jutumärkide asemel kasutada ka kaldkirja.
+**Märkus 1.** Jutumärkidesse pannakse ka tsitaadid, nt Konverentsi motoks oli Ain Kaalepi ütlus "Sõnal on musttuhat palet". Tsitaatide puhul võib jutumärkide asemel kasutada ka kaldkirja.
 
-**Märkus 2.** Ühtede jutumärkide sees võivad olla ka teised, nt Kui vaenelaps jutu oli lõpetanud, võttis vanamees kotist rätikuräbala, andis lapsele ja ütles: „Seo õhtul magama heites see rätik oma pea ümber ja ohka südame põhjast: „Magus unenäoke, kanna mind sinna, kust käsikivi leian, mis ise jahvatab, et minu nõdra abi pikemalt tarvis ei oleks!““
+**Märkus 2.** Ühtede jutumärkide sees võivad olla ka teised, nt Kui vaenelaps jutu oli lõpetanud, võttis vanamees kotist rätikuräbala, andis lapsele ja ütles: "Seo õhtul magama heites see rätik oma pea ümber ja ohka südame põhjast: "Magus unenäoke, kanna mind sinna, kust käsikivi leian, mis ise jahvatab, et minu nõdra abi pikemalt tarvis ei oleks!""
 
 #### REEGEL 52. Kooloni reegel
 
-Koolon pannakse koondlauses loetelule eelneva kokkuvõtva sõna järele, nt Leivategemisel loevad väga paljud tegurid: ilm, õhuniiskus, tuuletõmbus, rindlauses seletava või täpsustava osalause ette, nt Küsitlus on anonüümne: vastuseid kasutatakse vaid üldistatult, ja saatelausele järgneva otsekõne ette, nt Läksin vanemate juurde ja teatasin: „Kuulge, ma sooviksin endale uut telefoni!“
+Koolon pannakse koondlauses loetelule eelneva kokkuvõtva sõna järele, nt Leivategemisel loevad väga paljud tegurid: ilm, õhuniiskus, tuuletõmbus, rindlauses seletava või täpsustava osalause ette, nt Küsitlus on anonüümne: vastuseid kasutatakse vaid üldistatult, ja saatelausele järgneva otsekõne ette, nt Läksin vanemate juurde ja teatasin: "Kuulge, ma sooviksin endale uut telefoni!"
 
 **Märkus 1.** Rindlause seletava või täpsustava osalause ees võib kooloni asemel kasutada ka mõttekriipsu, nt Õues ootas lapsi ebameeldiv üllatus – nädalavahetusel oli keegi mänguväljaku prügi täis pildunud.
 
-**Märkus 2.** Erinevalt otsekõnest ei panda tsitaadi ette koolonit, nt Piinlik oli tuttavaid kohata ning vastata küsimusele „Mida sa teed?“ lausega „Mitte midagi“.
+**Märkus 2.** Erinevalt otsekõnest ei panda tsitaadi ette koolonit, nt Piinlik oli tuttavaid kohata ning vastata küsimusele "Mida sa teed?" lausega "Mitte midagi".
 
 #### REEGEL 53. Ühepoolse mõttekriipsu reegel
 
@@ -528,7 +530,7 @@ Mõttepunkte kasutatakse lause- ja sõnakatkestuse tähistamiseks, nt Kui praegu
 
 **Märkus 1.** Lausekatkestust võib mõttepunktide asemel tähistada ka mõttekriipsuga, nt Kui kõik need talud taastatakse, siis algab veel selline külaelu, et –
 
-**Märkus 2.** Mõttepunktide järele ei panda koma ega punkti, nt Uskumatu ... et ma tegin seda. Kuule ... ega meil pole just suurt nuriseda olnud ... „Te ei kavatse ometi ...“ ei suutnud mees seegi kord oma lauset lõpetada.
+**Märkus 2.** Mõttepunktide järele ei panda koma ega punkti, nt Uskumatu ... et ma tegin seda. Kuule ... ega meil pole just suurt nuriseda olnud ... "Te ei kavatse ometi ..." ei suutnud mees seegi kord oma lauset lõpetada.
 
 ### Sõna kirjavahemärkide reeglid
 

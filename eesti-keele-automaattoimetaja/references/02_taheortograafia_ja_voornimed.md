@@ -3,7 +3,7 @@
 See fail sisaldab laiendatud normatiivset materjali täheortograafia, võõrnimede, võõrsõnade, tsitaatsõnade ja õigekirja aluste kohta.
 
 **Seotud põhireeglid:** reeglid 1–21 (vt faili `01_pohireeglid.md`).
-**Märkus:** kirjeldav artikkel „Täheortograafia: normingud ja tegelik kasutus“ on tõstetud faili `08_norming_vs_tegelik_kasutus.md`.
+**Märkus:** kirjeldav artikkel "Täheortograafia: normingud ja tegelik kasutus" on tõstetud faili `08_norming_vs_tegelik_kasutus.md`.
 
 ## Ümberkirjutus
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 9. mai 2022. Algusleht PDF-is: 360._
@@ -57,16 +57,16 @@ transkriptsioonitabelid, näiteks armeenia, gruusia, kasahhi, kirgiisi, tadžiki
 kirjutamiseks. Kuigi vene nimede puhul on olemas ÜRO konverentsi soovitus (1987. aasta Montréali
 süsteem), kasutatakse Eestis ametlikus asjaajamises juurdunud traditsioonil põhinevat vene-eesti
 transkriptsiooni. Eesti tabelid on kehtestanud varem vabariiklik õigekeelsuskomisjon (VÕK), praegu
-otsustab neid Emakeele Seltsi keeletoimkond . Ülevaate Eestis kasutatavatest süsteemidest saab
-Eesti Keele Instituudi kohanimeandmete avalehelt . Rahvusvaheliste süsteemide kohta leiab
-andmeid kohanimeandmebaasi (KNAB) vastavalt lehelt . (Seal tuleb tähele panna, et esitatud on ka
+otsustab neid Emakeele Seltsi keeletoimkond . Ülevaate Eestis kasutatavatest süsteemidest saab
+Eesti Keele Instituudi kohanimeandmete avalehelt . Rahvusvaheliste süsteemide kohta leiab
+andmeid kohanimeandmebaasi (KNAB) vastavalt lehelt . (Seal tuleb tähele panna, et esitatud on ka
 transliteratsioone ja KNABi oma süsteeme, mida nimede edasiandmiseks tavaliselt ei kasutata.)
-Isikudokumentides kasutatav nimekirjutus võib erineda Eestis soovitatavast , sest iga riik otsustab
+Isikudokumentides kasutatav nimekirjutus võib erineda Eestis soovitatavast , sest iga riik otsustab
 oma kodanike nimede kirjapildi dokumentides ise. Teiste riikide kodanike nimesid kasutatakse Eesti
 ametlikes dokumentides (näiteks elamisloal) ja registrites sel kujul, nagu need esitab vastav riik.
 Mõnel juhul võib isik taotleda oma nime kirjutamist nime keelelise päritolu mõttes lähteriigis kehtiva
 tabeli kohaselt. Siseminister on 2016. aastal kinnitanud juhised Armeenias, Ukrainas, Valgevenes ja
-Venemaal kehtivate tabelite rakendamise kohta  (vt vastavalt lisa 1–4). Mitteametlikus kontekstis
+Venemaal kehtivate tabelite rakendamise kohta  (vt vastavalt lisa 1–4). Mitteametlikus kontekstis
 (näiteks ajalehetekstides) võib ka neil juhtudel siiski rakendada Eestis kehtivaid tabeleid (nagu
 tavaliselt tehakse välisriigist näiteks kontserdiks sissesõitnud artistide puhul).
 ##### Soovitused keelte kaupa
@@ -78,7 +78,7 @@ transkriptsioonis. Araabia isikunimesid transkribeeritakse üldiselt sel kujul, 
 maailmas kõige rohkem levinud on.
 
 Armeenia nimesid kirjutatakse VÕKi 1975. aasta armeenia-eesti tabeli kohaselt. Armeenia nimega
-kodanikud võivad taotleda ka Armeenias kehtiva tabeli  rakendamist.
+kodanikud võivad taotleda ka Armeenias kehtiva tabeli  rakendamist.
 Bulgaaria nimesid kirjutatakse ÜRO 2012. aastal soovitatud bulgaaria-ladina tabeli kohaselt.
 Emakeele Seltsi keeletoimkond möönab ka varasema, 1977. aasta süsteemi kasutamist, ent ühes
 tekstis tuleks läbivalt kasutada vaid üht süsteemi.
@@ -90,7 +90,7 @@ rakendatakse kohandustega ka Hiina mongoli, tiibeti ja uiguuri nimede kirjutamis
 India ja Pakistani nimesid kirjutatakse tavaliselt inglispärases transkriptsioonis. Nn Hunteri
 süsteemis märgitakse kohanimede puhul täishääliku pikkust kriipsuga, muidu ei erine see inglise
 transkriptsioonist.
-##### Jaapani nimesid kirjutatakse Hepburni parandatud süsteemis , mida ei ole küll ÜROs heaks
+##### Jaapani nimesid kirjutatakse Hepburni parandatud süsteemis , mida ei ole küll ÜROs heaks
 kiidetud, ent seda kasutatakse maailmas üldiselt.
 Kasahhi nimesid kirjutatakse VÕKi 1978. aasta kasahhi-eesti tabeli kohaselt.
 Khmeeri nimesid kirjutatakse ÜRO 1972. aasta süsteemi kohaselt.
@@ -105,7 +105,7 @@ lihtne piiritleda, ent tänapäeva Kreeka kohanimed kirjutatakse harilikult uusk
 mõned traditsioonilised erandid (nt Chalkidike, Delos, Lesbos, Peloponnesos, Rhodos). Paremaks
 eristuseks soovitatakse uuskreeka nimesid transkribeerida koos rõhumärgiga (eespool toodud näited
 oleksid uuskreekapäraselt Chalkidikí, Dílos, Lésvos, Pelopónnisos, Ródos).
-Pärsia nimesid kirjutatakse ÜRO 1967. aasta süsteemi  kohaselt. Mööndav on kasutada ka ÜRO
+Pärsia nimesid kirjutatakse ÜRO 1967. aasta süsteemi  kohaselt. Mööndav on kasutada ka ÜRO
 2012. aasta süsteemi, ent see ei ole maailmas veel palju levinud.
 Serbia nimesid kirjutatakse ÜRO 1977. aasta soovituse kohaselt, mille aluseks on horvaadi ladina
 tähestik.
@@ -114,17 +114,17 @@ Tai nimesid kirjutatakse ÜRO 2002. aasta süsteemi kohaselt.
 Ukraina nimesid kirjutatakse VÕKi 1975. aasta ukraina-eesti tabeli kohaselt, mida Emakeele Seltsi
 keeletoimkond on muutnud 2009. ja 2022. aastal. Ukraina nimega kodanikud võivad taotleda ka
 
-Ukrainas kehtiva tabeli  ehk ukraina omaladina rakendamist.
+Ukrainas kehtiva tabeli  ehk ukraina omaladina rakendamist.
 Valgevene nimesid kirjutatakse ÜRO 2012. a süsteemi kohaselt. Valgevene nimega kodanikud võivad
-taotleda ka Valgevenes kehtiva tabeli  rakendamist.
+taotleda ka Valgevenes kehtiva tabeli  rakendamist.
 Vene nimesid kirjutatakse vene-eesti tabeli kohaselt. Tabeli kinnitas Eesti Kirjanduse Seltsi
 keeletoimkond 1926. aastal ja seda on hiljem korduvalt parandatud, viimati 2005. Vene nimesid võib
 latiniseerida ka rahvusvahelise soovituse põhjal, mille kiitis 1987. aastal heaks ÜRO
 kohanimekorralduskonverents. See süsteem sobib eeskätt täpsust nõudvatel juhtudel, nt
-bibliograafias. Vene nimega kodanikud võivad taotleda ka Venemaal kehtiva tabeli  rakendamist.
+bibliograafias. Vene nimega kodanikud võivad taotleda ka Venemaal kehtiva tabeli  rakendamist.
 Eespool nimetamata keelte puhul saaks järgida rahvusvaheliselt levinuimat kirjutusviisi (Etioopia,
 Laos, Myanmar ehk Birma) või kohapealset ametlikku süsteemi (Bhutan, Maldiivid). Vt ka ÜRO
-kohanimeekspertide rühma latinisatsioonisüsteemide töörühma kodulehte .
+kohanimeekspertide rühma latinisatsioonisüsteemide töörühma kodulehte .
 
 #### Võõrnimetuletiste kirjutamine
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 9. mai 2022. Algusleht PDF-is: 366._
@@ -173,7 +173,7 @@ b) ei taheta rakendada eesti kaashäälikuühendi kirjutamise reeglit: Faehlmann
 (vrd reeglipärane faehlmanlik), Reimann > reimann’lik (reimanlik), Bonn > bonn’lane (bonlane),
 Beckett > beckett’lik (becketlik).
 ##### Reegli ajalugu
-„Eesti keeleõpetus“ (1934)[1] on õpetanud, et ülakomaga eraldatakse võõrapärane tüvi liitest omadussõnades, mis
+"Eesti keeleõpetus" (1934)[1] on õpetanud, et ülakomaga eraldatakse võõrapärane tüvi liitest omadussõnades, mis
 on tuletatud võõrapäraselt kirjutatavatest pärisnimedest, nt kreutzwald’lik (< Kreutzwald), aga aholik (< Aho). Elmar
 Muuk[2] on ülakoma kasutust näinud lik- ja lane-liitelistes võõrnimetuletistes liite ees siis, kui võõrnime lõpphääliku
 kirjutusviis ei ole eestipärane: galsworthy’lik, bordeaux’lane. Mati Hint[3] on pidanud vajalikuks kasutada ülakoma
@@ -223,17 +223,17 @@ Mati Hint 1968. Võõrpärisnimede ja nende tuletiste õigekirja vaieldavused. �
 Tiiu Erelt, Rein Kull 1970. Quo vadit eesti õigekeelsussõnaraamat. Sõnavalik, õigehääldus,
 õigekiri. – Keel ja Kirjandus nr 3, 147–160.
 
-Sirje Mäearu 1992. Võõrnimetuletiste õigekirjast . – Keel ja Kirjandus nr 8, 489–491; Tiiu Erelt,
+Sirje Mäearu 1992. Võõrnimetuletiste õigekirjast . – Keel ja Kirjandus nr 8, 489–491; Tiiu Erelt,
 Tiina Leemets, Sirje Mäearu, Maire Raadik 1996. Keelenõuanne soovitab. Eesti Keele Sihtasutus.
 Tallinn, 113–118.
 Sirje Mäearu 2008. Sõnamoodustusabi. Nime-, tsitaatsõna- ja lühendituletised. Nimisõnatuletus.
-Omadussõnatuletus. Tegusõnatuletus. Määrsõnatuletus . – Keelenõuanne soovitab 4.
+Omadussõnatuletus. Tegusõnatuletus. Määrsõnatuletus . – Keelenõuanne soovitab 4.
 Koostanud ja toimetanud Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 95–
 120.
 ##### Märkused
 [1] Arnold Kask, Aleksander Vaigla, Johannes Voldemar Veski, Eesti keeleõpetus ja harjutustik
 keskkooli I klassile (V õppeaasta). Häälikuõpetus. (= Keel ja Kirjandus 1934, nr. 4.) Tartu: K./Ü.
-„Loodus“, lk 34.
+"Loodus", lk 34.
 [2] Elmar Muuk, Väike õigekeelsus-sõnaraamat. 8. trükk. Tartu: Teaduslik Kirjastus, 1946, lk 17.
 [3] Mati Hint, Võõrpärisnimede ja nende tuletiste õigekirja vaieldavused. – Keel ja Kirjandus 1968,
 nr 1, lk 39.
@@ -318,7 +318,7 @@ lendlane, Kessleri rünt; Orlovi traavel, Budjonnõi hobune. Vt ka algustäheort
 ##### Reegli ajalugu
 Isikunimesid sisaldavaid kalendrinimetusi on suure tähega ja originaalipäraselt kirjutatud alates 1976. aasta
 õigekeelsussõnaraamatust[3], varem kirjutati neid häälduspäraselt ja väikese tähega[4]. Loomatõunimetustes
-kirjutati isikunimed varem väikese tähega ja (pool)mugandkujul.[5] Alates „Eesti ortograafia“ kolmandast, 1999. a
+kirjutati isikunimed varem väikese tähega ja (pool)mugandkujul.[5] Alates "Eesti ortograafia" kolmandast, 1999. a
 trükist[6] on isikunimelised loomatõunimetused väiketäheliste erandite hulgast välja jäetud, seega käib nende
 kirjutamine üldreegli järgi.
 Häälduspärastatud kujul isikunimed esinevad ainult usundinimetustes: buda usk < Buddha, luteri usk
@@ -334,14 +334,14 @@ Keele Sihtasutus, 2016, lk 17.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 361–362.
 ##### Märkused
-[1] Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[1] Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 
 880.
-[2] Maire Raadik, Kaupade nimetamine . – Kirjakeele teataja II. 1993–2000. Emakeele Seltsi
+[2] Maire Raadik, Kaupade nimetamine . – Kirjakeele teataja II. 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 115–121.
-[3] Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
+[3] Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein
 Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk
 883 Gregoriuse kalender.
 [4] Nt Elmar Muuk, Väike õigekeelsus-sõnaraamat. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1933, lk
@@ -421,7 +421,7 @@ pokazuhha ’petlikult hea mulje jätmine’, samizdat ’keelatud kirjanduse pa
 
 ‘vägivald nooremate ajateenijate vastu’ (enamik vene laensõnu on mugandatud häälduse järgi, nt
 kolhoos, iguumenja). Tegelikus kasutuses on eristamata jäetud neidki ümberkirjutisi, mille hääldus ja
-kirjapilt selgelt erinevad: plov  [ploff] ’pilaff’, kebab  [kebaab] ‘(liharoog)’; vt ka hääldusele
+kirjapilt selgelt erinevad: plov  [ploff] ’pilaff’, kebab  [kebaab] ‘(liharoog)’; vt ka hääldusele
 mittevastavad võõrsõnad.
 ##### Käänamine, liitmine ja tuletamine
 Tsitaatsõnu käänatakse nende hääldusest lähtudes. Käänamisel lisatakse tavalises kirjas ülakoma
@@ -511,36 +511,36 @@ hijab – hidžaab
 asana – aasana
 
 ##### Kirjandus
-Araabia sõnad eesti tekstis . Emakeele Seltsi keeletoimkonna soovitus 20.05.2009.
-Tiiu Erelt, Mis on eestlasele eesti morfoloogias raske ? – Tiiu Erelt, Mati Erelt, Maire Raadik,
+Araabia sõnad eesti tekstis . Emakeele Seltsi keeletoimkonna soovitus 20.05.2009.
+Tiiu Erelt, Mis on eestlasele eesti morfoloogias raske ? – Tiiu Erelt, Mati Erelt, Maire Raadik,
 Tiina Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja toimetanud Tiiu Erelt ja
 Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 70–71.
-Tiiu Erelt, Need rasked võõrsõnad . – Keelenõuanne soovitab 3. Koostanud ja toimetanud
+Tiiu Erelt, Need rasked võõrsõnad . – Keelenõuanne soovitab 3. Koostanud ja toimetanud
 Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2004, lk 123–124.
-Tiina Leemets, Tsitaatsõnad . – Õiguskeel 2017, nr 2.
+Tiina Leemets, Tsitaatsõnad . – Õiguskeel 2017, nr 2.
 ##### Peeter Päll, Jaapani päritoluga sõnade kasutamisest eesti tekstis. Emakeele Seltsi
-keeletoimkonna soovitus . – Keelenõuanne soovitab 4. Koostanud ja toimetanud Maire
+keeletoimkonna soovitus . – Keelenõuanne soovitab 4. Koostanud ja toimetanud Maire
 Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 143–145.
-Maire Raadik, Tsitaatsõnad . – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina Leemets, Sirje Mäearu,
+Maire Raadik, Tsitaatsõnad . – Tiiu Erelt, Mati Erelt, Maire Raadik, Tiina Leemets, Sirje Mäearu,
 Keelenõuanne soovitab 2. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2000, lk 153–156.
-Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
+Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
 35–36.
 ##### Märkused
 [1] Peeter Päll, Maailma kohanimed. Tallinn: Eesti Keele Sihtasutus, 1999, lk 16–17.
-[2] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
+[2] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
 35.
-[3] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
+[3] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
 35–36.
-[4] Tiiu Erelt, Mis on eestlasele eesti morfoloogias raske ? – Tiiu Erelt, Mati Erelt, Maire Raadik,
+[4] Tiiu Erelt, Mis on eestlasele eesti morfoloogias raske ? – Tiiu Erelt, Mati Erelt, Maire Raadik,
 Tiina Leemets, Sirje Mäearu, Keelenõuanne soovitab 2. Koostanud ja toimetanud Tiiu Erelt ja
 Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2000, lk 70.
-[5] Peeter Päll, Teiskeelsete nimede hääldamise juhiseid . – Eesti õigekeelsussõnaraamat ÕS
+[5] Peeter Päll, Teiskeelsete nimede hääldamise juhiseid . – Eesti õigekeelsussõnaraamat ÕS
 2018. Toimetanud Maire Raadik. Koostanud Tiiu Erelt, Tiina Leemets, Sirje Mäearu, Maire Raadik.
 Eesti Keele Instituut. Tallinn: EKSA, 2018.
 [6] Einar Kraut, Võõrnimed eesti häälduses. Praktilisi vihjeid üleüldse ja keeliti. Üldalused. Inglise
 keel. Vene keel. Tartu: Keelehooldekeskus, 2015, lk 14–17.
-[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
+[7] Maire Raadik, Tiina Leemets, Emakeele Seltsi keeletoimkonnas . – Oma Keel 2017, nr 1, lk
 35.
 
 #### Diakriitilised märgid
@@ -611,8 +611,8 @@ Seišellid;
 4) traditsioonilised eestikeelsed nimed: Hiina, Jaapan, Norra, Pariis, Poola, Soome, Taani, Türgi,
 Varssavi;
 5) mõned kirjapildimugandid: Fidži, Kanada, Kuuba, Mehhiko, Peruu.
-Kohanimesid saab järele vaadata uusima õigekeelsussõnaraamatu kohanimevalimikust  või Eesti
-Keele Instituudi kohanimeandmebaasist . Peeter Pälli raamat „Maailma kohanimed“ (Tallinn, 1999)
+Kohanimesid saab järele vaadata uusima õigekeelsussõnaraamatu kohanimevalimikust  või Eesti
+Keele Instituudi kohanimeandmebaasist . Peeter Pälli raamat "Maailma kohanimed" (Tallinn, 1999)
 võib samuti olla abiks, kuid on kohati vananenud.
 ##### Lisaks võõrnimede kirjutamise kohta
 Liigisõna tõlge
@@ -654,8 +654,8 @@ Tiranë ja Tirana), siis kasutatakse vormi, mida vastav keel näiteks kaartidel 
 esinduskujuna kasutab.
 ##### Reegli ajalugu
 XIX sajandi II pooleni kirjutati võõrnimesid sageli veel mugandatuna, ent ajakirjanduses mindi järk-järgult siiski üle
-isikunimede kirjutamisele originaalkujul. Kohanimede osas selgus puudus, näiteks C. R. Jakobsoni „Veikeses
-geograafias“ (1868) võeti põhimõtteks kirjutada kõik nimed häälduspärases kirjaviisis, nt Aksförd (Oxford), Bris’l
+isikunimede kirjutamisele originaalkujul. Kohanimede osas selgus puudus, näiteks C. R. Jakobsoni "Veikeses
+geograafias" (1868) võeti põhimõtteks kirjutada kõik nimed häälduspärases kirjaviisis, nt Aksförd (Oxford), Bris’l
 (Bristol), Börminghäm (Birmingham), Döndii (Dundee), Gläsgoo (Glasgow), Keembridsh (Cambridge); prantsuse
 nimed Bulonj (Boulogne), Marselj (Marseille), Wärsalj (Versaille); saksa nimed Foraalberg (Vorarlberg), Köönihsberg
 (Königsberg). Paljud Jakobsoni mugandused on nüüdisajani jäänud kasutusse, nt Aafrika, Aasia, Ameerika,
@@ -663,15 +663,15 @@ Anatoolia, Antiliibanon, Apuulia, Araabia, Armeenia, Assoorid, Austraalia, Balea
 Brasiilia, Bulgaaria.
 XX sajandi alguseks pääses ajakirjanduses maksvaks siiski kohanimede kirjutamine originaalkujul. Reegel selle
 kohta kiideti heaks Eestimaa Rahvahariduse Seltsi ja Eesti Kirjanduse Seltsi esindajate keelekonverentsil 1911.
-aastal Tartus: „Maadeteaduslised nimed (maad, jõed, järved, linnad, mäed jne.) tulevad muutmata kujul kirja panna
+aastal Tartus: "Maadeteaduslised nimed (maad, jõed, järved, linnad, mäed jne.) tulevad muutmata kujul kirja panna
 ja tarbekorral väljarääkimine juurde lisada; näit.: Bordeaux (l. bordoo), Aix (l. ee), Söul (l. schaul). Eesti laadi tulevad
 ainult niisugused nimed kirjutada, mis meil juba omapäraliselt välja on arenenud; näit.: Jaapan, Hiina, Helvetsia,
-Inglis-, Prantsusmaa jne.“
-Võõrkohanimede kirjapilt stabiliseerus põhiliselt 1930. aastateks, tuginedes nii Elmar Muugi „Väikesele
-õigekeelsuse-sõnaraamatule“ (1. trükk 1933) kui ka Looduse kirjastuse väljaandel ilmunud „Eesti entsüklopeediale“
+Inglis-, Prantsusmaa jne."
+Võõrkohanimede kirjapilt stabiliseerus põhiliselt 1930. aastateks, tuginedes nii Elmar Muugi "Väikesele
+õigekeelsuse-sõnaraamatule" (1. trükk 1933) kui ka Looduse kirjastuse väljaandel ilmunud "Eesti entsüklopeediale"
 (1932–1940).
 1940. aastate lõpus tehti katset viia võõrnimede kirjutamine tagasi mugandatud kirjutusviisile, põhjendades seda
-keele rahvalikkuse nõudega. Karl Aben avaldas 1951. aastal ajalehes Edasi kirjutise „Vabanegem fetišeist“, milles
+keele rahvalikkuse nõudega. Karl Aben avaldas 1951. aastal ajalehes Edasi kirjutise "Vabanegem fetišeist", milles
 esitas üleskutse häälduspärastada kõik võõrnimed ning töötada välja transkribeerimisreeglid kõigi tähtsamate
 ladinakirjaliste keelte jaoks. Kuigi ametlikku otsust ei tehtud, tuli selle mõjul järgnevalt kasutusele palju
 kirjapildimugandeid, nt prantsuse Bordoo ’Bordeaux’, Versai ’Versailles’, Marsei ’Marseilles’, Luaar ’Loire’, Roon
@@ -878,7 +878,7 @@ pikap
 tarokk
 Sulghäälikute sarnane on š ja f-i märkimine sõna lõpus: š, f – amiš, bakšiš, derviš, fetiš, hašiš,
 tšaardaš; mastif, šerif ja šš, ff – guljašš, ingušš, lavašš, tšuvašš; kenaff, pilaff, tartüff.
-##### Võõrsõnade õigekirjutust saab järele vaadata õigekeelsussõnaraamatust  ja võõrsõnade
+##### Võõrsõnade õigekirjutust saab järele vaadata õigekeelsussõnaraamatust  ja võõrsõnade
 leksikonist.
 ##### Reegli ajalugu
 Võõrsõnade kirjutamise reeglid kehtivad üldjoontes aastast 1933, tuginedes Eesti Kirjanduse
@@ -886,17 +886,17 @@ Seltsi keeletoimkonna otsustele.
 Võõrsõnade õigekirjutuses valitses 1920.–1930. aastatel ebaühtlus. Ühelt poolt püüti võõrsõnu kohandada
 hääldusega ja neid ka vastavalt transkribeerida, teiselt poolt katsuti silmas pidada võõrsõna päritolu ja seda
 arvestada ka võõrsõna kirjutamisel. Nii nt kirjutati effekt, appositsioon, aga ka defekt, opositsioon jne. Juba 1923.
-aastal, kui Eesti Kirjanduse Seltsi keeletoimkonnas arutati „Eesti õigekeelsuse-sõnaraamatu“ I köite korrektuuri,
+aastal, kui Eesti Kirjanduse Seltsi keeletoimkonnas arutati "Eesti õigekeelsuse-sõnaraamatu" I köite korrektuuri,
 peeti soovitatavaks võõrsõnade kaashäälikute kirjutamist enam kohandada eesti keelega. Ometi jäeti toimetajale
 tookord võimalus lähtuda kas võõrsõna võõrapärasest kirjaviisist või seda eestipärastada[4].
 1933. aastal võttis Elmar Muuk teema uuesti üles ja esitas Eesti Kirjanduse Seltsi keeletoimkonnale ettepaneku,
-mille keeletoimkond otsusena (10. IV 1933) vastu võttis: „Tuleks lõplikult fikseerida, et võõrsõnad alluvad väldete
+mille keeletoimkond otsusena (10. IV 1933) vastu võttis: "Tuleks lõplikult fikseerida, et võõrsõnad alluvad väldete
 märkimise osas täiel määral eesti ortograafilisele süsteemile. Seega tuleks vastavalt tegelikule hääldusele
 
 ühekordse sisekonsonandiga kirjutada sõnad nagu: afekt (pro affekt), afiinne, afirmatiivne, afišš, afrikaat,
 aglomeraat (pro agglomeraat), agregaat, agressiivne, aklimatiseerima (pro akklimatiseerima), akrediteerima,
 akumulaator, akord, akusatiiv, apertseptsioon, aplitseerima, opositsioon, atraktsioon, atribuut, bager, bruto, neto
-jne.“[5] Ühtaegu sai vastuse ka küsimus, milles seni kindel seisukoht puudus – nimelt võõrsõnades esinevate
+jne."[5] Ühtaegu sai vastuse ka küsimus, milles seni kindel seisukoht puudus – nimelt võõrsõnades esinevate
 häälikute f ja š välte märkimine: III välde kahe tähega (šeff, dušš) ja II välde ühe tähega (šefi, duši).[6] Vt ka häälikute
 pikkuse märkimine: f ja š (reegli ajalugu).
 Johannes Voldemar Veski ei pooldanud Muugi ettepanekut kirjutada teise välte p, t, k, f ja š võõrsõnus ühe tähega.
@@ -911,9 +911,9 @@ inspektriss (mitte -iiss), kuid säilitada poliis, eskiis, kapriis, serviis; kom
 faktura); paralleelselt lubati tarvitada nt sõnu ataak ja atakk (vrd bivakk, barakk, barokk).[9]
 Üks arutelukohti oli kahesilbiliste esisilbi pearõhuga laensõnade lõpus oleva poolpika sulghääliku märkimine, mis
 tekitas poleemika ajakirjade Eesti Keel ja Eesti Kirjandus 1933. aasta veergudel. Elmar Muuk soovitas kirjutada sõnu,
-nagu kompvek, kotlet, piiskop, nimetavas ühe tähega, nagu seda tehakse maastik-tüüpi sõnades: „EÕS tähistab
+nagu kompvek, kotlet, piiskop, nimetavas ühe tähega, nagu seda tehakse maastik-tüüpi sõnades: "EÕS tähistab
 poolpikka klusiili sõna lõpul kord ühekordselt (mõistlik, tuulik, härrat jne.), kord kahekordselt (kompvekk, piiskopp,
-kotlett jne.). Meie ortograafia süsteemi kohaselt oleks õigem see igal pool kirjutada ühekordselt.“[10] Keeletoimkond
+kotlett jne.). Meie ortograafia süsteemi kohaselt oleks õigem see igal pool kirjutada ühekordselt."[10] Keeletoimkond
 arutas asja kahel koosolekul (10. ja 22. IV 1933) ja lubas kirjutada kahesilbilistes laensõnades, kus pearõhk esimesel
 silbil, sõnalõpulist poolpikka sulghäälikut ühe tähega, rööpvõimalusena ka kahe tähega.[11] Veski oli sellele otsusele
 väga vastu, pidades lõppsulghäälikut ülipikaks, arvestades eelkõige kompvek-tüüpi sõnade käänamist.[12] Mõlemad
@@ -949,30 +949,30 @@ Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk.
 täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti Keele Sihtasutus, 2016, lk 13) on
 esitatud ka v-lõpuliste näiteid (Johannes Valgma, Nikolai Remmel, Eesti keele grammatika.
 Käsiraamat. 2. trükk. Tallinn: Valgus, 1970, lk 361).
-[4] Vt Arnold Kask, Elmar Muuk ja eesti kirjakeele normid.  – Keel ja Kirjandus 1970, nr 1, lk 28.
-[5] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 88;
-##### Elmar Muuk, Veel Eesti Kirjanduse Seltsi Keeletoimkonna viimastest otsustest . – Eesti
+[4] Vt Arnold Kask, Elmar Muuk ja eesti kirjakeele normid.  – Keel ja Kirjandus 1970, nr 1, lk 28.
+[5] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 88;
+##### Elmar Muuk, Veel Eesti Kirjanduse Seltsi Keeletoimkonna viimastest otsustest . – Eesti
 Kirjandus 1933, nr 8, lk 387.
-[6] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 89.
-[7] Johannes Voldemar Veski, Märkmeid „EKS-i Keeletoimkonna viimaste otsuste“ kohta . –
-Eesti Keel 1933, nr 3, lk 93–95; Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja
+[6] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 89.
+[7] Johannes Voldemar Veski, Märkmeid "EKS-i Keeletoimkonna viimaste otsuste" kohta . –
+Eesti Keel 1933, nr 3, lk 93–95; Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja
 Kirjandus 1970, nr 2, lk 95.
-[8] Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 2, lk
+[8] Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 2, lk
 96. Üksikasjalikud reeglid koos selgitustega vt Elmar Muuk, Inglispäraste võõrsõnade
-õigekirjutus . – Eesti Keel 1935, nr 4–6, lk 180–185.
-[9] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 90–91.
+õigekirjutus . – Eesti Keel 1935, nr 4–6, lk 180–185.
+[9] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 90–91.
 [10] Eesti Kirjanduse Seltsi keeletoimkonna protokoll 10. IV 1933, tsiteeritud Arnold Kase järgi
-(Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 1, lk 28);
-##### Elmar Muuk, Veel Eesti Kirjanduse Seltsi Keeletoimkonna viimastest otsustest . – Eesti
+(Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 1, lk 28);
+##### Elmar Muuk, Veel Eesti Kirjanduse Seltsi Keeletoimkonna viimastest otsustest . – Eesti
 Kirjandus 1933, nr 8, lk 389–390.
-[11] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 89–90;
-Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsused . – Eesti Kirjandus 1933, nr 6,
+[11] Arnold Kask, EKS-i Keeletoimkonna viimastest otsustest . – Eesti Keel 1933, nr 3, lk 89–90;
+Andrus Saareste, Eesti Kirjanduse Seltsi Keeletoimkonna otsused . – Eesti Kirjandus 1933, nr 6,
 lk 303–304.
-[12] Johannes Voldemar Veski, Märkmeid „EKS-i Keeletoimkonna viimaste otsuste“ kohta . –
+[12] Johannes Voldemar Veski, Märkmeid "EKS-i Keeletoimkonna viimaste otsuste" kohta . –
 Eesti Keel 1933, nr 3, lk 93–95; Johannes Voldemar Veski, Eesti Kirjanduse Seltsi Keeletoimkonna
-viimaste otsuste kohta . – Eesti Kirjandus 1933, nr 7, lk 335; Johannes Voldemar Veski,
-Märkmeid eelmise kirjutise puhul . – Eesti Kirjandus 1933, nr 8, lk 390–392.
-[13] Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 2, lk 95.
+viimaste otsuste kohta . – Eesti Kirjandus 1933, nr 7, lk 335; Johannes Voldemar Veski,
+Märkmeid eelmise kirjutise puhul . – Eesti Kirjandus 1933, nr 8, lk 390–392.
+[13] Arnold Kask, Elmar Muuk ja eesti kirjakeele normid . – Keel ja Kirjandus 1970, nr 2, lk 95.
 [14] Vt nt Mati Hint, Eesti keele sõnafonoloogia. I, Rõhusüsteemi fonoloogia ja morfofonoloogia
 ##### põhijooned. Eesti NSV Teaduste Akadeemia Keele ja Kirjanduse Instituut. Tallinn: Eesti NSV
 Teaduste Akadeemia, 1973, lk 114–119.
@@ -1024,9 +1024,9 @@ Laiu-se ~ Lai-use, muia-ta ~ mui-ata.
 ##### Reegli ajalugu
 Õigekeelsusallikates on õpetatud ühetähelist silpi sõna keskel jätma eelmise rea lõppu, eeskätt on peetud silmas
 topelt- või kaksiktäishäälikule järgnevat silpi, nt lai-a-li tuleks poolitada laia-li[1]. Seda teist moodust – viia lühike
-vokaalsilp järgmise silbi juurde – on võimalikuks pidanud Ernst Nurm 1934. aastal: „Tarbetult piirab sõnade
+vokaalsilp järgmise silbi juurde – on võimalikuks pidanud Ernst Nurm 1934. aastal: "Tarbetult piirab sõnade
 poolitamise võimalusi reegel, mille järgi ei saa uuele reale üle kanda ühetähelist silpi sõna keskel .. Pole põhjust
-hüljata sõnade poolitamist nagu lau-ani, lõu-ata jts.“[2], hiljem Tiiu Erelt alates „Eesti ortograafia“ teisest, täiendatud
+hüljata sõnade poolitamist nagu lau-ani, lõu-ata jts."[2], hiljem Tiiu Erelt alates "Eesti ortograafia" teisest, täiendatud
 trükist[3] (esimeses, 1995. aasta trükis polnud silbitamist ja poolitamist käsitletud), nt laiali poolitub ka lai-ali.
 ##### Liitsõnade silbitamine ja poolitamine
 1. Liitsõnades silbitatakse iga koostisosa eraldi: ü-les-an-ne, tsit-rus-press, Pal-jas-saa-re, Kus-tassoo.
@@ -1055,12 +1055,12 @@ Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadi
 Keele Sihtasutus, 2016, lk 10–11.
 Elmar Muuk, Lühike eesti keeleõpetus I. Hääliku- ja vormiõpetus. Tartu: Eesti Kirjanduse Selts,
 1932, lk 18–19.
-Sirje Mäearu, Poolitusprobleeme . – Keelenõuanne soovitab 4. Koostanud ja toimetanud
+Sirje Mäearu, Poolitusprobleeme . – Keelenõuanne soovitab 4. Koostanud ja toimetanud
 Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2008, lk 205–210.
 Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 15–16.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 362–363.
-Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 875–
 876.
 
@@ -1071,7 +1071,7 @@ Valmis, Õigekeelsuse käsiraamat gümnaasiumile. 2., ümbertöötatud ja parand
 Tallinn: TEA, 2002, lk 32.
 [2] Ernst Nurm, Raamatute ülevaade. Eesti grammatika I. Hääliku- ja vormiõpetus ühenduses
 ##### õigekeelsusjuhistega ja harjutusülesannetega. Kesk-, kutse- ja täienduskoolidele koostanud
-Aleksander Vaigla. Ed. Roos’i kirjastus, Tartu 1933. 160 lk . – Eesti Keel 1934, nr 1, lk 18.
+Aleksander Vaigla. Ed. Roos’i kirjastus, Tartu 1933. 160 lk . – Eesti Keel 1934, nr 1, lk 18.
 [3] Tiiu Erelt, Eesti ortograafia. Teine, täiendatud trükk. Tallinn: Eesti Keele Sihtasutus, 1997, lk
 11.
 
@@ -1161,7 +1161,7 @@ Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirja
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 1. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1963.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 357–358.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1171,15 +1171,15 @@ Tartu: Eesti Kirjanduse Seltsi kirjastus, 1928, lk 18–22, 23–27.
 
 Elmar Muuk, Väike õigekeelsus-sõnaraamat. 8. trükk. Tartu: Teaduslik Kirjastus, 1946, lk 12–16.
 Maire Raadik, Õigekirjaspikker. Toimetanud Tiiu Erelt. Tartu: Atlex, 2016.
-Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 41–42.
 Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 10–14.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 353–357.
-Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
+Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
 Eduard Vääri, Eesti keele õpik keskkoolile. Tallinn: Valgus, 1968.
-Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 873–
 875.
 ##### Märkused
@@ -1188,13 +1188,13 @@ täishäälikuühendite hulka. Varasemates käsitlustes on täishäälikuühendi
 mis ulatuvad üle silbipiiri, nt ava-us, tri-o, pu-änt, embrü-o, süü-akse, rii-ul, äi-u, re-aalne, periood, kuu-ik, vu-aal. Vt näiteks Arnold Kask, Aleksander Vaigla, Johannes Voldemar Veski, Eesti
 keeleõpetus ja harjutustik keskkooli I klassile (V õppeaasta). Häälikuõpetus. (= Keel ja Kirjandus
 1934–1937, nr 4.) Tartu: Loodus, 1934, lk 39; Herman Rajamaa, Eesti käändsõnade
-deklinatsioonist . – Kooliuuenduslane 1939, nr 4, lk 74; Eesti keele grammatika I.
+deklinatsioonist . – Kooliuuenduslane 1939, nr 4, lk 74; Eesti keele grammatika I.
 Häälikuõpetus ja ortograafia. 1. vihik. Koostanud Paul Ariste, Arnold Kask (juhendaja), Aino
 Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1963, lk 62; Eduard Vääri, Eesti keele õpik
 keskkoolile. Tallinn: Valgus, 1968, lk 11; Johannes Valgma, Nikolai Remmel, Eesti keele
 grammatika. Käsiraamat. 2. trükk. Tallinn: Valgus, 1970, lk 30; Krista Uibu, Tüüpilised
-hääldusvead eesti keeles I. Vokaalid ja diftongid . Tartu Ülikool, 2009; 3. klassi eesti keele
-õppematerjal . Vaadatud 21.12.2016.
+hääldusvead eesti keeles I. Vokaalid ja diftongid . Tartu Ülikool, 2009; 3. klassi eesti keele
+õppematerjal . Vaadatud 21.12.2016.
 
 #### Häälikute pikkuse märkimine
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 6. mai 2022. Algusleht PDF-is: 419._
@@ -1373,10 +1373,10 @@ III välte täishäälikutevaheline ja sõna lõppu sattunud h kahe tähega (nag
 tšehhid, psühholoogia, psühhoos, ahhaat; pika täishääliku ja diftongi järel ning kaashääliku kõrval alati ühe tähega:
 psüühiline, stiihia, anarhia, bronh. Need põhimõtted kehtivad senini.
 Erandlikult ühe h-ga soovitas Elmar Muuk kirjutada sõnu mehaanika, mehaanik, mehaaniline.[2] Samal kujul esitas
-neid sõnu ka „Eesti õigekeelsuse-sõnaraamat“[3]. Alates 1953. aasta õigekeelsussõnaraamatust[4] olid lubatud
+neid sõnu ka "Eesti õigekeelsuse-sõnaraamat"[3]. Alates 1953. aasta õigekeelsussõnaraamatust[4] olid lubatud
 mõlemad variandid (mehhaanika ja mehaanika, mehhaanik ja mehaanik, mehhaaniline ja mehaaniline), alates 2006.
 aasta õigekeelsussõnaraamatust[5] on paremaks peetud ühe h-ga variante. Muugi põhjendus oli, et sõnad mehaanik,
-mehaanika, mehaaniline on „pooliti muutunud juba laensõnuks“, kuna aga mehhanism, mehhaniseerima jne on
+mehaanika, mehaaniline on "pooliti muutunud juba laensõnuks", kuna aga mehhanism, mehhaniseerima jne on
 puhtakujulised võõrsõnad.
 ##### f ja š
 f-i ja š õigekirjutus käib p, t, k, mitte s-i kirjutamise reeglite järgi. See tähendab, et f ja š kirjutatakse IIvältelises silbis ühe tähega ja III-vältelises silbis kahe tähega, kui ta järgneb lühikesele täishäälikule
@@ -1463,12 +1463,12 @@ järjendi) omadus. Pika ja ülipika hääliku eristamine oleks üsna keeruline, 
 sõnas palk või paks?).
 ##### Kirjandus
 Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936.
-Eva Liina Asu, Pärtel Lippus, Karl Pajusalu, Pire Teras, Eesti keele hääldus . Tartu: Tartu
+Eva Liina Asu, Pärtel Lippus, Karl Pajusalu, Pire Teras, Eesti keele hääldus . Tartu: Tartu
 Ülikooli Kirjastus 2016, lk 234–250.
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 1. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1963.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 357–358.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1480,30 +1480,30 @@ Tartu: Eesti Kirjanduse Seltsi kirjastus, 1928, lk 18–22, 23–27.
 
 Elmar Muuk, Väike õigekeelsus-sõnaraamat. 8. trükk. Tartu: Teaduslik Kirjastus, 1946, lk 12–16.
 Maire Raadik, Õigekirjaspikker. Toimetanud Tiiu Erelt. Tartu: Atlex, 2016.
-Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 41–42.
 Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 10–14.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 353–357.
-Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
+Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
 Eduard Vääri, Eesti keele õpik keskkoolile. Tallinn: Valgus, 1968.
-Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 873–
 875.
 ##### Märkused
-[1] Elmar Muuk, Mõned õigekirjutusküsimused . – Eesti Keel 1923, nr 3, lk 71–76; Elmar Muuk,
-Veel kord h ja hh kirjutamisest võõrsõnus . – Eesti Keel 1926, nr 7–8, lk 181–182.
-[2] Elmar Muuk, Veel kord h ja hh kirjutamisest võõrsõnus . – Eesti Keel 1926, nr 7–8, lk 182;
+[1] Elmar Muuk, Mõned õigekirjutusküsimused . – Eesti Keel 1923, nr 3, lk 71–76; Elmar Muuk,
+Veel kord h ja hh kirjutamisest võõrsõnus . – Eesti Keel 1926, nr 7–8, lk 181–182.
+[2] Elmar Muuk, Veel kord h ja hh kirjutamisest võõrsõnus . – Eesti Keel 1926, nr 7–8, lk 182;
 Elmar Muuk, Väike õigekeelsus-sõnaraamat. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1933.
-[3] Eesti õigekeelsuse-sõnaraamat. I köide . „Eesti keele õigekirjutuse-sõnaraamatu“ II,
+[3] Eesti õigekeelsuse-sõnaraamat. I köide . "Eesti keele õigekirjutuse-sõnaraamatu" II,
 täiendatud ja parandatud trükk. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1925.
 [4] Väike õigekeelsuse sõnaraamat. Eesti NSV Teaduste Akadeemia Keele ja Kirjanduse Instituut.
 Tallinn: Eesti Riiklik Kirjastus, 1953.
-[5] Eesti õigekeelsussõnaraamat ÕS 2006 . Toimetanud Tiiu Erelt. Koostanud Tiiu Erelt, Tiina
+[5] Eesti õigekeelsussõnaraamat ÕS 2006 . Toimetanud Tiiu Erelt. Koostanud Tiiu Erelt, Tiina
 Leemets, Sirje Mäearu, Maire Raadik. Eesti Keele Instituut. Tallinn: Eesti Keele Sihtasutus, 2006.
-[6] Elmar Muuk, Mõned õigekirjutusküsimused . – Eesti Keel 1923, nr 3, lk 76–77.
-[7] E. E. Akad. Emakeele Seltsi koosolekuteateid . – Eesti Keel 1933, nr 4–5, lk 157.
+[6] Elmar Muuk, Mõned õigekirjutusküsimused . – Eesti Keel 1923, nr 3, lk 76–77.
+[7] E. E. Akad. Emakeele Seltsi koosolekuteateid . – Eesti Keel 1933, nr 4–5, lk 157.
 [8] Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirjastus, 1936, lk
 319.
 [9] Mati Hint, Häälikutest sõnadeni. Tallinn: Valgus, 1978, lk 193–194.
@@ -1516,7 +1516,7 @@ Tallinn: Valgus, 1987, lk 87–88.
 [13] Vt Elmar Muuk, Lühike eesti keeleõpetus I. Hääliku- ja vormiõpetus. Teine, ümbertöötatud
 trükk. Tartu: Eesti Kirjanduse Seltsi kirjastus, 1928, lk 26; Õigekeelsuse sõnaraamat. Toimetanud
 Ernst Nurm, Erich Raiet ja Magnus Kindlam. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Eesti
-Riiklik Kirjastus, 1960, lk 834; Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet.
+Riiklik Kirjastus, 1960, lk 834; Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet.
 ##### Koostanud Tiiu Erelt, Rein Kull, Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse
 Instituut. Tallinn: Valgus, 1976, lk 875.
 
@@ -1541,7 +1541,7 @@ bruto, burka, defekt, diktor, draiv, džungel, gloobus, granadill, greip, gürsa
 
 Daniel, Donetsk, Düsseldorf, Ghana, Golding. Võõrsõnade algul oleva b, d, g hääldus on [p, t, k] nagu
 omasõnadeski. Võõrnimede hääldus oleneb lähtekeelest, vt ka uusima
-õigekeelsussõnaraamatu teiskeelsete nimede hääldamise juhiseid .
+õigekeelsussõnaraamatu teiskeelsete nimede hääldamise juhiseid .
 Sõna sees (lihtsõnades) kirjutatakse helitute häälikute kõrval p, t, k: lapsik, raspel, põtkima, oktoober,
 optika, skeptik, tehku, kiskuda, retsept, lift, rikša, puštu. Seepärast kirjutatakse ka helitute häälikute
 järel liidepartikkel –ki: tohibki, kappki, Madridki, kohtki, jalgki, pinkki, võimalikki, Küproski, aitähki,
@@ -1629,21 +1629,21 @@ kruvijas, käbijas, savijas, õlijas; hüüdsõnad aijeh, oijah, oijee, uijah.
 j ei esine ka i ees: selg : selja – selili, seliti (vrd seljati), selitsi (vrd seljatsi), külg : külje – küliti, külitsi (vrd
 küljeti, küljetsi). Erandid on võõrsõnad, näiteks jidiš, injitseerima, projitseerima.
 ##### Reegli ajalugu
-Õpetlik episood eesti keelekorralduse ajaloos on pensioni ja pansioni juhtum. 1995. aastal ilmus Tiiu Erelti „Eesti
-ortograafia“, milles oli näide: pensi-on – pens-jon, pansi-on – pans-jon (vrd kautsjon, portsjon, komisjon).[3] Järgmise
+Õpetlik episood eesti keelekorralduse ajaloos on pensioni ja pansioni juhtum. 1995. aastal ilmus Tiiu Erelti "Eesti
+ortograafia", milles oli näide: pensi-on – pens-jon, pansi-on – pans-jon (vrd kautsjon, portsjon, komisjon).[3] Järgmise
 aasta 19. aprilli Õpetajate Lehes ilmus autori pikem selgitus. Selle kohaselt kuuluvad sõnad pansion ja pension eesti
 laenusüsteemis jon-sõnade hulka (vrd miljon, kanjon, misjon, komisjon, oksjon, portsjon), kust nad on oma
 kohanemisel kogemata kombel maha jäänud. Peale selle on nende harilik hääldus ja silbiliigendus tänapäeval
 [pans-jon, pens-jon], mitte [pan-si-on, pen-si-on]. Seda on aktsepteerinud ka vabariiklik õigekeelsuskomisjon,
 lubades oma 22. detsembri 1982. aasta otsusega kahesugust käänamist: pensioni ~ pensionit, pensionide ~
-pensionite, pensione ~ pensioneid. Tiiu Erelt kirjutab: „Küsimus on praegu siis selles, mida pidada nende sõnade
+pensionite, pensione ~ pensioneid. Tiiu Erelt kirjutab: "Küsimus on praegu siis selles, mida pidada nende sõnade
 kirjakuju põhjendamisel oluliseks – kas laenusüsteemi ja praegust kõnetaktiliigendust või kirjakeele traditsiooni. Kui
 lähtume viimasest, siis ei maksa midagi muuta, nagu me pole kõnetaktiliigendusest hoolimata muutnud muudegi
 muuseum-tüüpi sõnade kirjapilti. Kui lähtume esimesest, siis võiksime aktsepteerida kahte kirjakuju pansion =
-pansjon, pension = pensjon.“[4] Hilisem asjakäik näitas, et peale jääb traditsioon. Ehkki j-iga pensjon ja pansjon
+pansjon, pension = pensjon."[4] Hilisem asjakäik näitas, et peale jääb traditsioon. Ehkki j-iga pensjon ja pansjon
 jõudsid ka 1999. aasta ÕSi, ei tahtnud nad juurduda ning tekitasid keeletarvitajais pigem vastumeelsust. ÕSi
-järgmine, 2006. aasta trükk pensjoni ega pansjoni enam ei esitanud, j-iga sõnakujud puuduvad ka Tiiu Erelti „Eesti
-ortograafia“ uuematest trükkidest.
+järgmine, 2006. aasta trükk pensjoni ega pansjoni enam ei esitanud, j-iga sõnakujud puuduvad ka Tiiu Erelti "Eesti
+ortograafia" uuematest trükkidest.
 ##### f, š
 Vt häälikute pikkuse märkimine: f ja š.
 ##### Täheortograafia teemade kaupa
@@ -1663,7 +1663,7 @@ Johannes Aavik, Eesti õigekeelsuse õpik ja grammatika. Tartu: Noor-Eesti kirja
 Eesti keele grammatika I. Häälikuõpetus ja ortograafia. 1. vihik. Koostanud Paul Ariste, Arnold
 Kask (juhendaja), Aino Kiindok, Gerda Laugaste. Tartu: Tartu Riiklik Ülikool, 1963.
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 357–358.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1672,29 +1672,29 @@ Elmar Muuk, Lühike eesti keeleõpetus I. Hääliku- ja vormiõpetus. Teine, üm
 Tartu: Eesti Kirjanduse Seltsi kirjastus, 1928, lk 18–22, 23–27.
 Elmar Muuk, Väike õigekeelsus-sõnaraamat. 8. trükk. Tartu: Teaduslik Kirjastus, 1946, lk 12–16.
 Maire Raadik, Õigekirjaspikker. Toimetanud Tiiu Erelt. Tartu: Atlex, 2016.
-Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 41–42.
 Karl Vainula, Eesti keele õigekirjutuse-käsiraamat. Autori kirjastus Tallinnas, 1932, lk 10–14.
 Johannes Valgma, Nikolai Remmel, Eesti keele grammatika. Käsiraamat. 2. trükk. Tallinn:
 Valgus, 1970, lk 353–357.
-Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
+Mihkel Veske, Eesti keele healte õpetus ja kirjutuse viis . Tartu: Schnakenburg, 1879.
 Eduard Vääri, Eesti keele õpik keskkoolile. Tallinn: Valgus, 1968.
-Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
+Õigekeelsussõnaraamat . Toimetanud Rein Kull ja Erich Raiet. Koostanud Tiiu Erelt, Rein Kull,
 Valve Põlma, Kristjan Torop. ENSV TA Keele ja Kirjanduse Instituut. Tallinn: Valgus, 1976, lk 873–
 875.
 ##### Märkused
-[1] Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+[1] Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 41–42.
-[2] Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
+[2] Rõhuliite õigekiri. Selgitab Krista Kerge . – Kirjakeele teataja II 1993–2000. Emakeele Seltsi
 keeletoimkonna soovitused. Koostanud ja toimetanud Tiiu Erelt ja Maire Raadik. Tallinn:
 Emakeele Selts, 2000, lk 41–42.
 [3] Tiiu Erelt, Eesti ortograafia. Tallinn: Eesti Keele Sihtasutus, 1995, lk 7.
 
-↑  [4] Vt Tiiu Erelt, Tiina Leemets, Sirje Mäearu, Maire Raadik, Keelenõuanne soovitab.
+↑  [4] Vt Tiiu Erelt, Tiina Leemets, Sirje Mäearu, Maire Raadik, Keelenõuanne soovitab.
 Koostanud Sirje Mäearu. Toimetanud Tiiu Erelt ja Maire Raadik. Tallinn: Eesti Keele Sihtasutus,
-1996, lk 110–112 .
+1996, lk 110–112 .
 
 #### Õigekirjapõhimõtted
 _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 5. mai 2022. Algusleht PDF-is: 438._
@@ -1702,8 +1702,8 @@ _Allikas: laiendatud õigekirjareeglite artikkel. Ilmumisaeg: 5. mai 2022. Algus
 Õigekiri ehk ortograafia esineb põhiliselt kahes tähenduses:
 tavaline, üldkasutatav kirjutusviis (vastandina nt hääldust edasiandvale transkriptsioonile e
 häälduskirjale);
-õigekirjanormidele vastav kirjutusviis (vastandina „vigasele kirjale“).
-„Ortograafia“ võib tähendada ka õigekirjaõpetust, st õpetust kirjakeele kirjutusnormidest: kuidas
+õigekirjanormidele vastav kirjutusviis (vastandina "vigasele kirjale").
+"Ortograafia" võib tähendada ka õigekirjaõpetust, st õpetust kirjakeele kirjutusnormidest: kuidas
 kasutada tähti, kirjavahemärke jm.
 1. Eesti õigekirja aluspõhimõte on foneetiline ehk hääldusläheduse põhimõte: kirjapilt tugineb
 eeskätt hääldusele. Eesti üldkasutatav kirjaviis ei anna küll paljudel juhtudel edasi kõiki
@@ -1725,7 +1725,7 @@ hääldatakse [m`üia]. Selle põhimõtte rakendamine on mõnikord kokkuleppelin
 kaasik ja perekonnanimi Kaasik).
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 330, 335–337.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1779,7 +1779,7 @@ nt s`ammuma, rõhulist järgsilpi akuudiga, nt ekl´ektika, ja palatalisatsiooni
 nt kul'u).
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 341–343.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
@@ -1811,7 +1811,7 @@ Neist tähtedest f, š, z ja ž on kasutusel üksnes võõrsõnades, st uuemates
 häälikusüsteemi veel täielikult kohandatud. Neid on nimetatud võõrsõnatähtedeks. Muud eesti
 tähestiku tähed on vastavalt omasõnatähed.
 
-Eesti õigusaktides kasutatakse nimetust „eesti-ladina tähestik“. Selle all mõeldakse eesti tähestiku
+Eesti õigusaktides kasutatakse nimetust "eesti-ladina tähestik". Selle all mõeldakse eesti tähestiku
 tähti ja lisaks kõiki muid ladinakirjaliste keelte tähti, mida meil tsitaatsõnade ja võõrnimede
 kirjutamisel võidakse kasutada, näiteks poola ł, taani æ, ø, tšehhi á, č, ř jne.
 Lisades ladina alustähestiku tähed, on eestikeelsetes teatmeteostes, nimestikes, sõnaraamatutes jm
@@ -1836,7 +1836,7 @@ r, s, t, u, w, õ, ä, ö, ü. Tähti c, f, q, v, x, y, z võidi vahel kasutada 
 muganemata võõrsõnades. Tähed f ja z (ts-hääliku märkimiseks) võttis C. R. Jakobson kasutusele
 oma geograafiaõpikus 1868. a, ent š-häälikut märgiti tollal veel sh-ga, vahel sch-ga. Tähtede č, š ja ž
 kasutusele võtu ettepanek tehti hiljemalt 1900. a (Ansomardi), lõpliku heakskiidu said š ja ž 1918. a
-ilmunud „Eesti keele õigekirjutuse-sõnaraamatus“. Ühtlasi hakkas muutuma z-tähe hääldus, senise
+ilmunud "Eesti keele õigekirjutuse-sõnaraamatus". Ühtlasi hakkas muutuma z-tähe hääldus, senise
 saksapärase ts-häälduse asemele tuli aegamööda arusaam, et see täht esindab võõrkeelte helilist shäälikut (vene з), mis eesti häälduses esineb küll helituna.
 ##### XX sajandi alguskümnendeil hakkas w-täht järk-järgult asenduma v-tähega, esimesi
 märke v kasutamise kohta leiab 1905. aastast (Gustav Suits) ja 1907. aastast (Eesti Kirjandus). 1919.–
@@ -1855,18 +1855,18 @@ a seda, kas mitte paigutada Z (ja ühes sellega Ž) tähestiku lõppu, ent otsus
 juurde.
 Eestikeelset teksti trükiti 1930. aastateni valdavalt gooti kirjas, täpsemalt fraktuuris. Fraktuurkirjas
 tehakse vahet lühikesel (s) ja pikal (ſ) s-il, samuti on fraktuurkirja ajastut arvesse võttes tavaks
-kasutada w-d v asemel. Vt gooti kirja kasutamise reegleid lähemalt . Tänapäeval kasutatakse
+kasutada w-d v asemel. Vt gooti kirja kasutamise reegleid lähemalt . Tänapäeval kasutatakse
 valdavalt antiikva kirja.
 ##### Kirjandus
 Mati Erelt, Reet Kasik, Helle Metslang, Henno Rajandi, Kristiina Ross, Henn Saari, Kaja Tael,
-Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
+Silvi Vare, Eesti keele grammatika II. Süntaks. Lisa: Kiri . Trükki toimetanud Mati Erelt
 peatoimetajana, Tiiu Erelt, Henn Saari ja Ülle Viks. Tallinn: Eesti Teaduste Akadeemia Keele ja
 Kirjanduse Instituut, 1993, lk 334, 340–341, 346–349.
 Tiiu Erelt, Eesti ortograafia. Viies, täiendatud trükk. Toimetanud Maire Raadik. Tallinn: Eesti
 Keele Sihtasutus, 2016, lk 3.
-Peeter Päll, Gooti kirja reeglid . – Oma Keel 2017, nr 2, lk 44–47.
+Peeter Päll, Gooti kirja reeglid . – Oma Keel 2017, nr 2, lk 44–47.
 Peeter Päll, Võõrnimed eestikeelses tekstis. Dissertationes philologiae estonicae Universitatis
 Tartuensis. 15. Tartu: Tartu Ülikooli kirjastus, 2005, lk 32–38, 44–47, 65–66.
 Henn Saari, Tähestiku-, hääldus- ja transkriptsiooniseiku. – Kirjakeele teataja 1979–1983.
-Õigekeelsuskomisjoni otsused . Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk
+Õigekeelsuskomisjoni otsused . Koostanud Tiiu Erelt ja Henn Saari. Tallinn: Valgus, 1985, lk
 60–65.
